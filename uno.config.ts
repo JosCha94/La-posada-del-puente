@@ -153,7 +153,8 @@ export default defineConfig({
       brown2: '#713D2A',
       gray: '#5A5A5A',
       gray2: '#E2E2E2',
-      yellow: '#FFF3DF'
+      yellow: '#FFF3DF',
+      pink2: '#ffa187'
     },
     fontFamily: {
       'DIN-next': ['DIN-next', 'sans-serif'],

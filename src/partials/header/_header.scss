@@ -1,3 +1,49 @@
 header a{
     color: black;
 }
+
+#slidemenu {
+    position: fixed;
+    right: -100%;
+    z-index: 98;
+    transition: all 1s;
+
+    &.active-menu {
+      transform: translateX(0%);
+      right: 0;
+    }
+  
+    // .menu {
+    //   background: #ffffff;
+    //   box-shadow: 0px 0px 24px rgba(47, 47, 47, 0.15);
+    //   height: 100%;
+    //   #menu-menu-principal-1 {
+    //     border-bottom: 1px solid rgba(0, 0, 0, 0.25);
+    //     li {
+    //       margin-bottom: ca(43);
+    //       border-left: 4px solid black;
+    //       padding-left: ca(15);
+    //       height: 26px;
+    //       display: flex;
+    //       align-items: center;
+    //       a {
+    //         position: relative;
+    //         font-size: ca(38);
+    //         display: inline-flex;
+    //         align-items: center;
+    //         flex-direction: row-reverse;
+    //         font-weight: 400;
+    //         color: black;
+    //         padding: 0;
+    //         &.active {
+    //           background-color: initial;
+    //         }
+  
+    //         &:hover {
+    //           // @apply font-bold;
+    //         }
+    //       }
+    //     }
+    //   }
+    // }
+  }
