@@ -1,7 +1,20 @@
 <?php
 $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-200", "alt" => get_bloginfo('name')]);
 ?>
-
+<?php 
+$ruta_actual = home_url();
+$patron = "es/";
+if (substr($ruta_actual, -strlen($patron)) === $patron) {
+    $nuevaRuta = substr($ruta_actual, 0, -strlen($patron));
+    $ruta = $nuevaRuta;
+} else {
+    $ruta = $ruta_actual;
+}
+?>
+<?php
+//Template name: Home
+get_header();
+?>
 <!DOCTYPE html>
 <html lang="es">
 
@@ -16,8 +29,7 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-200", "alt" => ge
 
   <header class="page-header">
     <div class="container flex justify-between items-center py-22">
-
-    <h1 class="text-42 text-pink2">Logo</h1>
+    <img src="<?= $ruta ?>/wp-content\uploads\2023\08\POSADA_ISO_2.png" alt="Logo" class="w-42 h-42">
 
       <?php if ($logo) : ?>
         <a href="<?= esc_url(home_url('/')) ?>">
@@ -28,19 +40,27 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-200", "alt" => ge
           <?= bloginfo('name') ?>
         </a>
       <?php endif ?>
-      
+
 
       <!-- <?php
-      wp_nav_menu(array(
-        'menu' => 'Principal',
-        'menu_class' => "flex items-center gap-30 [&_li]:DIN-next [&_li]:leading-0 [&_li_a]:text-18 [&_li_a]:leading-30",
-        'container_class' => "header-menu-list-container hidden md:flex",
-      ));
-      ?> -->
+            wp_nav_menu(array(
+              'menu' => 'Principal',
+              'menu_class' => "flex items-center gap-30 [&_li]:DIN-next [&_li]:leading-0 [&_li_a]:text-18 [&_li_a]:leading-30",
+              'container_class' => "header-menu-list-container hidden md:flex",
+            ));
+            ?> -->
 
-      <div class="hamburger hamburger--spring opacity-100 [&.is-active_hamburger-inner:before]:bg-white">
-        <div class="hamburger-box">
-          <div class="hamburger-inner bg-pink2 after:bg-pink2 before:bg-pink2"></div>
+      <div class="flex">
+        <div class="cw-112 ch-100% text-pink2 flex text-center grid-items-center ">
+          <a href="#" class="px-15 py-3 border-rounded-5 btn-rounded text-pink2">Reservar</a>
+        </div>
+        <div class="cw-112 ch-100% text-pink2 flex text-center grid-items-center pl-20">
+          <p><a href="#" class="text-pink2">ES</a>/<a href="#" class="text-pink2">EN</a></p>
+        </div>
+        <div class="hamburger hamburger--spring opacity-100 [&.is-active_hamburger-inner:before]:bg-white">
+          <div class="hamburger-box">
+            <div class="hamburger-inner bg-pink2 after:bg-pink2 before:bg-pink2"></div>
+          </div>
         </div>
       </div>
     </div>
@@ -67,12 +87,38 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-200", "alt" => ge
   // ));
   // 
   ?>
-  <div id="slidemenu" class="bg-pink2 w-25% h-100%">
-    <h1 class="close-btn">Cerrar</h1>
+  <div id="slidemenu" class="bg-pink2 w-100% h-100%">
+    <div class="container flex justify-between items-center py-22">
+
+    <img src="<?= $ruta ?>/wp-content\uploads\2023\08\POSADA_ISO_2.png" alt="Logo" class="w-42 h-42">
+
+      <?php if ($logo) : ?>
+        <a href="<?= esc_url(home_url('/')) ?>">
+          <?= $logo ?>
+        </a>
+      <?php else : ?>
+        <a href="<?= esc_url(home_url('/')) ?>" class="text-white">
+          <?= bloginfo('name') ?>
+        </a>
+      <?php endif ?>
+      <div class="flex">
+        <div class="cw-112 ch-100% text-white flex text-center grid-items-center ">
+          <a href="#" class="px-15 py-3 border-rounded-5 btn-rounded-b text-white">Reservar</a>
+        </div>
+        <div class="cw-112 ch-100% text-white flex text-center grid-items-center pl-20">
+          <p><a href="#" class="text-white">ES</a>/<a href="#" class="text-white">EN</a></p>
+        </div>
+        <div class="cw-112 ch-100% flex text-center grid-items-center close-btn text-white pl-20">
+          <h1>Cerrar</h1>
+        </div>
+      </div>
+
+    </div>
+
     <?= wp_nav_menu(
       array(
         'menu' => 'Principal',
-        'menu_class' => "header-menu-list pt-[42] mx-[30] h-full",
+        'menu_class' => "header-menu-list pt-42 mx-30 h-full text-100 text-white",
         'container_class' => "header-menu-list-container"
       )
     ); ?>

@@ -1,0 +1,18 @@
+.text-joya {
+    @apply text-162 text-center top-280 left-600;
+
+    span {
+        font-family: serif;
+        @apply mb--10
+    }
+}
+
+.btn-rounded {
+    border: solid;
+    border-color: #ffa187;
+}
+
+.btn-rounded-b {
+    border: solid;
+    border-color: #FFF;
+}

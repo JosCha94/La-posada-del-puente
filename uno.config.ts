@@ -154,7 +154,8 @@ export default defineConfig({
       gray: '#5A5A5A',
       gray2: '#E2E2E2',
       yellow: '#FFF3DF',
-      pink2: '#ffa187'
+      pink2: '#ffa187',
+      coffee: '#a65a41'
     },
     fontFamily: {
       'DIN-next': ['DIN-next', 'sans-serif'],

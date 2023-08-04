@@ -34,8 +34,6 @@ $our_fair = get_field('our_fair');
             </div>
         </div>
     </section>
-
-
 </main>
 
 <?php
