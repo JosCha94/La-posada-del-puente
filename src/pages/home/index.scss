@@ -8,6 +8,13 @@
     }
 }
 .div-bienvenida{
+    h2 {
+        @apply text-40;
+
+        span {
+            @apply  font-EBGaramond
+        }
+    }
     a{
         @apply  mt-34
     }
@@ -15,6 +22,9 @@
 }
 
 .div-oasis{
+    p{
+        @apply text-20 
+    }
     a{
         @apply mt-34
     }
