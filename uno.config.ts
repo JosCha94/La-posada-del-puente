@@ -114,11 +114,17 @@ export default defineConfig({
       'btn': 'inline-flex w-fit rounded-full whitespace-nowrap font-bold px-84 py-24 text-20',
       'btn-normal': 'btn',
       'btn-small': 'px-24 py-10',
+      'btn-small2': 'px-25 py-3',
       'btn-primary': 'btn bg-primary text-white hover:bg-brown2 hover:text-white',
       'btn-green': 'btn text-white bg-green hover:text-white hover:bg-green2',
       'btn-blue': 'btn text-white bg-blue !hover:text-white !hover:bg-blue2',
       'btn-white': 'btn text-primary bg-white hover:text-primary hover:bg-white',
       'btn-white-outline': ' border border-white text-white bg-transparent hover:text-green hover:bg-white',
+      'btn-coffee':'btn btn-small2 border border-coffee text-coffee hover:text-pink2 hover:bg-coffee',
+      'btn-white2':'btn btn-small2 border border-white text-white hover:text-pink2 hover:bg-white',
+      'btn-pink':'btn btn-small2 border border-pink2 text-pink2 hover:text-white hover:bg-pink2',
+      'btn-pink2':'btn btn-small2 border border-pink2 text-pink2 hover:text-white hover:border-white',
+
 
       //header
       'page-header': `fixed z-50 w-full text-white [&.is-open]:bg-green [&.is-scroll]:bg-green 
@@ -155,13 +161,16 @@ export default defineConfig({
       gray2: '#E2E2E2',
       yellow: '#FFF3DF',
       pink2: '#ffa187',
-      coffee: '#a65a41'
+      coffee: '#a65a41',
+      coffee2: '#302622'
     },
     fontFamily: {
       'DIN-next': ['DIN-next', 'sans-serif'],
       'Heavy': ['Heavy', 'sans-serif'],
       'Luxura': ['Luxura', 'sans-serif'],
       'Wichita': ['Wichita', 'sans-serif'],
+      'EBGaramond': ['EBGaramond', 'sans-serif'],
+      'Helvetica': ['Helvetica', 'sans-serif'],
     },
     container: {
       center: true,

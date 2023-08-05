@@ -14,7 +14,8 @@ get_header();
 ?>
 
 <main>
-	<section class="relative h-full">
+	<!-- BANNER -->
+	<section class="relative h-full sec-banner-home text-pink2">
 		<?php if (have_rows('banner')) : ?>
 			<?php while (have_rows('banner')) : the_row(); ?>
 				<?php $imagen1 = get_sub_field('imagen1'); ?>
@@ -34,41 +35,60 @@ get_header();
 		<?php endif; ?>
 	</section>
 	<section class="bg-pink2">
+		<!-- BIENVINIDA -->
 		<?php if (have_rows('bienvenida')) : ?>
 			<?php while (have_rows('bienvenida')) : the_row(); ?>
-				<div class="flex flex-col grid-items-center pt-107 text-center">
+				<div class="flex flex-col grid-items-center pt-107 text-center div-bienvenida">
 					<?php the_sub_field('titulo'); ?>
 					<?php $imagen = get_sub_field('imagen'); ?>
 					<?php if ($imagen) : ?>
 						<img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="w-275 h-275 my-35" />
 					<?php endif; ?>
 					<?php the_sub_field('texto'); ?>
-					<a href="<?php the_sub_field('link_boton'); ?>"><?php the_sub_field('texto_boton'); ?></a>
+					<a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee"><?php the_sub_field('texto_boton'); ?></a>
+				</div>
+			<?php endwhile; ?>
+		<?php endif; ?>
 
-				</div>
-			<?php endwhile; ?>
-		<?php endif; ?>
-		<div class="bg-coffee rounded-t-50% mt-100 w-1920 h-1920 flex justify-center">
-		<?php if (have_rows('bienvenida_copiar')) : ?>
-			<?php while (have_rows('bienvenida_copiar')) : the_row(); ?>
-			<p class="absolute text-white">aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</p>
-				
-				<!-- 		<?php the_sub_field('titulo'); ?>		 -->
-				<div class="flex flex-col grid-items-center pt-107 text-center w-900 h-900 rounded-50% mt-400 bg-red">
-				<?php $imagen = get_sub_field('imagen'); ?>
-				<?php if ($imagen) : ?>
-					<img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="rounded-50% w-324 h-340 mb-48" />
-				<?php endif; ?>
-				<?php the_sub_field('texto'); ?>
-				<a href="<?php the_sub_field('link_boton'); ?>"><?php the_sub_field('texto_boton'); ?></a>
-				
-				
-				</div>
-			<?php endwhile; ?>
-		<?php endif; ?>
+		<!-- OASIS -->
+		<div class="bg-coffee rounded-t-50% mt-100 w-1920 h-1920 flex justify-center div-oasis">
+			<?php if (have_rows('bienvenida_copiar')) : ?>
+				<?php while (have_rows('bienvenida_copiar')) : the_row(); ?>
+					<p class="absolute text-white">aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</p>
+
+					<!-- 		<?php the_sub_field('titulo'); ?>		 -->
+					<div class="flex flex-col grid-items-center pt-107 text-center w-900 h-900 rounded-50% mt-400 border border-red">
+						<?php $imagen = get_sub_field('imagen'); ?>
+						<?php if ($imagen) : ?>
+							<img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="rounded-50% w-324 h-340 mb-48" />
+						<?php endif; ?>
+						<?php the_sub_field('texto'); ?>
+						<a href="<?php the_sub_field('link_boton'); ?>" class="btn-pink2"><?php the_sub_field('texto_boton'); ?></a>
+
+					</div>
+				<?php endwhile; ?>
+			<?php endif; ?>
 		</div>
 	</section>
+	<!-- AMBIENTES -->
+	<section class="bg-coffee sec-ambientes">
 
+	</section>
+	<!-- DESCONEXION -->
+	<section class="bg-brown2 container pt-229 pb-209 text-center text-pink2 sec-desconexion">
+		<?php if (have_rows('desconexion')) : ?>
+			<?php while (have_rows('desconexion')) : the_row(); ?>
+				<?php the_sub_field('titulo'); ?>
+				<?php the_sub_field('texto'); ?>
+			<?php endwhile; ?>
+		<?php endif; ?>
+		<div class="flex mt-49 gap-20 flex justify-center">
+			<a href="#" class="btn-pink2 py-24 px-84 font-EBGaramond text-40 ">Llegada</a>
+			<a href="#" class="btn-pink2 py-24 px-84 font-EBGaramond text-40 ">salida</a>
+			<a href="#" class="btn-pink2 py-24 px-84 font-EBGaramond text-40 ">Huéspedes</a>
+			<a href="#" class="btn-pink2 py-24 px-84 font-EBGaramond text-40 ">Ver Disponibilidad</a>
+		</div>
+	</section>
 </main>
 
 <?php

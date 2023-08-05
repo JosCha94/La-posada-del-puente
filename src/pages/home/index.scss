@@ -1,18 +1,36 @@
-.text-joya {
-    @apply text-162 text-center top-280 left-600;
+.sec-banner-home {
+    h1 {
+        @apply text-162 text-center top-270 left-580 absolute;
 
-    span {
-        font-family: serif;
-        @apply mb--10
+        span {
+            @apply  font-EBGaramond
+        }
+    }
+}
+.div-bienvenida{
+    a{
+        @apply  mt-34
+    }
+   
+}
+
+.div-oasis{
+    a{
+        @apply mt-34
     }
 }
 
-.btn-rounded {
-    border: solid;
-    border-color: #ffa187;
-}
+// .sec-ambientes {
 
-.btn-rounded-b {
-    border: solid;
-    border-color: #FFF;
+// }
+
+.sec-desconexion {
+    h2 {
+        @apply text-120 mb-34;
+
+        span {
+            @apply  font-EBGaramond
+        }
+    }
+
 }

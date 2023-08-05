@@ -52,7 +52,7 @@ get_header();
 
       <div class="flex">
         <div class="cw-112 ch-100% text-pink2 flex text-center grid-items-center ">
-          <a href="#" class="px-15 py-3 border-rounded-5 btn-rounded text-pink2">Reservar</a>
+          <a href="#" class="btn-pink">Reservar</a>
         </div>
         <div class="cw-112 ch-100% text-pink2 flex text-center grid-items-center pl-20">
           <p><a href="#" class="text-pink2">ES</a>/<a href="#" class="text-pink2">EN</a></p>
@@ -103,7 +103,7 @@ get_header();
       <?php endif ?>
       <div class="flex">
         <div class="cw-112 ch-100% text-white flex text-center grid-items-center ">
-          <a href="#" class="px-15 py-3 border-rounded-5 btn-rounded-b text-white">Reservar</a>
+          <a href="#" class="btn-white2">Reservar</a>
         </div>
         <div class="cw-112 ch-100% text-white flex text-center grid-items-center pl-20">
           <p><a href="#" class="text-white">ES</a>/<a href="#" class="text-white">EN</a></p>
