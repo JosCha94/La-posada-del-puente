@@ -122,8 +122,10 @@ export default defineConfig({
       'btn-white-outline': ' border border-white text-white bg-transparent hover:text-green hover:bg-white',
       'btn-coffee':'btn btn-small2 border border-coffee text-coffee hover:text-pink2 hover:bg-coffee',
       'btn-white2':'btn btn-small2 border border-white text-white hover:text-pink2 hover:bg-white',
-      'btn-pink':'btn btn-small2 border border-pink2 text-pink2 hover:text-white hover:bg-pink2',
-      'btn-pink2':'btn btn-small2 border border-pink2 text-pink2 hover:text-white hover:border-white',
+      'btn-pink2':'btn btn-small2 border border-pink2 text-pink2 hover:text-white hover:bg-pink2',
+      'btn-pink3':'btn btn-small2 border border-pink2 text-pink2 hover:text-white hover:border-white',
+      'btn-black':'btn btn-small2 border border-black text-black hover:text-white hover:bg-black',
+
 
 
       //header
@@ -162,7 +164,9 @@ export default defineConfig({
       yellow: '#FFF3DF',
       pink2: '#ffa187',
       coffee: '#a65a41',
-      coffee2: '#302622'
+      coffee2: '#302622',
+      black: '#000000',
+      white2: '#FFFFFF'
     },
     fontFamily: {
       'DIN-next': ['DIN-next', 'sans-serif'],

@@ -1,42 +1,62 @@
 <?php
-//Template name: La Posada
-
-get_header();
-
-$banner_principal = get_field('banner_principal');
-$our_purpose = get_field('our_purpose');
-$our_company = get_field('our_company');
-$our_values = get_field('our_values');
-$our_fair = get_field('our_fair');
-
+$ruta_actual = home_url();
+$patron = "es/";
+if (substr($ruta_actual, -strlen($patron)) === $patron) {
+	$nuevaRuta = substr($ruta_actual, 0, -strlen($patron));
+	$ruta = $nuevaRuta;
+} else {
+	$ruta = $ruta_actual;
+}
 ?>
-
-<main>
-    <?php
-    $banner_imagen = $banner_principal["imagen"];
-    $banner_imagen_url = $banner_imagen ? $banner_imagen["url"] : null;
-    $banner_titulo = $banner_principal["titulo"];
-    $banner_texto = $banner_principal["texto"];
-    ?>
-    <section class="md:min-h-1000 min-h-610 bg-cover flex md:items-center bg-about justify-end px-15 md:px-0" style="background-image:url(<?= $banner_imagen_url; ?>)">
-        <div class="max-w-1074 w-full mx-auto">
-            <div class="max-w-369 w-full ml-a">
-                <?php if ($banner_titulo) : ?>
-                    <h2 class="text-green font-extrabold font-Luxura uppercase mb-15 md:text-54 text-28 mt-100 md:mt-0">
-                        <?= $banner_titulo; ?>
-                    </h2>
-                <?php endif; ?>
-                <?php if ($banner_texto) : ?>
-                    <div class="text-14 leading-18 max-w-137 md:max-w-full md:text-18 md:leading-26 text-gray">
-                        <?= $banner_texto; ?>
-                    </div>
-                <?php endif; ?>
-            </div>
+<?php
+//Template name: La Posada
+get_header();
+?>
+<main class="bg-pink2 container">
+<?php if (have_rows('bienvenida')) : ?>
+    <?php while (have_rows('bienvenida')) : the_row(); ?>
+    <section class="w-full h-800 flex items-end justify-center sec-bienvenida">
+        <?php the_sub_field('titulo'); ?>
+    </section>
+    <section class="flex h-490 section-1">
+        <div class="w-50%">
+        <?php $imagen_1 = get_sub_field('imagen_1'); ?>
+        <?php if ($imagen_1) : ?>
+            <img src="<?php echo esc_url($imagen_1['url']); ?>" alt="<?php echo esc_attr($imagen_1['alt']); ?>" class="h-full w-full" />
+        <?php endif; ?>
+        </div>
+        <div class="w-50% pl-50">
+        <?php the_sub_field('texto_1'); ?>
         </div>
     </section>
+    <section class="flex h-620 section-2 mb-80">
+        <div class="w-50% flex items-center justify-center">
+        <?php the_sub_field('texto_2'); ?>
+        </div>
+        <div class="w-50% pl-50">
+        <?php $imagen_2 = get_sub_field('imagen_2'); ?>
+        <?php if ($imagen_2) : ?>
+            <img src="<?php echo esc_url($imagen_2['url']); ?>" alt="<?php echo esc_attr($imagen_2['alt']); ?>" class="h-full w-80%" />
+        <?php endif; ?>
+        </div>       
+    </section>
+    <section class="flex h-auto section-3 mb-80">
+        <div class="w-50% flex items-center justify-center">
+        <?php the_sub_field('texto_3'); ?>
+        </div>
+        <div class="w-50% pl-50">
+        <?php the_sub_field('texto_4'); ?>
+        </div>
+    </section>
+    <section class="flex items-center justify-center py-80">
+        <div class="grid justify-items-center text-center sec-4-div">
+        <?php the_sub_field('titulo_parte_inferior'); ?>
+            <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee"><?php the_sub_field('texto_boton'); ?></a>
+        </div>
 
-
+    </section>
+    <?php endwhile; ?>
+<?php endif; ?>
 </main>
-
 <?php
 get_footer();

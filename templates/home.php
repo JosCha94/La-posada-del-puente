@@ -15,7 +15,7 @@ get_header();
 
 <main>
 	<!-- BANNER -->
-	<section class="relative h-full sec-banner-home text-pink2">
+	<section class="relative vh-full sec-banner-home text-pink2">
 		<?php if (have_rows('banner')) : ?>
 			<?php while (have_rows('banner')) : the_row(); ?>
 				<?php $imagen1 = get_sub_field('imagen1'); ?>
@@ -64,7 +64,7 @@ get_header();
 							<img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="rounded-50% w-324 h-340 mb-48" />
 						<?php endif; ?>
 						<?php the_sub_field('texto'); ?>
-						<a href="<?php the_sub_field('link_boton'); ?>" class="btn-pink2"><?php the_sub_field('texto_boton'); ?></a>
+						<a href="<?php the_sub_field('link_boton'); ?>" class="btn-pink3"><?php the_sub_field('texto_boton'); ?></a>
 
 					</div>
 				<?php endwhile; ?>
@@ -106,7 +106,7 @@ get_header();
 				<div class="container flex mt-80 pb-80">
 					<div><?php the_sub_field('texto'); ?></div>
 					<div class="flex align-bottom ">
-						<a href="<?php the_sub_field('link_boton'); ?>" class="btn-pink2 ml-120 h-40"><?php the_sub_field('texto_boton'); ?></a></div>
+						<a href="<?php the_sub_field('link_boton'); ?>" class="btn-pink3 ml-120 h-40"><?php the_sub_field('texto_boton'); ?></a></div>
 				</div>
 
 
@@ -123,10 +123,10 @@ get_header();
 			<?php endwhile; ?>
 		<?php endif; ?>
 		<div class="flex mt-49 gap-20 flex justify-center">
-			<a href="#" class="btn-pink2 py-24 px-84 font-EBGaramond text-40 ">Llegada</a>
-			<a href="#" class="btn-pink2 py-24 px-84 font-EBGaramond text-40 ">salida</a>
-			<a href="#" class="btn-pink2 py-24 px-84 font-EBGaramond text-40 ">Huéspedes</a>
-			<a href="#" class="btn-pink2 py-24 px-84 font-EBGaramond text-40 ">Ver Disponibilidad</a>
+			<a href="#" class="btn-pink3 py-24 px-84 font-EBGaramond text-40 ">Llegada</a>
+			<a href="#" class="btn-pink3 py-24 px-84 font-EBGaramond text-40 ">salida</a>
+			<a href="#" class="btn-pink3 py-24 px-84 font-EBGaramond text-40 ">Huéspedes</a>
+			<a href="#" class="btn-pink3 py-24 px-84 font-EBGaramond text-40 ">Ver Disponibilidad</a>
 		</div>
 	</section>
 </main>

@@ -22,14 +22,26 @@ get_header();
   <?php
   wp_head();
   ?>
+  <?php
+  $ruta_actual = $_SERVER['REQUEST_URI'];
+  $patron = "la-posada/";
+  $patron2 = "la-posada1/";
+  $miruta = '';
+  if (substr($ruta_actual, -strlen($patron)) === $patron) {
+    $miruta = "black";
+  } elseif (substr($ruta_actual, -strlen($patron)) === $patron2) {
+    $miruta = "white2";
+  } else {
+    $miruta = "pink2";
+  }
 
+  ?>
 </head>
 
 <body <?php body_class(); ?> <?php generate_do_microdata('body'); ?>>
 
   <header class="page-header">
     <div class="container flex justify-between items-center py-22">
-      <!-- <img src="<?= $ruta ?>/wp-content\uploads\2023\08\POSADA_ISO_2.png" alt="Logo" class="w-42 h-42"> -->
 
       <!-- <?php if ($logo) : ?>
         <a href="<?= esc_url(home_url('/')) ?>">
@@ -55,23 +67,37 @@ get_header();
           <?php $logo = get_sub_field('logo'); ?>
           <?php if ($logo) : ?>
             <a href="<?= esc_url(home_url('/')) ?>">
-              <img src="<?php echo esc_url($logo['url']); ?>" alt="<?php echo esc_attr($logo['alt']); ?>" class="w-42 h-42" />
+              <!-- <img src="<?php echo esc_url($logo['url']); ?>" alt="<?php echo esc_attr($logo['alt']); ?>" class="w-42 h-42" /> -->
+              <?php
+              switch ($miruta) {
+                case 'black':
+                  echo '<img src="' . $ruta . '/wp-content/uploads/2023/08/POSADA_ISO_1.png" alt="Logo" class="w-42 h-42">';
+
+                  break;
+                case 'white':
+                  echo '<img src="' . $ruta . '/wp-content/uploads/2023/08/POSADA_ISO_3.png" alt="Logo" class="w-42 h-42">';
+
+                  break;
+                default:
+                  echo '<img src="' . $ruta . '/wp-content/uploads/2023/08/POSADA_ISO_2.png" alt="Logo" class="w-42 h-42">';
+              }
+              ?>
             </a>
+
           <?php endif; ?>
-          <p class="text-pink2">
+          <p class="text-<?= $miruta ?>">
             <?php the_sub_field('titulo'); ?>
           </p>
-
           <div class="flex">
-            <div class="cw-112 ch-100% text-pink2 flex text-center grid-items-center ">
-              <a href="<?php the_sub_field('link_boton_reservar'); ?>" class="btn-pink"><?php the_sub_field('texto_boton_reservar'); ?></a>
+            <div class="cw-112 ch-100% text-<?= $miruta ?> flex text-center grid-items-center ">
+              <a href="<?php the_sub_field('link_boton_reservar'); ?>" class="btn-<?= $miruta ?>"><?php the_sub_field('texto_boton_reservar'); ?></a>
             </div>
-            <div class="cw-112 ch-100% text-pink2 flex text-center grid-items-center pl-20">
-              <p><a href="#" class="text-pink2">ES</a>/<a href="#" class="text-pink2">EN</a></p>
+            <div class="cw-112 ch-100% text-<?= $miruta ?> flex text-center grid-items-center pl-20">
+              <p><a href="#" class="text-<?= $miruta ?>">ES</a>/<a href="#" class="text-<?= $miruta ?>">EN</a></p>
             </div>
             <div class="hamburger hamburger--spring opacity-100 [&.is-active_hamburger-inner:before]:bg-white">
               <div class="hamburger-box">
-                <div class="hamburger-inner bg-pink2 after:bg-pink2 before:bg-pink2"></div>
+                <div class="hamburger-inner bg-<?= $miruta ?> after:bg-<?= $miruta ?> before:bg-<?= $miruta ?>"></div>
               </div>
             </div>
           </div>
@@ -91,13 +117,13 @@ get_header();
   <div id="slidemenu" class="bg-pink2 w-100% h-100%">
     <div class="container flex justify-between items-center py-22">
 
-      <!-- <img src="<?= $ruta ?>/wp-content\uploads\2023\08\POSADA_ISO_2.png" alt="Logo" class="w-42 h-42"> -->
       <?php if (have_rows('header', 'option')) : ?>
         <?php while (have_rows('header', 'option')) : the_row(); ?>
           <?php $logo = get_sub_field('logo'); ?>
           <?php if ($logo) : ?>
             <a href="<?= esc_url(home_url('/')) ?>">
-              <img src="<?php echo esc_url($logo['url']); ?>" alt="<?php echo esc_attr($logo['alt']); ?>" class="w-42 h-42" />
+              <!-- <img src="<?php echo esc_url($logo['url']); ?>" alt="<?php echo esc_attr($logo['alt']); ?>" class="w-42 h-42" /> -->
+              <img src="<?= $ruta ?>/wp-content\uploads\2023\08\POSADA_ISO_3.png" alt="Logo" class="w-42 h-42">
             </a>
           <?php endif; ?>
           <p class="text-white">

@@ -1,0 +1,30 @@
+.sec-bienvenida {
+    h1 {
+        @apply text-142 mb-200;
+
+        span {
+            @apply font-EBGaramond
+        }
+    }
+}
+
+.section-1{
+    p {
+        @apply text-30 leading-20;
+
+        span {
+            @apply font-EBGaramond leading-20 text-30;
+        }
+    }
+}
+
+.sec-4-div{
+    h2 {
+        @apply text-80 mb-75;
+
+        span {
+            @apply font-EBGaramond
+        }
+    }
+}
+
