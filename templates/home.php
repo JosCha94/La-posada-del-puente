@@ -51,13 +51,14 @@ get_header();
 		<?php endif; ?>
 
 		<!-- OASIS -->
-		<div class="bg-coffee rounded-t-50% mt-100 w-1920 h-1920 flex justify-center div-oasis">
+		<div class="bg-coffee rounded-t-50% mt-100 w-full h-1920 flex justify-center div-oasis">
 			<?php if (have_rows('bienvenida_copiar')) : ?>
 				<?php while (have_rows('bienvenida_copiar')) : the_row(); ?>
-					<p class="absolute text-white">aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</p>
 
 					<!-- 		<?php the_sub_field('titulo'); ?>		 -->
-					<div class="flex flex-col grid-items-center pt-107 text-center w-900 h-900 rounded-50% mt-400 border border-red">
+					<h2 class="absolute text-white text-140" id="circulo"><?php the_sub_field('titulo'); ?></h2>
+
+					<div class="flex flex-col grid-items-center pt-107 text-center w-900 h-900 rounded-50% mt-400">
 						<?php $imagen = get_sub_field('imagen'); ?>
 						<?php if ($imagen) : ?>
 							<img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="rounded-50% w-324 h-340 mb-48" />
@@ -70,9 +71,48 @@ get_header();
 			<?php endif; ?>
 		</div>
 	</section>
+	<script>
+		circulo = document.getElementById("circulo");
+		carray = circulo.textContent.split('')
+		circulo.textContent = ''
+
+		for (var i = 0; i < carray.length; i++) {
+			circulo.innerHTML += '<span style="transform: rotate(' + ((i + 1) * 7) + 'deg)">' + carray[i] + '</span>'
+		}
+	</script>
 	<!-- AMBIENTES -->
 	<section class="bg-coffee sec-ambientes">
+		<?php if (have_rows('ambientes')) : ?>
+			<?php
+			$mt = 15;
+			while (have_rows('ambientes')) : the_row(); ?>
+				<div class="flex div-ambienete">
+					<?php if (have_rows('ambiente')) : ?>
+						<?php while (have_rows('ambiente')) : the_row(); ?>
+							<?php the_sub_field('titulo'); ?>
+							<?php $imagen = get_sub_field('imagen'); ?>
+							<div class="w-425 h-490 rounded-t-220 divo">
+								<?php if ($imagen) : ?>
+									<img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="w-425 h-490 rounded-t-220" />
+								<?php endif; ?>
+							</div>
+							<?php $mt = $mt + 10 ?>
+						<?php endwhile; ?>
+					<?php else : ?>
+						<?php // No rows found 
+						?>
+					<?php endif; ?>
+				</div>
+				<div class="container flex mt-80 pb-80">
+					<div><?php the_sub_field('texto'); ?></div>
+					<div class="flex align-bottom ">
+						<a href="<?php the_sub_field('link_boton'); ?>" class="btn-pink2 ml-120 h-40"><?php the_sub_field('texto_boton'); ?></a></div>
+				</div>
 
+
+
+			<?php endwhile; ?>
+		<?php endif; ?>
 	</section>
 	<!-- DESCONEXION -->
 	<section class="bg-brown2 container pt-229 pb-209 text-center text-pink2 sec-desconexion">

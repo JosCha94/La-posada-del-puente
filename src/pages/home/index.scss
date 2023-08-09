@@ -3,44 +3,61 @@
         @apply text-162 text-center top-270 left-580 absolute;
 
         span {
-            @apply  font-EBGaramond
+            @apply font-EBGaramond
         }
     }
 }
-.div-bienvenida{
+
+.div-bienvenida {
     h2 {
         @apply text-40;
 
         span {
-            @apply  font-EBGaramond
+            @apply font-EBGaramond
         }
     }
-    a{
-        @apply  mt-34
+
+    a {
+        @apply mt-34
     }
-   
+
 }
 
-.div-oasis{
-    p{
-        @apply text-20 
+.div-oasis {
+    p {
+        @apply text-20
     }
-    a{
+
+    a {
         @apply mt-34
     }
 }
 
-// .sec-ambientes {
+.sec-ambientes {
+    h2 {
+        @apply text-40 text-white;
 
-// }
+        span {
+            @apply font-EBGaramond
+        }
+    }
+
+}
 
 .sec-desconexion {
     h2 {
         @apply text-120 mb-34;
 
         span {
-            @apply  font-EBGaramond
+            @apply font-EBGaramond
         }
     }
 
+}
+
+#circulo span {
+    position: absolute;
+    text-align: center;
+    transform-origin: bottom center;
+    @apply h-820 w-20 mt-30
 }

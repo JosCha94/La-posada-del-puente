@@ -1,14 +1,14 @@
 <?php
 $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-200", "alt" => get_bloginfo('name')]);
 ?>
-<?php 
+<?php
 $ruta_actual = home_url();
 $patron = "es/";
 if (substr($ruta_actual, -strlen($patron)) === $patron) {
-    $nuevaRuta = substr($ruta_actual, 0, -strlen($patron));
-    $ruta = $nuevaRuta;
+  $nuevaRuta = substr($ruta_actual, 0, -strlen($patron));
+  $ruta = $nuevaRuta;
 } else {
-    $ruta = $ruta_actual;
+  $ruta = $ruta_actual;
 }
 ?>
 <?php
@@ -29,9 +29,9 @@ get_header();
 
   <header class="page-header">
     <div class="container flex justify-between items-center py-22">
-    <img src="<?= $ruta ?>/wp-content\uploads\2023\08\POSADA_ISO_2.png" alt="Logo" class="w-42 h-42">
+      <!-- <img src="<?= $ruta ?>/wp-content\uploads\2023\08\POSADA_ISO_2.png" alt="Logo" class="w-42 h-42"> -->
 
-      <?php if ($logo) : ?>
+      <!-- <?php if ($logo) : ?>
         <a href="<?= esc_url(home_url('/')) ?>">
           <?= $logo ?>
         </a>
@@ -39,8 +39,7 @@ get_header();
         <a href="<?= esc_url(home_url('/')) ?>" class="text-pink2">
           <?= bloginfo('name') ?>
         </a>
-      <?php endif ?>
-
+      <?php endif ?> -->
 
       <!-- <?php
             wp_nav_menu(array(
@@ -50,33 +49,35 @@ get_header();
             ));
             ?> -->
 
-      <div class="flex">
-        <div class="cw-112 ch-100% text-pink2 flex text-center grid-items-center ">
-          <a href="#" class="btn-pink">Reservar</a>
-        </div>
-        <div class="cw-112 ch-100% text-pink2 flex text-center grid-items-center pl-20">
-          <p><a href="#" class="text-pink2">ES</a>/<a href="#" class="text-pink2">EN</a></p>
-        </div>
-        <div class="hamburger hamburger--spring opacity-100 [&.is-active_hamburger-inner:before]:bg-white">
-          <div class="hamburger-box">
-            <div class="hamburger-inner bg-pink2 after:bg-pink2 before:bg-pink2"></div>
+
+      <?php if (have_rows('header', 'option')) : ?>
+        <?php while (have_rows('header', 'option')) : the_row(); ?>
+          <?php $logo = get_sub_field('logo'); ?>
+          <?php if ($logo) : ?>
+            <a href="<?= esc_url(home_url('/')) ?>">
+              <img src="<?php echo esc_url($logo['url']); ?>" alt="<?php echo esc_attr($logo['alt']); ?>" class="w-42 h-42" />
+            </a>
+          <?php endif; ?>
+          <p class="text-pink2">
+            <?php the_sub_field('titulo'); ?>
+          </p>
+
+          <div class="flex">
+            <div class="cw-112 ch-100% text-pink2 flex text-center grid-items-center ">
+              <a href="<?php the_sub_field('link_boton_reservar'); ?>" class="btn-pink"><?php the_sub_field('texto_boton_reservar'); ?></a>
+            </div>
+            <div class="cw-112 ch-100% text-pink2 flex text-center grid-items-center pl-20">
+              <p><a href="#" class="text-pink2">ES</a>/<a href="#" class="text-pink2">EN</a></p>
+            </div>
+            <div class="hamburger hamburger--spring opacity-100 [&.is-active_hamburger-inner:before]:bg-white">
+              <div class="hamburger-box">
+                <div class="hamburger-inner bg-pink2 after:bg-pink2 before:bg-pink2"></div>
+              </div>
+            </div>
           </div>
-        </div>
-      </div>
+        <?php endwhile; ?>
+      <?php endif; ?>
     </div>
-
-
-    <?php if (have_rows('header', 'option')) : ?>
-      <?php while (have_rows('header', 'option')) : the_row(); ?>
-        <?php $logo = get_sub_field('logo'); ?>
-        <?php if ($logo) : ?>
-          <img src="<?php echo esc_url($logo['url']); ?>" alt="<?php echo esc_attr($logo['alt']); ?>" />
-        <?php endif; ?>
-        <?php the_sub_field('titulo'); ?>
-        <?php the_sub_field('texto_boton_reservar'); ?>
-        <?php the_sub_field('link_boton_reservar'); ?>
-      <?php endwhile; ?>
-    <?php endif; ?>
   </header>
 
   <?php
@@ -90,29 +91,32 @@ get_header();
   <div id="slidemenu" class="bg-pink2 w-100% h-100%">
     <div class="container flex justify-between items-center py-22">
 
-    <img src="<?= $ruta ?>/wp-content\uploads\2023\08\POSADA_ISO_2.png" alt="Logo" class="w-42 h-42">
+      <!-- <img src="<?= $ruta ?>/wp-content\uploads\2023\08\POSADA_ISO_2.png" alt="Logo" class="w-42 h-42"> -->
+      <?php if (have_rows('header', 'option')) : ?>
+        <?php while (have_rows('header', 'option')) : the_row(); ?>
+          <?php $logo = get_sub_field('logo'); ?>
+          <?php if ($logo) : ?>
+            <a href="<?= esc_url(home_url('/')) ?>">
+              <img src="<?php echo esc_url($logo['url']); ?>" alt="<?php echo esc_attr($logo['alt']); ?>" class="w-42 h-42" />
+            </a>
+          <?php endif; ?>
+          <p class="text-white">
+            <?php the_sub_field('titulo'); ?>
+          </p>
 
-      <?php if ($logo) : ?>
-        <a href="<?= esc_url(home_url('/')) ?>">
-          <?= $logo ?>
-        </a>
-      <?php else : ?>
-        <a href="<?= esc_url(home_url('/')) ?>" class="text-white">
-          <?= bloginfo('name') ?>
-        </a>
-      <?php endif ?>
-      <div class="flex">
-        <div class="cw-112 ch-100% text-white flex text-center grid-items-center ">
-          <a href="#" class="btn-white2">Reservar</a>
-        </div>
-        <div class="cw-112 ch-100% text-white flex text-center grid-items-center pl-20">
-          <p><a href="#" class="text-white">ES</a>/<a href="#" class="text-white">EN</a></p>
-        </div>
-        <div class="cw-112 ch-100% flex text-center grid-items-center close-btn text-white pl-20">
-          <h1>Cerrar</h1>
-        </div>
-      </div>
-
+          <div class="flex">
+            <div class="cw-112 ch-100% text-white flex text-center grid-items-center">
+              <a href="<?php the_sub_field('link_boton_reservar'); ?>" class="btn-white2"><?php the_sub_field('texto_boton_reservar'); ?></a>
+            </div>
+            <div class="cw-112 ch-100% text-white flex text-center grid-items-center pl-20">
+              <p><a href="#" class="text-white">ES</a>/<a href="#" class="text-white">EN</a></p>
+            </div>
+            <div class="cw-112 ch-100% flex text-center grid-items-center close-btn text-white pl-20">
+              <h1>Cerrar</h1>
+            </div>
+          </div>
+        <?php endwhile; ?>
+      <?php endif; ?>
     </div>
 
     <?= wp_nav_menu(
