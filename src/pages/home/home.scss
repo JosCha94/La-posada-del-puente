@@ -1,6 +1,6 @@
 .sec-banner-home {
-    h1 {
-        @apply text-162 text-center top-270 left-580 absolute;
+    h1{
+        @apply text-162 text-center top-270 left-500 absolute ;
 
         span {
             @apply font-EBGaramond
@@ -9,27 +9,30 @@
 }
 
 .div-bienvenida {
-    h2 {
+    h2 p {
         @apply text-40;
 
         span {
             @apply font-EBGaramond
         }
     }
+    p{
+      @apply text-22
+    }
 
     a {
-        @apply mt-34
+        @apply mt-34 text-22
     }
 
 }
 
 .div-oasis {
     p {
-        @apply text-20
+        @apply text-22
     }
 
     a {
-        @apply mt-34
+        @apply mt-34 text-22
     }
 }
 
@@ -45,12 +48,15 @@
 }
 
 .sec-desconexion {
-    h2 {
-        @apply text-120 mb-34;
+    h2 p{
+        @apply text-120 mb-100;
 
         span {
             @apply font-EBGaramond
         }
+    }
+    p{
+        @apply text-22;
     }
 
 }

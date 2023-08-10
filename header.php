@@ -25,14 +25,15 @@ get_header();
   <?php
   $ruta_actual = $_SERVER['REQUEST_URI'];
   $patron = "la-posada/";
-  $patron2 = "la-posada1/";
-  $miruta = '';
-  if (substr($ruta_actual, -strlen($patron)) === $patron) {
-    $miruta = "black";
-  } elseif (substr($ruta_actual, -strlen($patron)) === $patron2) {
-    $miruta = "white2";
+  $patron2 = "habitaciones/";
+  $patron3 = "habitacion85es/";
+  $color = '';
+  if (substr($ruta_actual, -strlen($patron)) === $patron || substr($ruta_actual, -strlen($patron2)) === $patron2) {
+    $color = "black";
+  } elseif (substr($ruta_actual, -strlen($patron)) === $patron3) {
+    $color = "white";
   } else {
-    $miruta = "pink2";
+    $color = "pink2";
   }
 
   ?>
@@ -66,38 +67,79 @@ get_header();
         <?php while (have_rows('header', 'option')) : the_row(); ?>
           <?php $logo = get_sub_field('logo'); ?>
           <?php if ($logo) : ?>
-            <a href="<?= esc_url(home_url('/')) ?>">
-              <!-- <img src="<?php echo esc_url($logo['url']); ?>" alt="<?php echo esc_attr($logo['alt']); ?>" class="w-42 h-42" /> -->
-              <?php
-              switch ($miruta) {
-                case 'black':
-                  echo '<img src="' . $ruta . '/wp-content/uploads/2023/08/POSADA_ISO_1.png" alt="Logo" class="w-42 h-42">';
+            <div class="w-360">
+              <a href="<?= esc_url(home_url('/')) ?>" class="inline-block">
+                <!-- <img src="<?php echo esc_url($logo['url']); ?>" alt="<?php echo esc_attr($logo['alt']); ?>" class="w-42 h-42" /> -->
+                <?php
+                switch ($color) {
+                  case 'black':
+                    echo '<img src="' . $ruta . '/wp-content/uploads/2023/08/POSADA_ISO_1.png" alt="Logo" class="w-42">';
 
-                  break;
-                case 'white':
-                  echo '<img src="' . $ruta . '/wp-content/uploads/2023/08/POSADA_ISO_3.png" alt="Logo" class="w-42 h-42">';
+                    break;
+                  case 'white':
+                    echo '<img src="' . $ruta . '/wp-content/uploads/2023/08/POSADA_ISO_3.png" alt="Logo" class="w-42">';
 
-                  break;
-                default:
-                  echo '<img src="' . $ruta . '/wp-content/uploads/2023/08/POSADA_ISO_2.png" alt="Logo" class="w-42 h-42">';
-              }
-              ?>
-            </a>
-
+                    break;
+                  default:
+                    echo '<img src="' . $ruta . '/wp-content/uploads/2023/08/POSADA_ISO_2.png" alt="Logo" class="w-42">';
+                }
+                ?>
+              </a>
+            </div>
           <?php endif; ?>
-          <p class="text-<?= $miruta ?>">
-            <?php the_sub_field('titulo'); ?>
+          <?php
+          switch ($color) {
+            case 'black':
+              echo '<p class="text-black">';
+
+              break;
+            case 'white':
+              echo '<p class="text-white">';
+
+              break;
+            default:
+              echo '<p class="text-pink2 text-24">';
+          }
+          ?>
+          <?php the_sub_field('titulo'); ?>
           </p>
           <div class="flex">
-            <div class="cw-112 ch-100% text-<?= $miruta ?> flex text-center grid-items-center ">
-              <a href="<?php the_sub_field('link_boton_reservar'); ?>" class="btn-<?= $miruta ?>"><?php the_sub_field('texto_boton_reservar'); ?></a>
+            <div class="cw-112 ch-100% flex text-center grid-items-center ">
+            <?php
+                switch ($color) {
+                  case 'black':
+                    echo '<a href="' . esc_url(get_sub_field('link_boton_reservar')) . '" class="btn-black">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+
+                    break;
+                  case 'white':
+                    echo '<a href="' . esc_url(get_sub_field('link_boton_reservar')) . '" class="btn-white2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+
+                    break;
+                  default:
+                  echo '<a href="' . esc_url(get_sub_field('link_boton_reservar')) . '" class="btn-pink2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+
+                }
+                ?>
             </div>
-            <div class="cw-112 ch-100% text-<?= $miruta ?> flex text-center grid-items-center pl-20">
-              <p><a href="#" class="text-<?= $miruta ?>">ES</a>/<a href="#" class="text-<?= $miruta ?>">EN</a></p>
+            <div class="cw-112 ch-100% text-<?= $color ?> flex text-center grid-items-center pl-20">
+              <p><a href="#" class="text-<?= $color ?>">ES</a>/<a href="#" class="text-<?= $color ?>">EN</a></p>
             </div>
             <div class="hamburger hamburger--spring opacity-100 [&.is-active_hamburger-inner:before]:bg-white">
               <div class="hamburger-box">
-                <div class="hamburger-inner bg-<?= $miruta ?> after:bg-<?= $miruta ?> before:bg-<?= $miruta ?>"></div>
+                <?php
+                switch ($color) {
+                  case 'black':
+                    echo '<div class="hamburger-inner bg-black after:bg-black before:bg-black"></div>';
+
+                    break;
+                  case 'white':
+                    echo '<div class="hamburger-inner bg-white after:bg-white before:bg-white"></div>';
+
+                    break;
+                  default:
+                    echo '<div class="hamburger-inner bg-pink2 after:bg-pink2 before:bg-pink2"></div>';
+                }
+                ?>
               </div>
             </div>
           </div>

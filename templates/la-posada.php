@@ -16,7 +16,7 @@ get_header();
 <?php if (have_rows('bienvenida')) : ?>
     <?php while (have_rows('bienvenida')) : the_row(); ?>
     <section class="w-full h-800 flex items-end justify-center sec-bienvenida">
-        <?php the_sub_field('titulo'); ?>
+        <h1><?php the_sub_field('titulo'); ?></h1>
     </section>
     <section class="flex h-490 section-1">
         <div class="w-50%">
@@ -30,7 +30,7 @@ get_header();
         </div>
     </section>
     <section class="flex h-620 section-2 mb-80">
-        <div class="w-50% flex items-center justify-center">
+        <div class="w-50% flex items-center justify-center text-22">
         <?php the_sub_field('texto_2'); ?>
         </div>
         <div class="w-50% pl-50">
@@ -41,17 +41,17 @@ get_header();
         </div>       
     </section>
     <section class="flex h-auto section-3 mb-80">
-        <div class="w-50% flex items-center justify-center">
+        <div class="w-50% flex items-center justify-center text-22">
         <?php the_sub_field('texto_3'); ?>
         </div>
-        <div class="w-50% pl-50">
+        <div class="w-50% pl-50 text-22">
         <?php the_sub_field('texto_4'); ?>
         </div>
     </section>
     <section class="flex items-center justify-center py-80">
         <div class="grid justify-items-center text-center sec-4-div">
-        <?php the_sub_field('titulo_parte_inferior'); ?>
-            <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee"><?php the_sub_field('texto_boton'); ?></a>
+       <h2><?php the_sub_field('titulo_parte_inferior'); ?></h2> 
+            <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee text-22"><?php the_sub_field('texto_boton'); ?></a>
         </div>
 
     </section>
