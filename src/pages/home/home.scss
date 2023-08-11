@@ -37,6 +37,13 @@
 }
 
 .sec-ambientes {
+    .div-ambiente{
+        background-size: cover !important;
+        @apply flex justify-center items-center;
+        h3{
+            @apply text-57 text-white; 
+        }
+    }
     h2 {
         @apply text-40 text-white;
 
