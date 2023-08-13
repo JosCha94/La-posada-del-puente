@@ -71,22 +71,13 @@ get_header();
 			<?php endif; ?>
 		</div>
 	</section>
-	<script>
-		circulo = document.getElementById("circulo");
-		carray = circulo.textContent.split('')
-		circulo.textContent = ''
-
-		for (var i = 0; i < carray.length; i++) {
-			circulo.innerHTML += '<span style="transform: rotate(' + ((i + 1) * 7) + 'deg)">' + carray[i] + '</span>'
-		}
-	</script>
 	<!-- AMBIENTES -->
 	<section class="bg-coffee sec-ambientes">
 		<?php if (have_rows('ambientes')) : ?>
 			<?php
-			$mt = 20;
+			$mt = 10;
 			while (have_rows('ambientes')) : the_row(); ?>
-			<p class="mt-20 mt-50 mt-80 mt-110" style="display:none;"></p>
+			<p class="mt-10 mt-80 mt-150 mt-220" style="display:none;"></p>
 				<div class="flex justify-end gap-40 div-ambienete ">
 					<?php if (have_rows('ambiente')) : ?>
 						<?php while (have_rows('ambiente')) : the_row(); ?>
@@ -94,13 +85,13 @@ get_header();
 							<?php $imagen = get_sub_field('imagen'); ?>
 							
 								<?php if ($imagen) : ?>
-									<div class="w-425 h-490 rounded-t-220 div-ambiente mt-<?php echo $mt?>" style="background: url(<?php echo esc_url($imagen['url']); ?>)">
+									<div class="w-425 h-690 rounded-t-220 div-ambiente mt-<?php echo $mt?>" style="background: url(<?php echo esc_url($imagen['url']); ?>)">
 									<h3><?php the_sub_field('titulo'); ?></h3>
 									<!-- <img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="w-425 h-490 rounded-t-220" /> -->
 									</div>
 								<?php endif; ?>
 							
-							<?php $mt = $mt + 30 ?>
+							<?php $mt = $mt + 70 ?>
 						<?php endwhile; ?>
 					<?php else : ?>
 						<?php // No rows found style="background: url(<?php echo esc_url($imagen['url'])

@@ -10,21 +10,16 @@
 
 .section-1{
     p {
-        @apply text-35 leading-18;
+        @apply leading-18;
 
         span {
-            @apply font-EBGaramond leading-18 text-40;
+            @apply font-EBGaramond text-60;
         }
     }
 }
 
-.sec-4-div{
-    h2 {
-        @apply text-80 mb-75;
-
-        span {
-            @apply font-EBGaramond
-        }
+.section-4,.section-3,.section-2{
+    span {
+        @apply font-EBGaramond;
     }
 }
-

@@ -1,0 +1,14 @@
+
+#semi-circulo span {
+    position: absolute;
+    text-align: center;
+    transform-origin: bottom center;
+    @apply h-820 w-20 mt-30;
+
+}
+
+.div2-descubrir{
+        span{
+            @apply font-EBGaramond text-55
+        }
+}
