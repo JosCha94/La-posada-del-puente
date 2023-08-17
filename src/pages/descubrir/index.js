@@ -5,7 +5,7 @@ import $ from "jquery";
         var texto = circulo.text();
         var radio = 50; // Radio del semicírculo
         var gradosPorLetra = 160 / texto.length;
-        var angulo = -90; // Ángulo inicial
+        var angulo = 278; // Ángulo inicial
     
         circulo.empty();
     

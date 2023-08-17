@@ -16,7 +16,10 @@ get_header();
 
                         <div class="w-1024 h-1024 rounded-50% absolute bg-coffee top-310 left-310"></div>
                     </div>
-                    <h1 class="absolute text-red text-140 top-650" id="semi-circulo"><?php the_sub_field('titulo'); ?></h1>
+                    <div class="absolute text-red text-140 top-650">
+                        <h1 id="semi-circulo"><?php the_sub_field('titulo'); ?></h1>
+                    </div>
+                    
                 </div>
             </section>
 
