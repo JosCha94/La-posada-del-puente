@@ -1,3 +1,28 @@
-.accept-form{
+.accept-form {
     @apply my-20;
+}
+
+.div-form-reserva .wpcf7 form {
+    input[type="date"] {
+        margin-left: 85%;
+        background: transparent;
+        @apply mb-80;
+    }
+
+    .ipt-form {
+        @apply mb-30;
+        border-bottom: 1.5px solid #ffa187;
+
+        input {
+            background: transparent;
+            border: none;
+        }
+
+        ;
+
+    }
+
+    input[type="submit"] {
+        @apply btn-pink2 bg-transparent;
+    }
 }
