@@ -105,21 +105,20 @@ get_header();
           </p>
           <div class="flex">
             <div class="cw-112 ch-100% flex text-center grid-items-center ">
-            <?php
-                switch ($color) {
-                  case 'black':
-                    echo '<a href="' . esc_url(get_sub_field('link_boton_reservar')) . '" class="btn-black">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+              <?php
+              switch ($color) {
+                case 'black':
+                  echo '<a href="' . esc_url(get_sub_field('link_boton_reservar')) . '" class="btn-black">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
 
-                    break;
-                  case 'white':
-                    echo '<a href="' . esc_url(get_sub_field('link_boton_reservar')) . '" class="btn-white2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  break;
+                case 'white':
+                  echo '<a href="' . esc_url(get_sub_field('link_boton_reservar')) . '" class="btn-white2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
 
-                    break;
-                  default:
+                  break;
+                default:
                   echo '<a href="' . esc_url(get_sub_field('link_boton_reservar')) . '" class="btn-pink2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
-
-                }
-                ?>
+              }
+              ?>
             </div>
             <div class="cw-112 ch-100% text-<?= $color ?> flex text-center grid-items-center pl-20">
               <p><a href="#" class="text-<?= $color ?>">ES</a>/<a href="#" class="text-<?= $color ?>">EN</a></p>
@@ -179,8 +178,15 @@ get_header();
             <div class="cw-112 ch-100% text-white flex text-center grid-items-center pl-20">
               <p><a href="#" class="text-white">ES</a>/<a href="#" class="text-white">EN</a></p>
             </div>
-            <div class="cw-112 ch-100% flex text-center grid-items-center close-btn text-white pl-20">
-              <h1>Cerrar</h1>
+            <div class="cw-112 ch-100% flex items-center justify-center pl-20">
+              <a href="#" onclick="return false;" class="close-btn text-white">
+
+                <svg width="29" height="21" viewBox="0 0 29 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="top" d="M26.7588 8.75H2.25879C1.2923 8.75 0.508789 9.53351 0.508789 10.5C0.508789 11.4665 1.2923 12.25 2.25879 12.25H26.7588C27.7253 12.25 28.5088 11.4665 28.5088 10.5C28.5088 9.53351 27.7253 8.75 26.7588 8.75Z" fill="#FFFFFF"></path>
+                  <path class="middle" d="M2.25879 4.08301H26.7588C27.7253 4.08301 28.5088 3.2995 28.5088 2.33301C28.5088 1.36652 27.7253 0.583008 26.7588 0.583008H2.25879C1.2923 0.583008 0.508789 1.36652 0.508789 2.33301C0.508789 3.2995 1.2923 4.08301 2.25879 4.08301Z" fill="#FFFFFF"></path>
+                  <path class="bottom" d="M26.7588 16.916H2.25879C1.2923 16.916 0.508789 17.6995 0.508789 18.666C0.508789 19.6325 1.2923 20.416 2.25879 20.416H26.7588C27.7253 20.416 28.5088 19.6325 28.5088 18.666C28.5088 17.6995 27.7253 16.916 26.7588 16.916Z" fill="#FFFFFF"></path>
+                </svg>
+              </a>
             </div>
           </div>
         <?php endwhile; ?>

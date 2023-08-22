@@ -16,31 +16,30 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => ge
 			</div>
 			<div class="w-40%">
 				<div class="mb-80">
-				<?php the_sub_field('direccion'); ?>
+					<?php the_sub_field('direccion'); ?>
 				</div>
 				<div>
 					<?php if (have_rows('sitios')) : ?>
-					<?php while (have_rows('sitios')) : the_row(); ?>
-					<a href="<?php the_sub_field('link'); ?>"class="text-pink2"><?php the_sub_field('clase'); ?></a><br>
-					<?php endwhile; ?>
-				<?php else : ?>
-					<?php // No rows found 
-					?>
-				<?php endif; ?>
+						<?php while (have_rows('sitios')) : the_row(); ?>
+							<a href="<?php the_sub_field('link'); ?>" class="text-pink2"><?php the_sub_field('clase'); ?></a><br>
+						<?php endwhile; ?>
+					<?php else : ?>
+						<?php // No rows found 
+						?>
+					<?php endif; ?>
 				</div>
-				
+
 			</div>
 			<div class="w-20% flex justify-end items-center">
 				<div>
-				<?php if (have_rows('redes')) : ?>
-					<?php while (have_rows('redes')) : the_row(); ?>						
-						
-						<a href="<?php the_sub_field('link'); ?>" target="_blank"><?php the_sub_field('icono'); ?></a> 
-					<?php endwhile; ?>
-				<?php else : ?>
-					<?php // No rows found 
-					?>
-				<?php endif; ?>
+					<?php if (have_rows('redes')) : ?>
+						<?php while (have_rows('redes')) : the_row(); ?>
+							<a href="<?php the_sub_field('link'); ?>" target="_blank" class="icons"><?php the_sub_field('icono'); ?></a>
+						<?php endwhile; ?>
+					<?php else : ?>
+						<?php // No rows found 
+						?>
+					<?php endif; ?>
 				</div>
 			</div>
 
