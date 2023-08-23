@@ -110,7 +110,7 @@ get_header();
 		<?php endif; ?>
 	</section>
 	<!-- DESCONEXION -->
-	<section class="bg-brown2 container pt-229 pb-209 text-center text-pink2 sec-desconexion">
+	<section class="bg-coffee2 container pt-229 pb-209 text-center text-pink2 sec-desconexion">
 		<?php if (have_rows('desconexion')) : ?>
 			<?php while (have_rows('desconexion')) : the_row(); ?>
 				<h2><?php the_sub_field('titulo'); ?></h2>
