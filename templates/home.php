@@ -61,7 +61,7 @@ get_header();
 					<div class="flex flex-col grid-items-center pt-107 text-center w-900 h-900 rounded-50% mt-400">
 						<?php $imagen = get_sub_field('imagen'); ?>
 						<?php if ($imagen) : ?>
-							<img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="rounded-50% w-324 h-340 mb-48" />
+							<img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="rounded-50% w-476 h-476 mb-48" />
 						<?php endif; ?>
 						<?php the_sub_field('texto'); ?>
 						<a href="<?php the_sub_field('link_boton'); ?>" class="btn-pink3"><?php the_sub_field('texto_boton'); ?></a>
