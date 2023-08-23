@@ -32,7 +32,7 @@ get_header();
                                     <div class="bg-white w-345 h-66"></div>
                                     <div class="pl-63 bg-white flex justify-end items-center w-full h-493 pr-125">
                                         <div>
-                                            <h2 class="text-brown text-50 mb-10"><?php the_sub_field('titulo'); ?></h2>
+                                            <h2 class="text-coffee text-50 mb-10"><?php the_sub_field('titulo'); ?></h2>
                                             <div class="text-22 mb-30">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
@@ -46,7 +46,7 @@ get_header();
                                 <div class="flex items-end">
                                     <div class="bg-white flex justify-center items-center w-481 h-493 rounded-t-50%">
                                         <div>
-                                            <h2 class="text-brown text-50 mb-10"><?php the_sub_field('titulo'); ?></h2>
+                                            <h2 class="text-coffee text-50 mb-10"><?php the_sub_field('titulo'); ?></h2>
                                             <div class="text-22 mb-30">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
@@ -78,7 +78,7 @@ get_header();
                                 <div class="flex items-top pr-112">
                                     <div class="bg-white flex justify-center items-center w-595 h-595 rounded-50%">
                                         <div>
-                                            <h2 class="text-brown text-50 mb-10"><?php the_sub_field('titulo'); ?></h2>
+                                            <h2 class="text-coffee text-50 mb-10"><?php the_sub_field('titulo'); ?></h2>
                                             <div class="text-22 mb-30">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
@@ -92,7 +92,7 @@ get_header();
                                 <div class=" w-481 flex flex-col items-start  pt-90">
                                     <div class="pl-63 bg-white flex justify-start items-center w-full h-493">
                                         <div>
-                                            <h2 class="text-brown text-50 mb-10"><?php the_sub_field('titulo'); ?></h2>
+                                            <h2 class="text-coffee text-50 mb-10"><?php the_sub_field('titulo'); ?></h2>
                                             <div class="text-22 mb-30">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>

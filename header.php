@@ -197,7 +197,7 @@ get_header();
       array(
         'menu' => 'Principal',
         'menu_class' => "header-menu-list pt-42 mx-30 h-full text-100 text-white",
-        'container_class' => "header-menu-list-container"
+        'container_class' => "header-menu-list-container vh-full"
       )
     ); ?>
   </div>
