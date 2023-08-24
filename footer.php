@@ -1,7 +1,7 @@
 <?php
 $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => get_bloginfo('name')]);
 ?>
-<footer class="py-77 md:py-100 bg-white text-pink2 flex container">
+<footer class="py-77 md:py-100 bg-white text-pink2 flex container border border-t-pink2">
 	<?php if (have_rows('footer', 'option')) : ?>
 		<?php while (have_rows('footer', 'option')) : the_row(); ?>
 			<div class="w-40% flex flex-col justify-center">
