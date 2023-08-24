@@ -7,3 +7,6 @@ $(document).ready(function() {
     // $('.div-form-reserva .wpcf7 form input[type="date"]').css('margin-left', '90%');
 
 });
+
+flatpickr(".arrival-time", {});
+flatpickr(".go_out-time", {});
