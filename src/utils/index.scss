@@ -1,3 +1,7 @@
+*{
+  @apply font-Helvetica;
+}
+
 // BARRA DE SCOLL
 body::-webkit-scrollbar {
     width: 6px;               /* width of the entire scrollbar */
