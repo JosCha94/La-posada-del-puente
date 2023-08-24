@@ -25,6 +25,14 @@
     }
 
 }
+// texto circular home
+#circulo span:nth-child(1) {
+    transform: rotate(5deg) !important;
+}
+
+#circulo span:nth-child(27) {
+    transform: rotate(187deg) !important;
+}
 
 #circulo span:nth-child(n+15):nth-child(-n+24) {
     @apply font-EBGaramond text-150;
