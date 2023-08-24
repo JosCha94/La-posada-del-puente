@@ -13,9 +13,36 @@
 }
 
 .style-btn{
+    color: #ffa187 !important;
     border-color: #ffa187 !important;
     border-top-right-radius: 80px !important;
     border-bottom-right-radius: 80px !important;
     border-top-left-radius: 80px !important;
     border-bottom-left-radius: 80px !important;
+}
+.style-btn::placeholder{
+    color: #ffa187 !important;
+}
+
+.flatpickr-calendar{
+    @apply mt-20;
+    border: 1px solid #ffa187 !important;
+    background-color: transparent !important;
+    .flatpickr-months{
+        .flatpickr-next-month svg,
+        .flatpickr-prev-month svg { fill: #ffa187;};
+        .flatpickr-month{
+            color: #ffa187;
+        }
+    }
+}
+.arrowUp::after,
+.arrowDown::after,
+.flatpickr-day,
+.flatpickr-weekday{
+    color: #ffa187 !important;
+}
+
+.flatpickr-day.today{
+    border-color: #ffa187 !important;
 }
