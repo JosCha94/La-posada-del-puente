@@ -1,3 +1,7 @@
+*{
+  @apply font-Helvetica;
+}
+
 // BARRA DE SCOLL
 body::-webkit-scrollbar {
     width: 6px;               /* width of the entire scrollbar */
@@ -21,4 +25,7 @@ body::-webkit-scrollbar {
 
 .index-1 {
     z-index: -1;
+}
+.bg-transparent{
+  background-color:transparent !important;
 }

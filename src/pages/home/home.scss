@@ -3,7 +3,8 @@
         @apply text-162 text-center top-270 left-460 absolute ;
 
         em {
-            @apply font-EBGaramond
+            @apply font-EBGaramond;
+   
         }
     }
 }
@@ -24,6 +25,14 @@
         @apply mt-34 text-22;
     }
 
+}
+// texto circular home
+#circulo span:nth-child(1) {
+    transform: rotate(5deg) !important;
+}
+
+#circulo span:nth-child(27) {
+    transform: rotate(187deg) !important;
 }
 
 #circulo span:nth-child(n+15):nth-child(-n+24) {
