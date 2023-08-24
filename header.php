@@ -108,15 +108,15 @@ get_header();
               <?php
               switch ($color) {
                 case 'black':
-                  echo '<a href="' . esc_url(get_sub_field('link_boton_reservar')) . '" class="btn-black">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="'.home_url().'/reservar/" class="btn-black">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
 
                   break;
                 case 'white':
-                  echo '<a href="' . esc_url(get_sub_field('link_boton_reservar')) . '" class="btn-white2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="'.home_url().'/reservar/" class="btn-white2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
 
                   break;
                 default:
-                  echo '<a href="' . esc_url(get_sub_field('link_boton_reservar')) . '" class="btn-pink2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="'.home_url().'/reservar/" class="btn-pink2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
               }
               ?>
             </div>
@@ -173,7 +173,7 @@ get_header();
 
           <div class="flex">
             <div class="cw-112 ch-100% text-white flex text-center grid-items-center">
-              <a href="<?php the_sub_field('link_boton_reservar'); ?>" class="btn-white2"><?php the_sub_field('texto_boton_reservar'); ?></a>
+              <a href="<?= home_url() ?>/reservar/" class="btn-white2"><?php the_sub_field('texto_boton_reservar'); ?></a>
             </div>
             <div class="cw-112 ch-100% text-white flex text-center grid-items-center pl-20">
               <p><a href="#" class="text-white">ES</a>/<a href="#" class="text-white">EN</a></p>
