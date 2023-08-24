@@ -4,11 +4,14 @@
     text-align: center;
     transform-origin: bottom center;
     @apply h-820 w-20 mt-30;
+}
 
+#semi-circulo span:nth-child(n+15):nth-child(-n+24) {
+    @apply font-EBGaramond text-150;
 }
 
 .div2-descubrir{
-        span{
+        em{
             @apply font-EBGaramond text-55
         }
 }
