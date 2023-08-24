@@ -1,38 +1,45 @@
 .sec-banner-home {
     h1{
-        @apply text-162 text-center top-270 left-500 absolute ;
+        @apply text-162 text-center top-270 left-460 absolute ;
 
-        span {
+        em {
             @apply font-EBGaramond
         }
     }
 }
 
 .div-bienvenida {
-    h2 p {
+    h2 p{
         @apply text-40;
 
-        span {
-            @apply font-EBGaramond
+        em {
+            @apply font-EBGaramond text-45;
         }
     }
     p{
-      @apply text-22
+      @apply text-22;
     }
 
     a {
-        @apply mt-34 text-22
+        @apply mt-34 text-22;
     }
 
 }
 
+#circulo span:nth-child(n+15):nth-child(-n+24) {
+    @apply font-EBGaramond text-150;
+}
+#circulo span:nth-child(n+41):nth-child(-n+50) {
+    @apply font-EBGaramond text-150;
+}
+
 .div-oasis {
     p {
-        @apply text-22
+        @apply text-22;
     }
 
     a {
-        @apply mt-34 text-22
+        @apply mt-34 text-22;
     }
 }
 
@@ -45,21 +52,20 @@
         }
     }
     h2 {
-        @apply text-40 text-white;
+        @apply text-50 text-white;
 
-        span {
-            @apply font-EBGaramond
+        em {
+            @apply font-EBGaramond text-55;
         }
     }
 
 }
-
 .sec-desconexion {
     h2 p{
         @apply text-120 mb-100;
 
-        span {
-            @apply font-EBGaramond
+        em {
+            @apply font-EBGaramond text-125;
         }
     }
     p{

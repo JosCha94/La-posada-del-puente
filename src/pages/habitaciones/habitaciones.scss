@@ -1,9 +1,9 @@
 
 .sec-habitaciones-1{
-    h1 p{
-        @apply text-80 ;
-        span{
-            @apply font-EBGaramond text-90
+    h1{
+        @apply text-140 ;
+        em{
+            @apply font-EBGaramond text-150;
         }
 
     }
