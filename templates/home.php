@@ -118,10 +118,10 @@ get_header();
 			<?php endwhile; ?>
 		<?php endif; ?>
 		<div class="flex mt-49 gap-20 flex justify-center">
-			<a href="#" class="btn-pink3 py-24 px-84 font-EBGaramond text-40 ">Llegada</a>
-			<a href="#" class="btn-pink3 py-24 px-84 font-EBGaramond text-40 ">salida</a>
-			<a href="#" class="btn-pink3 py-24 px-84 font-EBGaramond text-40 ">Huéspedes</a>
-			<a href="#" class="btn-pink3 py-24 px-84 font-EBGaramond text-40 ">Ver Disponibilidad</a>
+			<a href="#" class="btn-pink3 py-24 px-84 font-EBGaramond-Italic text-40 ">Llegada</a>
+			<a href="#" class="btn-pink3 py-24 px-84 font-EBGaramond-Italic text-40 ">salida</a>
+			<a href="#" class="btn-pink3 py-24 px-84 font-EBGaramond-Italic text-40 ">Huéspedes</a>
+			<a href="#" class="btn-pink3 py-24 px-84 font-EBGaramond-Italic text-40 ">Ver Disponibilidad</a>
 		</div>
 	</section>
 </main>

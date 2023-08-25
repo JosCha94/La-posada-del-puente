@@ -3,7 +3,7 @@
         @apply text-162 text-center top-270 left-460 absolute ;
 
         em {
-            @apply font-EBGaramond;
+            @apply font-EBGaramond-Italic;
    
         }
     }
@@ -14,7 +14,7 @@
         @apply text-40;
 
         em {
-            @apply font-EBGaramond text-45;
+            @apply font-EBGaramond-Italic text-45;
         }
     }
     p{
@@ -36,10 +36,10 @@
 }
 
 #circulo span:nth-child(n+15):nth-child(-n+24) {
-    @apply font-EBGaramond text-150;
+    @apply font-EBGaramond-Italic text-150;
 }
 #circulo span:nth-child(n+41):nth-child(-n+50) {
-    @apply font-EBGaramond text-150;
+    @apply font-EBGaramond-Italic text-150;
 }
 
 .div-oasis {
@@ -64,7 +64,7 @@
         @apply text-50 text-white;
 
         em {
-            @apply font-EBGaramond text-55;
+            @apply font-EBGaramond-Italic text-55;
         }
     }
 
@@ -74,7 +74,7 @@
         @apply text-120 mb-100;
 
         em {
-            @apply font-EBGaramond text-125;
+            @apply font-EBGaramond-Italic text-125;
         }
     }
     p{

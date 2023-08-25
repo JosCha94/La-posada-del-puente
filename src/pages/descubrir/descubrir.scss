@@ -10,11 +10,11 @@
     transform: translateX(-50%) translateY(-50%) rotate(276deg) !important;
 }
 #semi-circulo span:nth-child(n+15):nth-child(-n+24) {
-    @apply font-EBGaramond text-150;
+    @apply font-EBGaramond-Italic text-150;
 }
 
 .div2-descubrir{
         em{
-            @apply font-EBGaramond text-55
+            @apply font-EBGaramond-Italic text-55
         }
 }
