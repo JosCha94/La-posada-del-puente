@@ -160,6 +160,10 @@ export default defineConfig({
       'Heavy': ['Heavy', 'sans-serif'],
       'Luxura': ['Luxura', 'sans-serif'],
       'Wichita': ['Wichita', 'sans-serif'],
+      'EBGaramond': ['EBGaramond', 'sans-serif'],
+      'EBGaramond-Italic': ['EBGaramond Italic', 'sans-serif'],
+      'Helvetica': ['Helvetica', 'sans-serif'],
+
     },
     container: {
       center: true,

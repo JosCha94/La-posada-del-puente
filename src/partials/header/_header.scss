@@ -1,3 +1,58 @@
-header a{
-    color: black;
+
+header a {
+  color: black;
 }
+
+#slidemenu {
+  position: fixed;
+  right: -100%;
+  z-index: 999;
+  transition: all 1s;
+  overflow-y: scroll;
+
+
+  &.active-menu {
+    transform: translateX(0%);
+    right: 0;
+
+    /* Estilos de la barra de desplazamiento */
+    &::-webkit-scrollbar {
+      width: 6px;               
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background-color: #9c9c9c;    /* color of the scroll thumb */
+      border-radius: 20px;       /* roundness of the scroll thumb */
+      border: 1px solid transparent;  /* creates padding around scroll thumb */
+    }
+
+    &::-webkit-scrollbar-track {
+      background: #fcfcfc;    
+    }
+  }
+}
+
+.page-header {
+  background-color: transparent !important;
+  padding: 0px !important;
+}
+
+#menu-menu-principal-1 .menu-item a:hover {
+  @apply font-EBGaramond-Italic text-white text-110
+}
+
+.top {
+  transform: rotate(45deg) translate(25%, -15%);
+  transform-origin: center top;
+}
+
+.middle {
+  width: 0;
+  opacity: 0;
+}
+
+.bottom {
+  transform: rotate(-45deg) translate(-25%, -50%);
+  transform-origin: center top;
+}
+

@@ -1,0 +1,32 @@
+
+*{
+  @apply font-Helvetica;
+}
+
+// BARRA DE SCOLL
+body::-webkit-scrollbar {
+    width: 6px;               /* width of the entire scrollbar */
+  }
+  
+  body::-webkit-scrollbar-track {
+    background: #fcfcfc;        /* color of the tracking area */
+  }
+  
+  body::-webkit-scrollbar-thumb {
+    background-color: #212121;    /* color of the scroll thumb */
+    border-radius: 20px;       /* roundness of the scroll thumb */
+    border: 1px solid transparent;  /* creates padding around scroll thumb */
+    height: 125px;
+  }
+// -------------
+
+.vh-full {
+    height: 100vh;
+}
+
+.index-1 {
+    z-index: -1;
+}
+.bg-transparent{
+  background-color:transparent !important;
+}

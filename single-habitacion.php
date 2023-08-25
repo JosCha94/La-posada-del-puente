@@ -2,39 +2,79 @@
 
 get_header();
 
-$banner_principal = get_field('banner_principal');
-$our_purpose = get_field('our_purpose');
-$our_company = get_field('our_company');
-$our_values = get_field('our_values');
-$our_fair = get_field('our_fair');
-
 ?>
 
 <main>
-    <?php
-    $banner_imagen = $banner_principal["imagen"];
-    $banner_imagen_url = $banner_imagen ? $banner_imagen["url"] : null;
-    $banner_titulo = $banner_principal["titulo"];
-    $banner_texto = $banner_principal["texto"];
-    ?>
-    <section class="md:min-h-1000 min-h-610 bg-cover flex md:items-center bg-about justify-end px-15 md:px-0" style="background-image:url(<?= $banner_imagen_url; ?>)">
-        <div class="max-w-1074 w-full mx-auto">
-            <div class="max-w-369 w-full ml-a">
-                <?php if ($banner_titulo) : ?>
-                    <h2 class="text-green font-extrabold font-Luxura uppercase mb-15 md:text-54 text-28 mt-100 md:mt-0">
-                        <?= $banner_titulo; ?>
-                    </h2>
-                <?php endif; ?>
-                <?php if ($banner_texto) : ?>
-                    <div class="text-14 leading-18 max-w-137 md:max-w-full md:text-18 md:leading-26 text-gray">
-                        <?= $banner_texto; ?>
+    <section class="w-100% relative sec1-habi">
+        <?php if (have_rows('banner')) : ?>
+            <?php while (have_rows('banner')) : the_row(); ?>
+                <?php $imagen_de_fondo = get_sub_field('imagen_de_fondo'); ?>
+                <?php if ($imagen_de_fondo) : ?>
+                    <img class="w-100% h-100" src="<?php echo esc_url($imagen_de_fondo['url']); ?>" alt="<?php echo esc_attr($imagen_de_fondo['alt']); ?>" />
+                    <div class="titulo-banner-habitacion gap-30 flex items-center justify-center absolute">
+                        <div class="w-88 h-88 rounded-50% bg-transparent flex items-center justify-center ">
+                            <?php the_sub_field('numero_habitacion'); ?>
+                        </div>
+                        <h1 class="text-140"><?php the_sub_field('titulo'); ?></h1>
+
                     </div>
+
                 <?php endif; ?>
-            </div>
-        </div>
+
+
+            <?php endwhile; ?>
+        <?php endif; ?>
     </section>
+    <section class="container sec2-habi relative">
+        <?php if (have_rows('detalle')) : ?>
+            <?php while (have_rows('detalle')) : the_row(); ?>
+                <div class="absolute div-btn-volver">
+                    <a href="<?= home_url(); ?>/habitaciones/" class="btn-volver text-coffee"><?php the_sub_field('texto_boton_volver'); ?></a>
+                </div>
 
-
+                <div class="flex relative div-mb">
+                    <div class="w-50% div-center">
+                        <?php $imagen_plano = get_sub_field('imagen_plano'); ?>
+                        <?php if ($imagen_plano) : ?>
+                            <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="absolute" />
+                        <?php endif; ?>
+                    </div>
+                    <div class="w-50% texto-habi">
+                        <?php the_sub_field('frase'); ?>
+                    </div>
+                </div>
+                <div class="flex relative div-mb">
+                    <div class="w-50% div-center">
+                        <div class="div-caracteristicas">
+                            <h3><?php the_sub_field('titulo_caracteristicas'); ?></h3>
+                            <?php the_sub_field('texto_caracteristicas'); ?>
+                        </div>
+                    </div>
+                    <div class="w-50%">
+                        <?php $imagen_caracteristicas = get_sub_field('imagen_caracteristicas'); ?>
+                        <?php if ($imagen_caracteristicas) : ?>
+                            <img src="<?php echo esc_url($imagen_caracteristicas['url']); ?>" alt="<?php echo esc_attr($imagen_caracteristicas['alt']); ?>" class="w-481 h-716 absolute" />
+                    </div>
+                </div>
+            <?php endif; ?>
+        <?php endwhile; ?>
+    <?php endif; ?>
+    </section>
+    <section class="sec3-habi">
+        <?php if (have_rows('galeria')) : ?>
+            <?php while (have_rows('galeria')) : the_row(); ?>
+                <?php $galeria_images = get_sub_field('galeria'); ?>
+                <?php if ($galeria_images) :  ?>
+                    <?php foreach ($galeria_images as $galeria_image) : ?>
+                        <!-- <a href="<?php echo esc_url($galeria_image['url']); ?>"> -->
+                        <img src="<?php echo esc_url($galeria_image['sizes']['thumbnail']); ?>" alt="<?php echo esc_attr($galeria_image['alt']); ?>" class="w-100%" />
+                        <!-- </a> -->
+                        <p><?php echo esc_html($galeria_image['caption']); ?></p>
+                    <?php endforeach; ?>
+                <?php endif; ?>
+            <?php endwhile; ?>
+        <?php endif; ?>
+    </section>
 </main>
 
 <?php

@@ -1,0 +1,73 @@
+.div-btn-volver{
+    z-index: 900;
+}
+
+.sec1-habi {
+    height: 100vh;
+    margin-bottom: calc(100vw*(90/var(--width-base)));
+
+    img {
+        height: 100vh;
+    }
+
+    .titulo-banner-habitacion {
+        top: calc(100vw*(300/var(--width-base)));
+        left: calc(100vw*(360/var(--width-base)));
+        flex-direction: column;
+
+        div {
+            border: 1px solid #FFFFFF;
+            color: #FFFFFF;
+        }
+        h1{
+            color: #FFFFFF;
+            em{
+                @apply font-EBGaramond-Italic text-160;
+            }
+        }
+    }
+}
+
+.sec2-habi,
+.div-mb {
+    margin-bottom: calc(100vw*(50/var(--width-base)));
+}
+
+.div-center {
+    display: flex;
+    justify-content: center;
+
+}
+
+.div-caracteristicas {
+    margin-top: calc(100vw*(200/var(--width-base)));
+    ;
+
+    h3 {
+        @apply font-bold text-25 mb-20;
+    }
+
+    p {
+        @apply text-22;
+    }
+}
+
+.texto-habi {
+    @apply text-35 text-coffee leading-45;
+
+    em {
+        @apply font-EBGaramond-Italic text-40;
+    }
+}
+
+.sec3-habi {
+    margin-left: calc(100vw*(30/var(--width-base)));
+    margin-right: calc(100vw*(30/var(--width-base)));
+    margin-top: calc(100vw*(300/var(--width-base)));
+    margin-bottom: calc(100vw*(50/var(--width-base)));
+
+    img {
+        height: calc(100vw*(850/var(--width-base)));
+        ;
+    }
+}
