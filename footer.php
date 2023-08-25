@@ -1,28 +1,6 @@
 <?php
 $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => get_bloginfo('name')]);
 ?>
-<<<<<<< HEAD
-<footer class="pt-77 md:pt-112 bg-green text-white">
-<?php if ( have_rows( 'footer', 'option' ) ) : ?>
-	<?php while ( have_rows( 'footer', 'option' ) ) : the_row(); ?>
-		<?php the_sub_field( 'titulo_logo' ); ?>
-		<?php $imagen_logo = get_sub_field( 'imagen_logo' ); ?>
-		<?php if ( $imagen_logo ) : ?>
-			<img src="<?php echo esc_url( $imagen_logo['url'] ); ?>" alt="<?php echo esc_attr( $imagen_logo['alt'] ); ?>" />
-		<?php endif; ?>
-		<?php the_sub_field( 'texto_volver_al_inicio' ); ?>
-		<?php the_sub_field( 'direccion' ); ?>
-		<?php if ( have_rows( 'redes' ) ) : ?>
-			<?php while ( have_rows( 'redes' ) ) : the_row(); ?>
-				<?php the_sub_field( 'clase' ); ?>
-				<?php the_sub_field( 'link' ); ?>
-			<?php endwhile; ?>
-		<?php else : ?>
-			<?php // No rows found ?>
-		<?php endif; ?>
-	<?php endwhile; ?>
-<?php endif; ?>
-=======
 <footer class="py-77 md:py-100 bg-white text-pink2 flex container border border-t-pink2">
 	<?php if (have_rows('footer', 'option')) : ?>
 		<?php while (have_rows('footer', 'option')) : the_row(); ?>
@@ -67,7 +45,6 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => ge
 
 		<?php endwhile; ?>
 	<?php endif; ?>
->>>>>>> 1f2dc10fe411b67a726cf6b8c0056adb28db338f
 </footer>
 
 <?php
