@@ -1,0 +1,82 @@
+.flatpickr-calendar{
+  @apply p-50 rounded-100 w-450 ;
+  .flatpickr-months{
+    @apply flex ; 
+   .flatpickr-month{
+    @apply w-full flex mb-20 justify-center align-center ;
+    .flatpickr-current-month{
+      @apply w-full l-0;
+      .flatpickr-monthDropdown-months{
+          @apply text-25 text-center font-Helvetica uppercase p-0;
+          appearance: none;
+          -webkit-appearance: none;
+	        -moz-appearance: none;
+          .-ms-expand{
+            display: none;
+          }
+      }
+      .numInputWrapper{
+        @apply text-25 font-Helvetica;
+      }
+
+    }
+  }
+
+  .flatpickr-prev-month{
+    @apply relative;
+  }
+  .flatpickr-next-month{
+    @apply relative ;
+  }
+}
+}
+  .flatpickr-innerContainer {
+    @apply w-full;
+    .flatpickr-rContainer {
+      @apply w-full ;
+
+      .flatpickr-weekdays {
+        @apply w-full hidden;
+
+        .flatpickr-weekday {
+          @apply font-Visuelt text-10 text-primary;
+
+          @screen md {
+            @apply text-18;
+          }
+
+        }
+
+        .flatpickr-weekdaycontainer {
+          @apply grid grid-cols-7;
+        }
+      }
+      .flatpickr-days {
+        @apply w-full font-Helvetica;
+
+        .dayContainer {
+          @apply w-full grid grid-cols-7 ;
+          min-width: 100%;
+
+
+          .flatpickr-day {
+            @apply text-10 font-Helvetica text-green-200 leading-normal h-20 w-20 max-w-35 flex items-center pt-2 justify-center font-600 font-Helvetica;
+            
+            &.flatpickr-disabled{
+              @apply text-gray;
+            }
+            &.today {
+              @apply border-hplz ;
+            }
+            &.selected{
+              @apply bg-primary text-white ;
+            }
+
+            @screen md {
+              @apply text-14 h-32 w-32 ;
+            }
+          }
+        }
+      }
+    }
+  }
