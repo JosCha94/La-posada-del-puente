@@ -1,11 +1,14 @@
 .sec-banner-home {
     h1{
-        @apply text-162 text-center top-270 left-460 absolute ;
+        @apply text-162 text-center top-270 left-460 absolute;
+      p{
+          @apply font-Helvetica;
+          em {
+              @apply font-EBGaramond;
+      
+          }
+      }
 
-        em {
-            @apply font-EBGaramond;
-   
-        }
     }
 }
 
