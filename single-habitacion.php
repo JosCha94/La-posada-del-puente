@@ -29,8 +29,7 @@ get_header();
         <?php if (have_rows('detalle')) : ?>
             <?php while (have_rows('detalle')) : the_row(); ?>
                 <div class="absolute div-btn-volver">
-                    <a href="<?php the_sub_field('link_boton_volver'); ?>" class="btn-volver text-coffee"><?php the_sub_field('texto_boton_volver'); ?></a>
-
+                    <a href="<?= home_url(); ?>/habitaciones/" class="btn-volver text-coffee"><?php the_sub_field('texto_boton_volver'); ?></a>
                 </div>
 
                 <div class="flex relative div-mb">

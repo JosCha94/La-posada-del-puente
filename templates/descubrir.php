@@ -51,7 +51,7 @@ get_header();
 
     </section>
 
-    <section class="container descubrir-sec">
+    <section class="container descubrir-sec mb-30">
         <!-- GALERIA -->
         <?php if (have_rows('galeria')) : ?>
             <?php while (have_rows('galeria')) : the_row(); ?>
