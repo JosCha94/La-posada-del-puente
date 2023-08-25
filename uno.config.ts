@@ -174,6 +174,7 @@ export default defineConfig({
       'Luxura': ['Luxura', 'sans-serif'],
       'Wichita': ['Wichita', 'sans-serif'],
       'EBGaramond': ['EBGaramond', 'sans-serif'],
+      'EBGaramond-Italic':['EBGaramond Italic','sans-serif'],
       'Helvetica': ['Helvetica', 'sans-serif'],
     },
     container: {

@@ -22,7 +22,7 @@
         h1{
             color: #FFFFFF;
             em{
-                @apply font-EBGaramond text-160;
+                @apply font-EBGaramond-Italic text-160;
             }
         }
     }
@@ -56,7 +56,7 @@
     @apply text-35 text-coffee leading-45;
 
     em {
-        @apply font-EBGaramond text-40;
+        @apply font-EBGaramond-Italic text-40;
     }
 }
 
