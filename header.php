@@ -169,7 +169,7 @@ get_header();
               <img src="<?= $ruta ?>/wp-content\uploads\2023\08\POSADA_ISO_3.png" alt="Logo" class="w-42 h-42">
             </a>
           <?php endif; ?>
-          <p class="text-white">
+          <p class="titu text-white">
             <?php the_sub_field('titulo'); ?>
           </p>
 
