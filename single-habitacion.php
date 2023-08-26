@@ -36,7 +36,7 @@ get_header();
                     <div class="w-50% div-center">
                         <?php $imagen_plano = get_sub_field('imagen_plano'); ?>
                         <?php if ($imagen_plano) : ?>
-                            <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="absolute" />
+                            <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="absolute img-plano" />
                         <?php endif; ?>
                     </div>
                     <div class="w-50% texto-habi">
@@ -44,7 +44,7 @@ get_header();
                     </div>
                 </div>
                 <div class="flex relative div-mb">
-                    <div class="w-50% div-center">
+                    <div class="w-50%">
                         <div class="div-caracteristicas">
                             <h3><?php the_sub_field('titulo_caracteristicas'); ?></h3>
                             <?php the_sub_field('texto_caracteristicas'); ?>
@@ -61,6 +61,7 @@ get_header();
     <?php endif; ?>
     </section>
     <section class="sec3-habi">
+        <div class="slide-ambientes">
         <?php if (have_rows('galeria')) : ?>
             <?php while (have_rows('galeria')) : the_row(); ?>
                 <?php $galeria_images = get_sub_field('galeria'); ?>
@@ -69,11 +70,12 @@ get_header();
                         <!-- <a href="<?php echo esc_url($galeria_image['url']); ?>"> -->
                         <img src="<?php echo esc_url($galeria_image['sizes']['thumbnail']); ?>" alt="<?php echo esc_attr($galeria_image['alt']); ?>" class="w-100%" />
                         <!-- </a> -->
-                        <p><?php echo esc_html($galeria_image['caption']); ?></p>
+                        <!-- <p><?php echo esc_html($galeria_image['caption']); ?></p> -->
                     <?php endforeach; ?>
                 <?php endif; ?>
             <?php endwhile; ?>
         <?php endif; ?>
+        </div>
     </section>
 </main>
 
