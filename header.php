@@ -87,22 +87,24 @@ get_header();
               </a>
             </div>
           <?php endif; ?>
-          <?php
+          <a href="<?= $ruta ?>">
+          <?php      
           switch ($color) {
             case 'black':
-              echo '<p class="text-black">';
+              echo '<p class="titu text-black">';
 
               break;
             case 'white':
-              echo '<p class="text-white">';
+              echo '<p class="titu text-white">';
 
               break;
             default:
-              echo '<p class="text-pink2 text-24">';
+              echo '<p class="titu text-pink2">';
           }
           ?>
           <?php the_sub_field('titulo'); ?>
           </p>
+          </a>
           <div class="flex">
             <div class="cw-112 ch-100% flex text-center grid-items-center ">
               <?php
