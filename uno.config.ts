@@ -175,6 +175,7 @@ export default defineConfig({
       'Wichita': ['Wichita', 'sans-serif'],
       'EBGaramond': ['EBGaramond', 'sans-serif'],
       'EBGaramond-Italic':['EBGaramond Italic','sans-serif'],
+      'EBGaramond-Bold':['EBGaramond Bold','sans-serif'],
       'Helvetica': ['Helvetica', 'sans-serif'],
     },
     container: {

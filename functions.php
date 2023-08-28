@@ -1,5 +1,10 @@
 <?php
 
+define('POSADA_URL', site_url("/"));
+define('POSADA_URL_DIR', get_stylesheet_directory_uri());
+define('POSADA_PATH_DIR', plugin_dir_path(__FILE__));
+define('POSADA_TEXT_DOMAIN', 'posada');
+
 if (!defined('ABSPATH')) {
   exit; // Exit if accessed directly.
 }

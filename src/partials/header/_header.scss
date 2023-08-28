@@ -2,11 +2,57 @@ header a {
   color: black;
 }
 
+.menu-page{
+  @apply pl-103 pr-103
+}
+
+.header-menu-list-container > ul > li > a{
+  @apply gap-50 flex items-center;
+}
+
+.hamburger{
+  @apply ml-45;
+  img{
+    @apply w-30 h-36 object-contain;
+  }
+}
+
+.close-btn img{
+  @apply w-30 h-36 object-contain;
+}
+
+.language{
+  @apply text-20;
+}
+
+.language_link.is-active{
+  @apply font-EBGaramond-Italic text-22 mr-4;
+}
+
+.header-menu-list-container > ul > li > a::after{
+  content: "";
+  opacity: 0;
+  display: block;
+  @apply w-290 h-72;
+  background-image: var(--image-icon-after);
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+#menu-menu-principal-1 .menu-item a:hover::after{
+  opacity: 1;
+}
+
 .titu{
   @apply text-24;
   em{
-    font-weight: 600;
+    font-weight: bold;
+    font-style: normal;
   }
+}
+
+.menu-page-open{
+  @apply pl-63 pr-63  
 }
 
 #slidemenu {
