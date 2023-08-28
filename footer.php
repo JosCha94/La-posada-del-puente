@@ -18,10 +18,10 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => ge
 				<div class="mb-80">
 					<?php the_sub_field('direccion'); ?>
 				</div>
-				<div class="font-EBGaramond-Italic">
+				<div>
 					<?php if (have_rows('sitios')) : ?>
 						<?php while (have_rows('sitios')) : the_row(); ?>
-							<a href="<?php the_sub_field('link'); ?>" class="text-pink2"><?php the_sub_field('clase'); ?></a><br>
+							<a href="<?php the_sub_field('link'); ?>" class="text-pink2 font-EBGaramond-Italic"><?php the_sub_field('clase'); ?></a><br>
 						<?php endwhile; ?>
 					<?php else : ?>
 						<?php // No rows found 
