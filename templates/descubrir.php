@@ -56,17 +56,23 @@ get_header();
         <?php if (have_rows('galeria')) : ?>
             <?php while (have_rows('galeria')) : the_row(); ?>
                 <?php $galeria_images = get_sub_field('galeria'); ?>
-                <p class="w-866 w-405" style="display:none">p</p>
-                <div class="flex ">
+                <p class="w-1100 w-500" style="display:none">p</p>
+                <div class="flex gap-x-10 gap-y-20 flex-wrap">
                     <?php if ($galeria_images) :  ?>
-                        <?php $w = '405'; ?>
-                        <?php foreach ($galeria_images as $galeria_image) : ?>
+                        <?php $w = '500'; ?>
+                        <?php
+                        $indice = 1;
+                        foreach ($galeria_images as $galeria_image) : ?>
                             <a href="<?php echo esc_url($galeria_image['url']); ?>">
-                                <img src="<?php echo esc_url($galeria_image['sizes']['thumbnail']); ?>" alt="<?php echo esc_attr($galeria_image['alt']); ?>" class="w-<?= $w ?> h-400" />
+                                <img src="<?php echo esc_url($galeria_image['sizes']['thumbnail']); ?>" alt="<?php echo esc_attr($galeria_image['alt']); ?>" class="w-<?= $w ?> h-500" />
                             </a>
                             <p><?php echo esc_html($galeria_image['caption']); ?></p>
 
-                            <?php ($w == '405') ? $w = '866' : $w = '405'; ?>
+                            <?php 
+                            $indice++;
+                            ($indice == 4) ? $w = '500' : $w = '1100';                             
+                            ?>
+
                         <?php endforeach; ?>
                     <?php endif; ?>
                 </div>

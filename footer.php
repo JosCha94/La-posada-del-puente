@@ -11,7 +11,7 @@ if (substr($ruta_actual, -strlen($patron)) === $patron) {
 <?php
 $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => get_bloginfo('name')]);
 ?>
-<footer class="py-77 md:py-100 bg-white text-pink2 flex container border border-t-pink2">
+<footer class="py-77 md:py-100 bg-white text-pink2 flex pl-60 pr-60 border border-t-pink2">
 	<?php if (have_rows('footer', 'option')) : ?>
 		<?php while (have_rows('footer', 'option')) : the_row(); ?>
 			<div class="w-40% flex flex-col justify-center">
@@ -42,11 +42,12 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => ge
 				</div>
 
 			</div>
-			<div class="w-20% flex justify-end items-center">
+			<div class="w-20% flex justify-end items-start
+			">
 				<div>
 					<?php if (have_rows('redes')) : ?>
 						<?php while (have_rows('redes')) : the_row(); ?>
-							<a href="<?php the_sub_field('link'); ?>" target="_blank" class="w-60 h-60 border border-pink2 rounded-50% text-30 flex items-center justify-center my-10"><?php the_sub_field('icono'); ?></a>
+							<a href="<?php the_sub_field('link'); ?>" target="_blank" class="w-47 h-47 border border-pink2 rounded-50% text-30 flex items-center justify-center my-10"><?php the_sub_field('icono'); ?></a>
 						<?php endwhile; ?>
 					<?php else : ?>
 						<?php // No rows found 
