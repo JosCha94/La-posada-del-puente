@@ -1,28 +1,39 @@
-.sec-bienvenida {
-    h1 {
-        @apply text-140 mb-220;
-
-        em {
-            @apply font-EBGaramond-Italic text-150;
-        }
+.contain-posada{
+  .sec-bienvenida {
+      h1 {
+          @apply text-140 mb-220;
+  
+          em {
+              @apply font-EBGaramond-Italic text-150;
+          }
+      }
+  }
+  .section-1{
+      p {
+          @apply leading-55;
+          em {
+              @apply font-EBGaramond-Italic text-55;
+          }
+      }
+  }
+  
+  .section-2{
+      p{
+          @apply font-EBGaramond-Italic font-600;
+      }
+  }
+  
+  .section-3{
+      @apply font-EBGaramond-Italic;
+  }
+  
+  .section-4 {
+    p{
+        @apply font-Helvetica text-70;
     }
-}
-
-.section-1{
-    p {
-        @apply leading-25;
-
-        em {
-            @apply font-EBGaramond-Italic text-60;
-        }
+    em {
+      @apply font-EBGaramond-Italic text-85 ;
     }
+  }
 }
-
-.section-3,.section-2{
-    @apply font-EBGaramond-Italic;
-}
-
-.section-4 em {
-        @apply font-EBGaramond-Italic text-85;
-    
-}
+  
