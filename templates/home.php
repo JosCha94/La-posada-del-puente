@@ -98,7 +98,7 @@ get_header();
 						?>
 					<?php endif; ?>
 				</div>
-				<div class="container flex mt-80 pb-80">
+				<div class="container flex mt-15 pb-150">
 					<div class="w-60%">
 						<h2><?php the_sub_field('texto'); ?></h2>
 					</div>
@@ -118,10 +118,10 @@ get_header();
 			<?php endwhile; ?>
 		<?php endif; ?>
 		<div class="flex mt-49 gap-20 flex justify-center">
-			<a href="#" class="btn-pink3 py-24 px-84 font-EBGaramond-Italic text-40 ">Llegada</a>
-			<a href="#" class="btn-pink3 py-24 px-84 font-EBGaramond-Italic text-40 ">salida</a>
-			<a href="#" class="btn-pink3 py-24 px-84 font-EBGaramond-Italic text-40 ">Huéspedes</a>
-			<a href="#" class="btn-pink3 py-24 px-84 font-EBGaramond-Italic text-40 ">Ver Disponibilidad</a>
+			<a href="#" onclick="return false;" class="btn-pink3 py-18 px-114 font-EBGaramond-Italic text-28 ">Llegada</a>
+			<a href="#" onclick="return false;" class="btn-pink3 py-18 px-114 font-EBGaramond-Italic text-28 ">salida</a>
+			<a href="#" onclick="return false;" class="btn-pink3 py-18 px-114 font-EBGaramond-Italic text-28 ">Huéspedes</a>
+			<a href="#" onclick="return false;" class="btn-pink3 py-18 px-114 font-EBGaramond-Italic text-28 ">Ver Disponibilidad</a>
 		</div>
 	</section>
 </main>
