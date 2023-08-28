@@ -25,8 +25,8 @@ get_header();
                                     <?php endif; ?>
                                 </div>
                                 <div class="w-88 h-88 absolute rounded-50% bg-coffee flex items-center justify-center top-670 left-254 text-22">
-                                        <?php the_sub_field('numero_habitacion'); ?>
-                                    </div>
+                                    <?php the_sub_field('numero_habitacion'); ?>
+                                </div>
                                 <div class=" w-643 flex flex-col items-end ml-300 pt-219">
                                     <div class="bg-white w-182 h-66"></div>
                                     <div class="bg-white w-345 h-66"></div>
@@ -106,11 +106,11 @@ get_header();
                                     <?php the_sub_field('numero_habitacion'); ?>
                                 </div>
                                 <div>
-                                <?php $imagen = get_sub_field('imagen'); ?>
+                                    <?php $imagen = get_sub_field('imagen'); ?>
                                     <?php if ($imagen) : ?>
                                         <img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="w-481 h-716" />
                                     <?php endif; ?>
-                                    
+
                                 </div>
                             </div>
                         <?php endif; ?>
