@@ -12,6 +12,7 @@ get_header();
 <style>
   .contain-politicas h2 {
     color: #ffa187;
+    margin-top: 30px;
   }
 
   .contain-politicas p {
@@ -20,7 +21,7 @@ get_header();
 </style>
 
 <main>
-  <section class="contain-politicas ">
+  <section class="contain-politicas py-100 container ">
     <h1 class="text-120 text-pink2">Politicas de Privacidad</h1>
     <?= $texto ?>
   </section>
