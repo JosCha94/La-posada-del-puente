@@ -1,17 +1,16 @@
-.div-form-reserva .wpcf7 form {
-    input[type="date"] {
-        margin-left: 85%;
-        background: transparent;
-        @apply mb-80;
-    }
-
+.div-form-reserva {
+  .date-today{
+    @apply flex justify-end mb-80 mt-30;
+  }
+  .wpcf7 form {
     .ipt-form {
         @apply mb-30;
         border-bottom: 1.5px solid #ffa187;
-
+         
         input {
-            background: transparent;
-            border: none;
+          @apply color-pink2;
+          background: transparent;
+          border: none;
         }
     }
 
@@ -22,6 +21,7 @@
     .wpcf7-response-output {
         display: none;
       }
+    }
 }
 
 .politicas {
