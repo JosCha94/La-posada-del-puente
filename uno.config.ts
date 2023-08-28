@@ -123,7 +123,7 @@ export default defineConfig({
       'btn-coffee':'btn btn-small2 border border-coffee text-coffee hover:text-pink2 hover:bg-coffee font-normal',
       'btn-white2':'btn btn-small2 border border-white text-white hover:text-pink2 hover:bg-white font-normal',
       'btn-pink2':'btn btn-small2 border border-pink2 text-pink2 hover:text-white hover:bg-pink2 font-normal',
-      'btn-pink3':'btn btn-small2 border border-pink2 text-pink2 hover:text-white hover:border-white font-normal',
+      'btn-pink3':'btn btn-small2 border border-pink2 text-pink2 hover:text-white hover:border-white font-normal focus:text-pink2',
       'btn-black':'btn btn-small2 border border-black text-black hover:text-white hover:bg-black font-normal',
 
 
