@@ -110,7 +110,7 @@ get_header();
               <?php
               switch ($color) {
                 case 'black':
-                  echo '<a href="' . home_url() . '/reservar/" class="btn-black">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="' . home_url() . '/reservar/" class="btn-reserve btn-reserve3">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
 
                   break;
                 case 'white':
@@ -118,18 +118,25 @@ get_header();
 
                   break;
                 default:
-                  echo '<a href="' . home_url() . '/reservar/" class="btn-pink2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="' . home_url() . '/reservar/" class="btn-reserve btn-reserve1">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
               }
               ?>
             </div>
-            <div class="cw-112 ch-100% text-<?= $color ?> flex text-center grid-items-center pl-20 language">
-              <p>
-                <a href="#" class="language_link is-active text-<?= $color ?>">ES</a>/
-                <a href="#" class="language_link text-<?= $color ?>">EN</a>
+            <div class="cw-112 ch-100% text-<?= $color ?> flex text-center grid-items-center px-22">
+              <p class="language">
+                <a href="#" class="language__link is-active text-<?= $color ?>">ES</a> /
+                <a href="#" class="language__link text-<?= $color ?>">EN</a>
               </p>
             </div>
             <div class="hamburger hamburger--spring opacity-100 [&.is-active_hamburger-inner:before]:bg-white">
-              <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-menu.png" alt="Logo" class="w-62 h-62">
+
+              <?php if($color == "black"):?>
+                <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-menu-black.png" alt="Logo" class="w-62 h-62">
+              <?php else:?>
+                <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-menu.png" alt="Logo" class="w-62 h-62">
+              <?php endif;?>  
+
+              
               <!-- <div class="hamburger-box">
                 <?php
                 // switch ($color) {
@@ -179,15 +186,15 @@ get_header();
           </a>
           <div class="flex">
             <div class="cw-112 ch-100% text-white flex text-center grid-items-center">
-              <a href="<?= home_url() ?>/reservar/" class="btn-white2"><?php the_sub_field('texto_boton_reservar'); ?></a>
+              <a href="<?= home_url() ?>/reservar/" class="btn-reserve btn-reserve2"><?php the_sub_field('texto_boton_reservar'); ?></a>
             </div>
-            <div class="cw-112 ch-100% text-white flex text-center grid-items-center pl-20">
+            <div class="cw-112 ch-100% text-white flex text-center grid-items-center px-22">
               <p class="language">
-                <a href="#" class="language__link is-active text-white active">ES</a>/
+                <a href="#" class="language__link is-active text-white active">ES</a> /
                 <a href="#" class="language__link text-white">EN</a>
               </p>
             </div>
-            <div class="cw-112 ch-100% flex items-center justify-center pl-20">
+            <div class="cw-112 ch-100% flex items-center justify-center">
               <a href="#" onclick="return false;" class="close-btn text-white">
                 <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-close.png" alt="Logo" class="w-62 h-62">
                 <!-- <svg width="29" height="21" viewBox="0 0 29 21" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -207,7 +214,7 @@ get_header();
         array(
           'menu' => 'Principal',
           'menu_class' => "header-menu-list pt-42 h-full leading-120 text-100 text-white",
-          'container_class' => "header-menu-list-container vh-full px-63"
+          'container_class' => "header-menu-list-container px-63"
         )
       ); ?>
     </div>
