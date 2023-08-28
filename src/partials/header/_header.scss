@@ -11,23 +11,45 @@ header a {
 }
 
 .hamburger{
-  @apply ml-45;
+  @apply cursor-pointer inline-flex items-center;
   img{
-    @apply w-30 h-36 object-contain;
+    @apply h-34 object-contain;
   }
 }
 
 .close-btn img{
-  @apply w-30 h-36 object-contain;
+  @apply h-34 object-contain;
 }
 
 .language{
-  @apply text-20;
+  @apply text-20 gap-10;
 }
 
-.language_link.is-active{
-  @apply font-EBGaramond-Italic text-22 mr-4;
+.language__link:hover,
+.language__link.is-active{
+  @apply font-EBGaramond-Italic text-22;
 }
+
+.btn-reserve{
+  @apply px-40 border 1px text-20 leading-20 py-13 border-1 text-pink2 border-pink2 rounded-full hover:text-white hover:bg-pink2 ;
+}
+
+// .btn-reserve1{
+//   @apply btn btn-small2 border border-pink2 text-pink2 hover:text-white hover:bg-pink2 font-normal;
+// }
+
+.btn-reserve2{
+  @apply border border-white text-white hover:text-pink2 hover:bg-white font-normal;
+}
+
+
+.btn-reserve3{
+  @apply border border-black text-black hover:text-white hover:bg-black font-normal;
+}
+
+// .language_link.is-active{
+//   @apply font-EBGaramond-Italic text-22 mr-4;
+// }
 
 .header-menu-list-container > ul > li > a::after{
   content: "";
@@ -37,6 +59,12 @@ header a {
   background-image: var(--image-icon-after);
   background-repeat: no-repeat;
   background-size: contain;
+}
+
+.header-menu-list-container a,
+.header-menu-list-container a:focus,
+.header-menu-list-container a:active{
+  color: white;
 }
 
 #menu-menu-principal-1 .menu-item a:hover::after{
@@ -90,7 +118,8 @@ header a {
 }
 
 #menu-menu-principal-1 .menu-item a:hover {
-  @apply font-EBGaramond-Italic text-white text-110
+  @apply font-EBGaramond-Italic text-white text-110;
+  
 }
 
 .top {

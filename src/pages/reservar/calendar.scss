@@ -3,9 +3,9 @@
   .flatpickr-months{
     @apply flex ; 
    .flatpickr-month{
-    @apply w-full flex mb-20 justify-center align-center ;
+    @apply w-full flex mb-20 justify-center align-center;
     .flatpickr-current-month{
-      @apply w-full l-0;
+      @apply w-full l-0 static;
       .flatpickr-monthDropdown-months{
           @apply text-25 text-center font-Helvetica uppercase p-0;
           appearance: none;
