@@ -1,4 +1,5 @@
 import $ from "jquery";
+import 'flatpickr/dist/l10n/es';
 $(document).ready(function() {
    let fechaActual = new Date().toISOString().split("T")[0];
     
@@ -8,5 +9,9 @@ $(document).ready(function() {
 
 });
 
-flatpickr(".arrival-time", {});
-flatpickr(".go_out-time", {});
+let configDate = {
+    locale: 'es',
+}
+
+flatpickr(".arrival-time", configDate);
+flatpickr(".go_out-time", configDate);

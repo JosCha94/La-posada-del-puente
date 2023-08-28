@@ -119,7 +119,7 @@ get_header();
 		<?php endif; ?>
 		<div class="flex mt-49 gap-20 flex justify-center">
 			<a href="#" onclick="return false;" class="btn-pink3 py-18 px-114 font-EBGaramond-Italic text-28 ">Llegada</a>
-			<a href="#" onclick="return false;" class="btn-pink3 py-18 px-114 font-EBGaramond-Italic text-28 ">salida</a>
+			<a href="#" onclick="return false;" class="btn-pink3 py-18 px-114 font-EBGaramond-Italic text-28 ">Salida</a>
 			<a href="#" onclick="return false;" class="btn-pink3 py-18 px-114 font-EBGaramond-Italic text-28 ">Huéspedes</a>
 			<a href="#" onclick="return false;" class="btn-pink3 py-18 px-114 font-EBGaramond-Italic text-28 ">Ver Disponibilidad</a>
 		</div>
