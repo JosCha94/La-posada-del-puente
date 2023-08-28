@@ -52,7 +52,7 @@
     }
 
     p {
-        @apply text-22;
+        @apply text-19 leading-30;
     }
 }
 
@@ -74,4 +74,9 @@
         height: calc(100vw*(850/var(--width-base)));
         ;
     }
+}
+
+.flecha-return{
+    top: calc(100vw*(-6/var(--width-base)));
+    left: calc(100vw*(-80/var(--width-base)));
 }

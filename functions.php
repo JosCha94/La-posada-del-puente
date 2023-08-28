@@ -36,3 +36,5 @@ function smartwp_remove_wp_block_library_css()
   wp_dequeue_style('classic-theme-styles');
 }
 add_action('wp_enqueue_scripts', 'smartwp_remove_wp_block_library_css', 100);
+
+
