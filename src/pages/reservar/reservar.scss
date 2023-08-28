@@ -28,6 +28,7 @@
     @apply mt-20;
     border: 1px solid #ffa187 !important;
     background-color: transparent !important;
+    box-shadow: initial;
     .flatpickr-months{
         .flatpickr-next-month svg,
         .flatpickr-prev-month svg { fill: #ffa187;};

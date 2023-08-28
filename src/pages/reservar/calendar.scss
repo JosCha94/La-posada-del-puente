@@ -1,11 +1,25 @@
+.flatpickr-months .flatpickr-prev-month, 
+  .flatpickr-months .flatpickr-next-month{
+    @appl p-14;
+    height: auto
+    // line-height: 0;
+}
+
+.flatpickr-months .flatpickr-prev-month svg,
+ .flatpickr-months .flatpickr-next-month svg{
+  @apply w-20 h-30;
+}
+
 .flatpickr-calendar{
   @apply p-50 rounded-100 w-450 ;
   .flatpickr-months{
-    @apply flex ; 
+    @apply flex items-center; 
    .flatpickr-month{
-    @apply w-full flex mb-20 justify-center align-center;
+    @apply w-full flex justify-center align-center ;
     .flatpickr-current-month{
-      @apply w-full l-0 static;
+      @apply w-full flex items-center justify-center;
+      left: 0 !important;
+      padding-top: 0;
       .flatpickr-monthDropdown-months{
           @apply text-25 text-center font-Helvetica uppercase p-0;
           appearance: none;
@@ -73,7 +87,7 @@
             }
 
             @screen md {
-              @apply text-14 h-32 w-32 ;
+              @apply text-17 h-32 w-32 font-light;
             }
           }
         }

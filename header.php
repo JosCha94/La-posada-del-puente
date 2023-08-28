@@ -52,7 +52,7 @@ get_header();
 <body <?php body_class(); ?> <?php generate_do_microdata('body'); ?>>
 
   <header class="page-header">
-    <div class="menu-page flex justify-between items-center py-22">
+    <div class="menu-page flex justify-between py-22 items-start">
 
       <!-- <?php if ($logo) : ?>
         <a href="<?= esc_url(home_url('/')) ?>">
@@ -179,7 +179,7 @@ get_header();
   // 
   ?>
   <div id="slidemenu" class="bg-pink2 w-100% h-100%">
-    <div class="menu-page-open flex justify-between items-center py-22">
+    <div class="menu-page-open flex justify-between items-start py-22">
 
       <?php if (have_rows('header', 'option')) : ?>
         <?php while (have_rows('header', 'option')) : the_row(); ?>
