@@ -13,7 +13,6 @@ if (substr($ruta_actual, -strlen($patron)) === $patron) {
 get_header();
 
 ?>
-
 <main>
     <section class="w-100% relative sec1-habi">
         <?php if (have_rows('banner')) : ?>
@@ -26,12 +25,9 @@ get_header();
                             <?php the_sub_field('numero_habitacion'); ?>
                         </div>
                         <h1 class="text-140"><?php the_sub_field('titulo'); ?></h1>
-
                     </div>
 
                 <?php endif; ?>
-
-
             <?php endwhile; ?>
         <?php endif; ?>
     </section>
@@ -40,7 +36,7 @@ get_header();
             <?php while (have_rows('detalle')) : the_row(); ?>
                 <div class="absolute div-btn-volver">
                     <a href="<?= $ruta; ?>/habitaciones/" class="btn-volver text-coffee"><img src="<?= $ruta; ?>/wp-content/uploads/2023/08/flecha.jpg" alt="flecha" class="absolute flecha-return"> <?php the_sub_field('texto_boton_volver'); ?></a>
-                    
+
                 </div>
 
                 <div class="flex relative div-mb">
@@ -53,6 +49,7 @@ get_header();
                     <div class="w-50% texto-habi">
                         <?php the_sub_field('frase'); ?>
                     </div>
+                    <a href="#" onclick="return false" class="absolute rounded-50% border flex items-center justify-center btn-map">+</a>
                 </div>
                 <div class="flex relative div-mb">
                     <div class="w-50%">
@@ -71,6 +68,17 @@ get_header();
         <?php endwhile; ?>
     <?php endif; ?>
     </section>
+    <div class="plano-full absolute w-full flex items-start justify-start">
+        <?php if ($imagen_plano) : ?>
+            <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="" />
+        <?php endif; ?>
+
+        <a href="#" onclick="return false" class="absolute w-88 h-88 rounded-50% btn-white2 flex items-center justify-center btn-close-modal"><svg width="29" height="21" viewBox="0 0 29 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="top" d="M26.7588 8.75H2.25879C1.2923 8.75 0.508789 9.53351 0.508789 10.5C0.508789 11.4665 1.2923 12.25 2.25879 12.25H26.7588C27.7253 12.25 28.5088 11.4665 28.5088 10.5C28.5088 9.53351 27.7253 8.75 26.7588 8.75Z" fill="#FFFFFF"></path>
+                  <path class="middle" d="M2.25879 4.08301H26.7588C27.7253 4.08301 28.5088 3.2995 28.5088 2.33301C28.5088 1.36652 27.7253 0.583008 26.7588 0.583008H2.25879C1.2923 0.583008 0.508789 1.36652 0.508789 2.33301C0.508789 3.2995 1.2923 4.08301 2.25879 4.08301Z" fill="#FFFFFF"></path>
+                  <path class="bottom" d="M26.7588 16.916H2.25879C1.2923 16.916 0.508789 17.6995 0.508789 18.666C0.508789 19.6325 1.2923 20.416 2.25879 20.416H26.7588C27.7253 20.416 28.5088 19.6325 28.5088 18.666C28.5088 17.6995 27.7253 16.916 26.7588 16.916Z" fill="#FFFFFF"></path>
+                </svg></a>
+    </div>
     <section class="sec3-habi">
         <div class="slide-ambientes">
             <?php if (have_rows('galeria')) : ?>
@@ -88,6 +96,7 @@ get_header();
             <?php endif; ?>
         </div>
     </section>
+
 </main>
 
 <?php

@@ -1,4 +1,4 @@
-.div-btn-volver{
+.div-btn-volver {
     z-index: 900;
 }
 
@@ -19,9 +19,11 @@
             border: 1px solid #FFFFFF;
             color: #FFFFFF;
         }
-        h1{
+
+        h1 {
             color: #FFFFFF;
-            em{
+
+            em {
                 @apply font-EBGaramond-Italic text-160;
             }
         }
@@ -33,8 +35,9 @@
     margin-bottom: calc(100vw*(50/var(--width-base)));
 }
 
-.img-plano{
-   @apply w-460 h-360;
+.img-plano {
+    @apply w-460 h-360;
+    z-index: 800;
 }
 
 .div-center {
@@ -76,7 +79,43 @@
     }
 }
 
-.flecha-return{
+.flecha-return {
     top: calc(100vw*(-6/var(--width-base)));
     left: calc(100vw*(-80/var(--width-base)));
+}
+
+.btn-map {
+    z-index: 900;
+    @apply border-coffee text-coffee w-60 h-60;
+    top: calc(100vw*(200/var(--width-base)));
+    left: calc(100vw*(560/var(--width-base)));
+}
+.btn-map:hover{
+    @apply border-coffee2 text-coffee2
+}
+
+.plano-full {
+    display: none;
+    @apply pl-100 pt-100;
+    z-index: 990;
+    top: 0;
+    height: 100lh;
+    background-color: rgba(0, 0, 0, 0.5);
+
+    img {
+        @apply w-80%;
+    }
+}
+
+.btn-close-modal {
+    @apply top-400 left-1600;
+}
+
+.btn-close-modal:hover {
+    background: transparent;
+    @apply border-coffee;
+
+    svg path {
+        fill: #a65a41;
+    }
 }

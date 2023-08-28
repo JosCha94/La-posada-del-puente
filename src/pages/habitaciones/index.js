@@ -20,3 +20,4 @@ import $ from "jquery";
 
         $('.slide-ambientes').slick();
     });
+
