@@ -3,18 +3,27 @@
     position: absolute;
     text-align: center;
     transform-origin: bottom center;
-    @apply h-800 w-20;
+    @apply h-800 w-10;
 }
 
 #semi-circulo span:nth-child(1) {
     transform: translateX(-50%) translateY(-50%) rotate(276deg) !important;
 }
+#semi-circulo span:nth-child(5) {
+    left: calc(50% + 10.440056155142628px) !important;
+    top: calc(50% + -22.12375476403309px) !important;
+}
+
 #semi-circulo span:nth-child(n+15):nth-child(-n+24) {
     @apply font-EBGaramond-Italic text-150;
 }
 
 .div2-descubrir{
+    h2{
+        // @apply leading-70;
         em{
-            @apply font-EBGaramond-Italic text-55
+            @apply font-EBGaramond-Italic text-70;
         }
+    }
+        
 }

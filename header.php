@@ -1,4 +1,14 @@
 <?php
+$ruta_actual = home_url();
+$patron = "es/";
+if (substr($ruta_actual, -strlen($patron)) === $patron) {
+	$nuevaRuta = substr($ruta_actual, 0, -strlen($patron));
+	$ruta = $nuevaRuta;
+} else {
+	$ruta = $ruta_actual;
+}
+?>
+<?php
 $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-200", "alt" => get_bloginfo('name')]);
 ?>
 <?php
