@@ -1,6 +1,6 @@
 import $ from "jquery";
 $(function () {
-  $(".hamburger-box").click(function () {
+  $(".hamburger").click(function () {
     $("#slidemenu").toggleClass("active-menu");
     $("body").toggleClass("overflow-hidden");
   });
