@@ -1,6 +1,4 @@
 import $ from "jquery";
-import flatpickr from "flatpickr";
-
 $(document).ready(function() {
    let fechaActual = new Date().toISOString().split("T")[0];
     
