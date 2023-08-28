@@ -87,36 +87,38 @@ get_header();
               </a>
             </div>
           <?php endif; ?>
-          <?php
-          switch ($color) {
-            case 'black':
-              echo '<p class="text-black">';
+          <a href="<?= $ruta ?>">
+            <?php
+            switch ($color) {
+              case 'black':
+                echo '<p class="titu text-black">';
 
-              break;
-            case 'white':
-              echo '<p class="text-white">';
+                break;
+              case 'white':
+                echo '<p class="titu text-white">';
 
-              break;
-            default:
-              echo '<p class="text-pink2 text-24">';
-          }
-          ?>
-          <?php the_sub_field('titulo'); ?>
-          </p>
+                break;
+              default:
+                echo '<p class="titu text-pink2">';
+            }
+            ?>
+            <?php the_sub_field('titulo'); ?>
+            </p>
+          </a>
           <div class="flex">
             <div class="cw-112 ch-100% flex text-center grid-items-center ">
               <?php
               switch ($color) {
                 case 'black':
-                  echo '<a href="'.home_url().'/reservar/" class="btn-black">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="' . home_url() . '/reservar/" class="btn-black">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
 
                   break;
                 case 'white':
-                  echo '<a href="'.home_url().'/reservar/" class="btn-white2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="' . home_url() . '/reservar/" class="btn-white2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
 
                   break;
                 default:
-                  echo '<a href="'.home_url().'/reservar/" class="btn-pink2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="' . home_url() . '/reservar/" class="btn-pink2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
               }
               ?>
             </div>
@@ -167,10 +169,11 @@ get_header();
               <img src="<?= $ruta ?>/wp-content\uploads\2023\08\POSADA_ISO_3.png" alt="Logo" class="w-42 h-42">
             </a>
           <?php endif; ?>
-          <p class="text-white">
-            <?php the_sub_field('titulo'); ?>
-          </p>
-
+          <a href="<?= $ruta ?>">
+            <p class="titu text-white">
+              <?php the_sub_field('titulo'); ?>
+            </p>
+          </a>
           <div class="flex">
             <div class="cw-112 ch-100% text-white flex text-center grid-items-center">
               <a href="<?= home_url() ?>/reservar/" class="btn-white2"><?php the_sub_field('texto_boton_reservar'); ?></a>

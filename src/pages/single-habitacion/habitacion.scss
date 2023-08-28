@@ -33,6 +33,10 @@
     margin-bottom: calc(100vw*(50/var(--width-base)));
 }
 
+.img-plano{
+   @apply w-460 h-360;
+}
+
 .div-center {
     display: flex;
     justify-content: center;
@@ -41,7 +45,7 @@
 
 .div-caracteristicas {
     margin-top: calc(100vw*(200/var(--width-base)));
-    ;
+    margin-left: calc(100vw*(180/var(--width-base)));
 
     h3 {
         @apply font-bold text-25 mb-20;

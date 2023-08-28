@@ -2,6 +2,13 @@ header a {
   color: black;
 }
 
+.titu{
+  @apply text-24;
+  em{
+    font-weight: 600;
+  }
+}
+
 #slidemenu {
   position: fixed;
   right: -100%;

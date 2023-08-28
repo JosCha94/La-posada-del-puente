@@ -30,7 +30,7 @@
     "flatpickr": "^4.6.13",
     "hamburgers": "^1.2.1",
     "jquery": "^3.7.0",
-    "youtube-player": "^5.6.0"
+    "slick-carousel": "^1.8.1"
   },
   "browserslist": [
     "last 1 version",
@@ -49,6 +49,6 @@
     "header.php",
     "page.php",
     "style.css",
-    "single-productos.php"
+    "single-habitacion.php"
   ]
 }
