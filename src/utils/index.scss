@@ -33,3 +33,7 @@ body::-webkit-scrollbar {
 .f-300{
   font-weight: 300;
 }
+
+.br-text{
+  @apply md:hidden block;
+}

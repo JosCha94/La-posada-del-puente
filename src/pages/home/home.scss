@@ -1,9 +1,10 @@
 .sec-banner-home {
+    // @apply md:hidden
     h1{
-        @apply text-142 text-center top-280 left-510 absolute ;
+        @apply md:text-142 text-center md:top-280 md:left-510 absolute text-40 top-300 left-65 ;
 
         em {
-            @apply font-EBGaramond-Italic text-162;
+            @apply font-EBGaramond-Italic md:text-162 text-44;
    
         }
     }
@@ -11,21 +12,21 @@
 
 .div-bienvenida {
     h2 p{
-        @apply text-43;
+        @apply md:text-43 leading-40 text-38;
 
         em {
-            @apply font-EBGaramond-Italic text-48;
+            @apply font-EBGaramond-Italic md:text-48 text-44;
         }
     }
     img{
-        @apply h-385 w-385;
+        @apply md:h-385 md:w-385 w-155 h-155;
        }
     p{
-      @apply text-22;
+      @apply md:text-22 text-14;
     }
 
     a {
-        @apply mt-34 text-22;
+        @apply mt-34 md:text-22 text-16;
     }
 
 }
@@ -68,22 +69,22 @@
 }
 
 #circulo span:nth-child(n+15):nth-child(-n+24) {
-    @apply font-EBGaramond-Italic text-180;
+    @apply font-EBGaramond-Italic md:text-180 text-50;
 }
 #circulo span:nth-child(n+41):nth-child(-n+50) {
-    @apply font-EBGaramond-Italic text-180;
+    @apply font-EBGaramond-Italic md:text-180 text-50;
 }
 
 .div-oasis {
     h2{
-        @apply text-170;
+        @apply md:text-170 md:ml-0 md:mt-0 text-40 ml--5 mt--5;
     }
     p {
-        @apply text-22;
+        @apply md:text-22 text-14;
     }
 
     a {
-        @apply mt-34 text-22;
+        @apply mt-34 md:text-22 text-16;
     }
 }
 
@@ -92,28 +93,28 @@
         background-size: cover !important;
         @apply flex justify-center items-center;
         h3{
-            @apply text-80 text-white; 
+            @apply md:text-80 text-white text-40; 
         }
     }
     h2 {
-        @apply text-70 text-white leading-70;
+        @apply md:text-70 text-white md:leading-70 text-26;
 
         em {
-            @apply font-EBGaramond-Italic text-80;
+            @apply font-EBGaramond-Italic md:text-80 text-30;
         }
     }
 
 }
-.sec-desconexion {
+.sec-reserva {
     h2 p{
-        @apply text-120 mb-100;
+        @apply md:text-120 text-30 leading-30;
 
         em {
-            @apply font-EBGaramond-Italic text-125;
+            @apply font-EBGaramond-Italic md:text-125 text-40;
         }
     }
     p{
-        @apply text-22;
+        @apply md:text-22 text-16;
     }
 
 }
@@ -122,6 +123,6 @@
     position: absolute;
     text-align: center;
     transform-origin: bottom center;
-    @apply h-820 w-20 mt-30
+    @apply md:h-820 w-20 mt-30 h-180
 }
 

@@ -1,0 +1,14 @@
+@media (max-width: 768px) {
+
+    #circulo span:nth-child(4) {
+        transform: rotate(28deg) !important;
+    }
+
+    #circulo span:nth-child(30) {
+        transform: rotate(210deg) !important;
+    }
+
+    .div-ambientes {
+        overflow-x: scroll;
+    }
+};
