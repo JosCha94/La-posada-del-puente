@@ -33,7 +33,7 @@ get_header();
 <body <?php body_class(); ?> <?php generate_do_microdata('body'); ?>>
 
   <header class="page-header">
-    <div class="menu-page flex justify-between py-22 items-start">
+    <div class="menu-page flex justify-between items-center py-60 ">
 
       <!-- <?php if ($logo) : ?>
         <a href="<?= esc_url(home_url('/')) ?>">
@@ -121,13 +121,13 @@ get_header();
             </div>
             <div class="hamburger hamburger--spring opacity-100 [&.is-active_hamburger-inner:before]:bg-white">
 
-              <?php if($color == "black"):?>
+              <?php if ($color == "black") : ?>
                 <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-menu-black.png" alt="Logo" class="w-62 h-62">
-              <?php else:?>
+              <?php else : ?>
                 <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-menu.png" alt="Logo" class="w-62 h-62">
-              <?php endif;?>  
+              <?php endif; ?>
 
-              
+
               <!-- <div class="hamburger-box">
                 <?php
                 // switch ($color) {

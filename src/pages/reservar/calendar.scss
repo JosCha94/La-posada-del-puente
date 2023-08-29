@@ -1,6 +1,6 @@
 .flatpickr-months .flatpickr-prev-month, 
   .flatpickr-months .flatpickr-next-month{
-    @appl p-14;
+    @apply p-14;
     height: auto
     // line-height: 0;
 }
@@ -11,7 +11,7 @@
 }
 
 .flatpickr-calendar{
-  @apply p-50 rounded-100 w-450 ;
+  @apply p-50 rounded-70 w-450;
   .flatpickr-months{
     @apply flex items-center; 
    .flatpickr-month{
