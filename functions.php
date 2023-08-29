@@ -38,3 +38,15 @@ function smartwp_remove_wp_block_library_css()
 add_action('wp_enqueue_scripts', 'smartwp_remove_wp_block_library_css', 100);
 
 
+
+$ruta_actual = home_url();
+$patron = "es/";
+if (substr($ruta_actual, -strlen($patron)) === $patron) {
+	$nuevaRuta = substr($ruta_actual, 0, -strlen($patron));
+	$ruta = $nuevaRuta;
+} else {
+	$ruta = $ruta_actual;
+}
+
+// <?= $GLOBALS['ruta'] ?>
+

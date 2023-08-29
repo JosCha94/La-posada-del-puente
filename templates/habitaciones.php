@@ -24,7 +24,7 @@ get_header();
                                         <img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="w-481 h-716 absolute" />
                                     <?php endif; ?>
                                 </div>
-                                <div class="w-88 h-88 absolute font-EBGaramond rounded-50% bg-coffee flex items-center justify-center top-670 left-254 text-22">
+                                <div class="w-88 h-88 absolute rounded-50% bg-coffee flex items-center justify-center top-670 left-254 text-22">
                                     <?php the_sub_field('numero_habitacion'); ?>
                                 </div>
                                 <div class=" w-643 flex flex-col items-end ml-300 pt-219">
@@ -59,7 +59,7 @@ get_header();
                                     <?php if ($imagen) : ?>
                                         <img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="w-481 h-716" />
                                     <?php endif; ?>
-                                    <div class="w-88 h-88 absolute font-EBGaramond rounded-50% bg-coffee flex items-center justify-center top-410 left-440">
+                                    <div class="w-88 h-88 absolute rounded-50% bg-coffee flex items-center justify-center top-410 left-440">
                                         <?php the_sub_field('numero_habitacion'); ?>
                                     </div>
                                 </div>

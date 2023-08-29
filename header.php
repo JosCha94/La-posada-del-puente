@@ -1,26 +1,7 @@
 <?php
-$ruta_actual = home_url();
-$patron = "es/";
-if (substr($ruta_actual, -strlen($patron)) === $patron) {
-  $nuevaRuta = substr($ruta_actual, 0, -strlen($patron));
-  $ruta = $nuevaRuta;
-} else {
-  $ruta = $ruta_actual;
-}
-?>
-<?php
 $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-200", "alt" => get_bloginfo('name')]);
 ?>
-<?php
-$ruta_actual = home_url();
-$patron = "es/";
-if (substr($ruta_actual, -strlen($patron)) === $patron) {
-  $nuevaRuta = substr($ruta_actual, 0, -strlen($patron));
-  $ruta = $nuevaRuta;
-} else {
-  $ruta = $ruta_actual;
-}
-?>
+
 <?php
 //Template name: Home
 get_header();
@@ -83,21 +64,21 @@ get_header();
                 <?php
                 switch ($color) {
                   case 'black':
-                    echo '<img src="' . $ruta . '/wp-content/uploads/2023/08/POSADA_ISO_1.png" alt="Logo" class="w-62">';
+                    echo '<img src="' . $GLOBALS['ruta'] . '/wp-content/uploads/2023/08/POSADA_ISO_1.png" alt="Logo" class="w-62">';
 
                     break;
                   case 'white':
-                    echo '<img src="' . $ruta . '/wp-content/uploads/2023/08/POSADA_ISO_3.png" alt="Logo" class="w-62">';
+                    echo '<img src="' . $GLOBALS['ruta'] . '/wp-content/uploads/2023/08/POSADA_ISO_3.png" alt="Logo" class="w-62">';
 
                     break;
                   default:
-                    echo '<img src="' . $ruta . '/wp-content/uploads/2023/08/POSADA_ISO_2.png" alt="Logo" class="w-62">';
+                    echo '<img src="' . $GLOBALS['ruta'] . '/wp-content/uploads/2023/08/POSADA_ISO_2.png" alt="Logo" class="w-62">';
                 }
                 ?>
               </a>
             </div>
           <?php endif; ?>
-          <a href="<?= $ruta ?>">
+          <a href="<?= home_url() ?>">
             <?php
             switch ($color) {
               case 'black':
@@ -189,7 +170,7 @@ get_header();
               <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-menu-open.png" alt="Logo" class="w-62 h-62">
             </a>
           <?php endif; ?>
-          <a href="<?= $ruta ?>">
+          <a href="<?= home_url() ?>">
             <p class="titu text-white">
               <?php the_sub_field('titulo'); ?>
             </p>
