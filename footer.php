@@ -1,28 +1,18 @@
 <?php
-$ruta_actual = home_url();
-$patron = "es/";
-if (substr($ruta_actual, -strlen($patron)) === $patron) {
-	$nuevaRuta = substr($ruta_actual, 0, -strlen($patron));
-	$ruta = $nuevaRuta;
-} else {
-	$ruta = $ruta_actual;
-}
-?>
-<?php
 $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => get_bloginfo('name')]);
 ?>
 <footer class="py-77 md:py-100 bg-white text-pink2 flex pl-60 pr-60 border border-t-pink2">
 	<?php if (have_rows('footer', 'option')) : ?>
 		<?php while (have_rows('footer', 'option')) : the_row(); ?>
 			<div class="w-40% flex flex-col justify-center">
-				<a href="<?= home_url(); ?>" class="btn-pink2 h-40 mb-180">
+				<a href="<?= home_url(); ?>" class="btn-pink2 h-40 mb-180 btn-foot-volver">
 					<?php the_sub_field('texto_volver_al_inicio'); ?>
 				</a>
 
 				<?php $imagen_logo = get_sub_field('imagen_logo'); ?>
 				<?php if ($imagen_logo) : ?>
-					<a href="<?= $ruta ?>">
-					<img src="<?php echo esc_url($imagen_logo['url']); ?>" class="w-154" alt="<?php echo esc_attr($imagen_logo['alt']); ?>" />
+					<a href="<?= home_url(); ?>">
+					<img src="<?php echo esc_url($imagen_logo['url']); ?>" class="logo-foot" alt="<?php echo esc_attr($imagen_logo['alt']); ?>" />
 					</a>
 				<?php endif; ?>
 			</div>

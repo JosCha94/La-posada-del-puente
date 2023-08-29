@@ -1,14 +1,4 @@
 <?php
-$ruta_actual = home_url();
-$patron = "es/";
-if (substr($ruta_actual, -strlen($patron)) === $patron) {
-    $nuevaRuta = substr($ruta_actual, 0, -strlen($patron));
-    $ruta = $nuevaRuta;
-} else {
-    $ruta = $ruta_actual;
-}
-?>
-<?php
 
 get_header();
 
@@ -35,7 +25,7 @@ get_header();
         <?php if (have_rows('detalle')) : ?>
             <?php while (have_rows('detalle')) : the_row(); ?>
                 <div class="absolute div-btn-volver">
-                    <a href="<?= $ruta; ?>/habitaciones/" class="btn-volver text-coffee"><img src="<?= $ruta; ?>/wp-content/uploads/2023/08/flecha.jpg" alt="flecha" class="absolute flecha-return"> <?php the_sub_field('texto_boton_volver'); ?></a>
+                    <a href="<?= home_url(); ?>/habitaciones/" class="btn-volver text-coffee"><img src="<?= $GLOBALS['ruta'] ?>/wp-content/uploads/2023/08/flecha.jpg" alt="flecha" class="absolute flecha-return"> <?php the_sub_field('texto_boton_volver'); ?></a>
 
                 </div>
 

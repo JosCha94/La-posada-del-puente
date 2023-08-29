@@ -1,14 +1,4 @@
 <?php
-$ruta_actual = home_url();
-$patron = "es/";
-if (substr($ruta_actual, -strlen($patron)) === $patron) {
-    $nuevaRuta = substr($ruta_actual, 0, -strlen($patron));
-    $ruta = $nuevaRuta;
-} else {
-    $ruta = $ruta_actual;
-}
-?>
-<?php
 //Template name: La Posada
 get_header();
 ?>

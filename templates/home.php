@@ -1,14 +1,4 @@
 <?php
-$ruta_actual = home_url();
-$patron = "es/";
-if (substr($ruta_actual, -strlen($patron)) === $patron) {
-	$nuevaRuta = substr($ruta_actual, 0, -strlen($patron));
-	$ruta = $nuevaRuta;
-} else {
-	$ruta = $ruta_actual;
-}
-?>
-<?php
 //Template name: Home
 get_header();
 ?>
@@ -103,7 +93,7 @@ get_header();
 						<h2><?php the_sub_field('texto'); ?></h2>
 					</div>
 					<div class="flex justify-end items-end w-40%">
-						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 ml-120 h-40 text-22"><?php the_sub_field('texto_boton'); ?></a>
+						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 ml-120 h-40 text-22 mb-10"><?php the_sub_field('texto_boton'); ?></a>
 					</div>
 				</div>
 			<?php endwhile; ?>
