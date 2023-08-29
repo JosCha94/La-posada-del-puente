@@ -32,7 +32,7 @@ get_header();
 
 <body <?php body_class(); ?> <?php generate_do_microdata('body'); ?>>
 
-  <header class="page-header">
+  <header class="page-header hidden md:block">
     <div class="menu-page flex justify-between items-center py-60 ">
 
       <!-- <?php if ($logo) : ?>

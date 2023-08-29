@@ -1,9 +1,10 @@
 .sec-banner-home {
+    // @apply md:hidden
     h1{
-        @apply text-142 text-center top-280 left-510 absolute ;
+        @apply md:text-142 text-center md:top-280 md:left-510 absolute text-40 top-300 left-65 ;
 
         em {
-            @apply font-EBGaramond-Italic text-162;
+            @apply font-EBGaramond-Italic md:text-162 text-44;
    
         }
     }

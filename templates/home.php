@@ -5,20 +5,20 @@ get_header();
 
 <main>
 	<!-- BANNER -->
-	<section class="relative vh-full sec-banner-home text-pink2">
+	<section class="container relative vh-full sec-banner-home text-pink2">
 		<?php if (have_rows('banner')) : ?>
 			<?php while (have_rows('banner')) : the_row(); ?>
 				<?php $imagen1 = get_sub_field('imagen1'); ?>
 				<?php if ($imagen1) : ?>
-					<img class="absolute left-220 top--26 w-425 h-490 rounded-t-220" src="<?php echo esc_url($imagen1['url']); ?>" alt="<?php echo esc_attr($imagen1['alt']); ?>" />
+					<img class="absolute md:left-220 md:top--26 md:w-425 md:h-490 md:rounded-t-220 left-72 top-0 w-150 h-180" src="<?php echo esc_url($imagen1['url']); ?>" alt="<?php echo esc_attr($imagen1['alt']); ?>" />
 				<?php endif; ?>
 				<?php $imagen2 = get_sub_field('imagen2'); ?>
 				<?php if ($imagen2) : ?>
-					<img class="absolute left-1220 top-253 w-425 h-490 rounded-t-220" src="<?php echo esc_url($imagen2['url']); ?>" alt="<?php echo esc_attr($imagen2['alt']); ?>" />
+					<img class="absolute md:left-1220 md:top-253 md:w-425 md:h-490 rounded-t-220 left-204 top-290 w-150 h-180" src="<?php echo esc_url($imagen2['url']); ?>" alt="<?php echo esc_attr($imagen2['alt']); ?>" />
 				<?php endif; ?>
 				<?php $imagen3 = get_sub_field('imagen3'); ?>
 				<?php if ($imagen3) : ?>
-					<img class="absolute left-330 top-696 w-425 h-490 rounded-t-220 index-1" src="<?php echo esc_url($imagen3['url']); ?>" alt="<?php echo esc_attr($imagen3['alt']); ?>" />
+					<img class="absolute md:left-330 md:top-696 md:w-425 md:h-490 md:rounded-t-220 index-1 left-38 top-610 w-165 h-165 rounded-50%" src="<?php echo esc_url($imagen3['url']); ?>" alt="<?php echo esc_attr($imagen3['alt']); ?>" />
 				<?php endif; ?>
 				<h1><?php the_sub_field('titulo'); ?></h1>
 			<?php endwhile; ?>
