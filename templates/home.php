@@ -41,17 +41,17 @@ get_header();
 		<?php endif; ?>
 
 		<!-- OASIS -->
-		<div class="bg-coffee rounded-t-50% mt-100 w-full h-1920 flex justify-center div-oasis">
+		<div class="bg-coffee rounded-t-50% md:mt-100 w-full md:h-1920 flex justify-center mt-50 h-380 div-oasis">
 			<?php if (have_rows('bienvenida_copiar')) : ?>
 				<?php while (have_rows('bienvenida_copiar')) : the_row(); ?>
 
 					<!-- 		<?php the_sub_field('titulo'); ?>		 -->
 					<h2 class="absolute text-pink2" id="circulo"><?php the_sub_field('titulo'); ?></h2>
 
-					<div class="flex flex-col grid-items-center pt-107 text-center w-900 h-900 rounded-50% mt-400">
+					<div class="flex flex-col grid-items-center md:pt-107 text-center w-900 h-900 rounded-50% mt-400 relative">
 						<?php $imagen = get_sub_field('imagen'); ?>
 						<?php if ($imagen) : ?>
-							<img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="rounded-50% w-476 h-476 mb-48" />
+							<img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="rounded-50% md:w-476 md:h-476 md:static mb-48 w-175 h-175 absolute top--82" />
 						<?php endif; ?>
 						<?php the_sub_field('texto'); ?>
 						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3"><?php the_sub_field('texto_boton'); ?></a>
@@ -62,20 +62,20 @@ get_header();
 		</div>
 	</section>
 	<!-- AMBIENTES -->
-	<section class="bg-coffee sec-ambientes">
+	<section class="bg-coffee sec-ambientes md:pt-0 pt-200">
 		<?php if (have_rows('ambientes')) : ?>
 			<?php
 			$mt = 10;
 			while (have_rows('ambientes')) : the_row(); ?>
 			<p class="mt-10 mt-80 mt-150 mt-220" style="display:none;"></p>
-				<div class="flex justify-end gap-45 div-ambienete ">
+				<div class="flex justify-end gap-45 div-ambientes">
 					<?php if (have_rows('ambiente')) : ?>
 						<?php while (have_rows('ambiente')) : the_row(); ?>
 							
 							<?php $imagen = get_sub_field('imagen'); ?>
 							
 								<?php if ($imagen) : ?>
-									<div class="w-445 h-710 rounded-t-220 div-ambiente mt-<?php echo $mt?>" style="background: url(<?php echo esc_url($imagen['url']); ?>)">
+									<div class="md:w-445 md:h-710 w-385 h-450 rounded-t-220 div-ambiente mt-<?php echo $mt?>" style="background: url(<?php echo esc_url($imagen['url']); ?>)">
 									<h3><?php the_sub_field('titulo'); ?></h3>
 									<!-- <img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="w-425 h-490 rounded-t-220" /> -->
 									</div>
@@ -88,26 +88,26 @@ get_header();
 						?>
 					<?php endif; ?>
 				</div>
-				<div class="container flex mt-15 pb-150">
-					<div class="w-60%">
+				<div class="container flex md:mt-15 pb-150 md:flex-row flex-col mt-30 items-center">
+					<div class="md:w-60% w-80%">
 						<h2><?php the_sub_field('texto'); ?></h2>
 					</div>
-					<div class="flex justify-end items-end w-40%">
-						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 ml-120 h-40 text-22 mb-10"><?php the_sub_field('texto_boton'); ?></a>
+					<div class="flex justify-end md:items-end md:justify-end md:w-40% w-60% mt-30 justify-center">
+						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 md:ml-120 h-40 md:text-22 text-16 mb-10"><?php the_sub_field('texto_boton'); ?></a>
 					</div>
 				</div>
 			<?php endwhile; ?>
 		<?php endif; ?>
 	</section>
 	<!-- DESCONEXION -->
-	<section class="bg-coffee2 container pt-229 pb-209 text-center text-pink2 h-1200 sec-reserva">
+	<section class="bg-coffee2 container md:pt-229 pb-209 text-center text-pink2 h-1200 sec-reserva pt-80">
 
         <?php if (have_rows('desconexion')) : ?>
             <?php while (have_rows('desconexion')) : the_row(); ?>
-                <h1 class="mb-30 text-120 text-pink2"><?php the_sub_field('titulo'); ?></h1>
+                <h2 class="mb-30 md:text-120 text-50 text-pink2"><?php the_sub_field('titulo'); ?></h1>
                 <?php the_sub_field('texto'); ?>                
             <?php endwhile; ?>
-            <div class="flex mt-49 gap-20 flex justify-center">
+            <div class="flex mt-49 gap-20 flex justify-center flex md:flex-row flex-col">
 
                     <input type="datetime-local" class="arrival-time bg-transparent style-btn w-430 py-18 px-114 font-EBGaramond-Italic text-28 text-center" placeholder="Llegada" id="date-input">
                     <input type="datetime-local" class="go_out-time bg-transparent style-btn w-430 py-18 px-114 font-EBGaramond-Italic text-28 text-center" placeholder="Salida" id="date-input">
