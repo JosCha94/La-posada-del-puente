@@ -11,12 +11,15 @@
 
 .div-bienvenida {
     h2 p{
-        @apply text-40;
+        @apply text-43;
 
         em {
-            @apply font-EBGaramond-Italic text-45;
+            @apply font-EBGaramond-Italic text-48;
         }
     }
+    img{
+        @apply h-385 w-385;
+       }
     p{
       @apply text-22;
     }
@@ -27,22 +30,54 @@
 
 }
 // texto circular home
+// OASIS - 1
 #circulo span:nth-child(1) {
-    transform: rotate(5deg) !important;
+    transform: rotate(4deg) !important;
 }
-
+#circulo span:nth-child(2) {
+    transform: rotate(15deg) !important;
+}
+#circulo span:nth-child(3) {
+    transform: rotate(23deg) !important;
+}
+#circulo span:nth-child(4) {
+    transform: rotate(30deg) !important;
+}
+#circulo span:nth-child(5) {
+    transform: rotate(33deg) !important;
+}
+// OASIS - 2
 #circulo span:nth-child(27) {
-    transform: rotate(187deg) !important;
+    transform: rotate(186deg) !important;
+}
+#circulo span:nth-child(28) {
+    transform: rotate(197deg) !important;
+}
+#circulo span:nth-child(29) {
+    transform: rotate(205deg) !important;
+}
+#circulo span:nth-child(30) {
+    transform: rotate(212deg) !important;
+}
+#circulo span:nth-child(31) {
+    transform: rotate(215deg) !important;
+}
+// GUION
+#circulo span:nth-child(51) {
+    transform: rotate(354deg) !important;
 }
 
 #circulo span:nth-child(n+15):nth-child(-n+24) {
-    @apply font-EBGaramond-Italic text-150;
+    @apply font-EBGaramond-Italic text-180;
 }
 #circulo span:nth-child(n+41):nth-child(-n+50) {
-    @apply font-EBGaramond-Italic text-150;
+    @apply font-EBGaramond-Italic text-180;
 }
 
 .div-oasis {
+    h2{
+        @apply text-170;
+    }
     p {
         @apply text-22;
     }

@@ -46,7 +46,7 @@ get_header();
 				<?php while (have_rows('bienvenida_copiar')) : the_row(); ?>
 
 					<!-- 		<?php the_sub_field('titulo'); ?>		 -->
-					<h2 class="absolute text-pink2 text-140" id="circulo"><?php the_sub_field('titulo'); ?></h2>
+					<h2 class="absolute text-pink2" id="circulo"><?php the_sub_field('titulo'); ?></h2>
 
 					<div class="flex flex-col grid-items-center pt-107 text-center w-900 h-900 rounded-50% mt-400">
 						<?php $imagen = get_sub_field('imagen'); ?>
