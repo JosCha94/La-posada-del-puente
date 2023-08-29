@@ -17,10 +17,10 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => ge
 				<?php endif; ?>
 			</div>
 			<div class="w-40%">
-				<div class="mb-80">
+				<div class="mb-80 leading-30">
 					<?php the_sub_field('direccion'); ?>
 				</div>
-				<div>
+				<div class="leading-30">
 					<?php if (have_rows('sitios')) : ?>
 						<?php while (have_rows('sitios')) : the_row(); ?>
 							<a href="<?php the_sub_field('link'); ?>" class="text-pink2 font-EBGaramond-Italic"><?php the_sub_field('clase'); ?></a><br>
@@ -37,7 +37,7 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => ge
 				<div>
 					<?php if (have_rows('redes')) : ?>
 						<?php while (have_rows('redes')) : the_row(); ?>
-							<a href="<?php the_sub_field('link'); ?>" target="_blank" class="w-47 h-47 border border-pink2 rounded-50% text-30 flex items-center justify-center my-10"><?php the_sub_field('icono'); ?></a>
+							<a href="<?php the_sub_field('link'); ?>" target="_blank" class="w-47 h-47 border border-pink2 rounded-50% text-28 flex items-center justify-center mb-16"><?php the_sub_field('icono'); ?></a>
 						<?php endwhile; ?>
 					<?php else : ?>
 						<?php // No rows found 
