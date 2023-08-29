@@ -25,9 +25,8 @@
 }
 
 .flatpickr-calendar{
-    @apply mt-20;
+    @apply mt-20 bg-coffee2;
     border: 1px solid #ffa187 !important;
-    background-color: transparent !important;
     box-shadow: initial;
     .flatpickr-months{
         .flatpickr-next-month svg,

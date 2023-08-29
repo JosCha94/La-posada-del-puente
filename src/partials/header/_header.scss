@@ -61,11 +61,18 @@ header a {
   background-size: contain;
 }
 
-.header-menu-list-container a,
-.header-menu-list-container a:focus,
-.header-menu-list-container a:active{
-  color: white;
+.current-menu-item a{
+  @apply font-EBGaramond-Italic;
+  &::after{
+    opacity: 1!important;
+  }
 }
+
+// .header-menu-list-container a,
+// .header-menu-list-container a:focus,
+// .header-menu-list-container a:active{
+//   color: white;
+// }
 
 #menu-menu-principal-1 .menu-item a:hover::after{
   opacity: 1;
