@@ -216,7 +216,7 @@ get_header();
         )
       ); ?>
     </div>
-    <div class="flex px-30 relative">
+    <div class="flex px-30 relative block md:hidden">
       <?php if (have_rows('footer', 'option')) : ?>
         <?php while (have_rows('footer', 'option')) : the_row(); ?>
           <div class="w-80% md:static pt-25">
