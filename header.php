@@ -219,7 +219,7 @@ get_header();
     <div class="flex px-30 relative">
       <?php if (have_rows('footer', 'option')) : ?>
         <?php while (have_rows('footer', 'option')) : the_row(); ?>
-          <div class="w-80% md:static pt-107">
+          <div class="w-80% md:static pt-25">
             <div class="leading-30">
               <?php if (have_rows('sitios')) : ?>
                 <?php while (have_rows('sitios')) : the_row(); ?>
