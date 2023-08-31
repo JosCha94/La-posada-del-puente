@@ -5,7 +5,7 @@ get_header();
 
 <main>
 	<!-- BANNER -->
-	<section class="container relative vh-full sec-banner-home text-pink2">
+	<section class="container relative vh-full sec-banner-home text-pink2 relative">
 		<?php if (have_rows('banner')) : ?>
 			<?php while (have_rows('banner')) : the_row(); ?>
 				<?php $imagen1 = get_sub_field('imagen1'); ?>
@@ -41,7 +41,7 @@ get_header();
 		<?php endif; ?>
 
 		<!-- OASIS -->
-		<div class="bg-coffee rounded-t-50% md:mt-100 w-full md:h-1920 flex justify-center mt-50 h-380 div-oasis">
+		<div class="bg-coffee rounded-t-50% md:mt-100 w-full md:h-1920 flex justify-center mt-50 h-380 div-oasis relative">
 			<?php if (have_rows('bienvenida_copiar')) : ?>
 				<?php while (have_rows('bienvenida_copiar')) : the_row(); ?>
 
@@ -107,13 +107,13 @@ get_header();
                 <h2 class="mb-30 md:text-120 text-50 text-pink2"><?php the_sub_field('titulo'); ?></h1>
                 <?php the_sub_field('texto'); ?>                
             <?php endwhile; ?>
-            <div class="flex mt-49 gap-20 flex justify-center flex md:flex-row flex-col">
+            <div class="flex mt-49 gap-20 flex justify-center flex md:flex-row flex-col items-center">
 
-                    <input type="datetime-local" class="arrival-time bg-transparent style-btn w-430 py-18 px-114 font-EBGaramond-Italic text-28 text-center" placeholder="Llegada" id="date-input">
-                    <input type="datetime-local" class="go_out-time bg-transparent style-btn w-430 py-18 px-114 font-EBGaramond-Italic text-28 text-center" placeholder="Salida" id="date-input">
-                    <input type="number" min="1" class="people bg-transparent style-btn w-430 py-18 px-114 font-EBGaramond-Italic text-28 text-center text-white" placeholder="Huéspedes">
+                    <input type="datetime-local" class="arrival-time bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center" placeholder="Llegada" id="date-input">
+                    <input type="datetime-local" class="go_out-time bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center" placeholder="Salida" id="date-input">
+                    <input type="number" min="1" class="people bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center text-white" placeholder="Huéspedes">
                     
-                    <a href="#" class="btn-pink3 py-18 px-114 font-EBGaramond-Italic text-28 ">Ver Disponibilidad</a>
+                    <a href="#" class="btn-pink3 md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 justify-center">Ver Disponibilidad</a>
                 </div> 
         <?php endif; ?>
 

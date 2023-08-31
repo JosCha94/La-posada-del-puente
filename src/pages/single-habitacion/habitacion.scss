@@ -20,9 +20,9 @@
             color: #FFFFFF;
         }
 
-        h1 {
+        h1 p {
             color: #FFFFFF;
-
+            @apply text-140;
             em {
                 @apply font-EBGaramond-Italic text-160;
             }

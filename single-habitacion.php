@@ -14,7 +14,7 @@ get_header();
                         <div class="w-88 h-88 rounded-50% bg-transparent flex items-center justify-center ">
                             <?php the_sub_field('numero_habitacion'); ?>
                         </div>
-                        <h1 class="text-140"><?php the_sub_field('titulo'); ?></h1>
+                        <h1><?php the_sub_field('titulo'); ?></h1>
                     </div>
 
                 <?php endif; ?>
@@ -25,7 +25,7 @@ get_header();
         <?php if (have_rows('detalle')) : ?>
             <?php while (have_rows('detalle')) : the_row(); ?>
                 <div class="absolute div-btn-volver">
-                    <a href="<?= home_url(); ?>/habitaciones/" class="btn-volver text-coffee"><img src="<?= $GLOBALS['ruta'] ?>/wp-content/uploads/2023/08/flecha.jpg" alt="flecha" class="absolute flecha-return"> <?php the_sub_field('texto_boton_volver'); ?></a>
+                    <a href="<?= home_url(); ?>/habitaciones/" class="btn-volver text-coffee"><img src="<?= POSADA_URL_DIR ?>/public/image/habitacion/flecha.webp" alt="flecha" class="absolute flecha-return"> <?php the_sub_field('texto_boton_volver'); ?></a>
 
                 </div>
 

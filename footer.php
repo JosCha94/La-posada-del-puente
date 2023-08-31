@@ -1,29 +1,29 @@
 <?php
 $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => get_bloginfo('name')]);
 ?>
-<footer class="py-77 md:py-100 bg-white text-pink2 flex pl-60 pr-60 border border-t-pink2">
+<footer class=" md:py-100 py-30 bg-white text-pink2 flex md:px-60 px-30 border border-t-pink2 md:flex-row flex-col relative">
 	<?php if (have_rows('footer', 'option')) : ?>
 		<?php while (have_rows('footer', 'option')) : the_row(); ?>
 			<div class="w-40% flex flex-col justify-center">
-				<a href="<?= home_url(); ?>" class="btn-pink2 h-40 mb-180 btn-foot-volver">
+				<a href="<?= home_url(); ?>" class="btn-pink2 h-40 md:mb-180 mb-340 btn-foot-volver">
 					<?php the_sub_field('texto_volver_al_inicio'); ?>
 				</a>
 
 				<?php $imagen_logo = get_sub_field('imagen_logo'); ?>
 				<?php if ($imagen_logo) : ?>
-					<a href="<?= home_url(); ?>">
+					<a href="<?= POSADA_URL ?>">
 					<img src="<?php echo esc_url($imagen_logo['url']); ?>" class="logo-foot" alt="<?php echo esc_attr($imagen_logo['alt']); ?>" />
 					</a>
 				<?php endif; ?>
 			</div>
-			<div class="w-40%">
-				<div class="mb-80 leading-30 text-22">
+			<div class="w-40% md:static absolute top-107">
+				<div class="md:mb-80 mb-27 leading-30 md:text-22 text-14">
 					<?php the_sub_field('direccion'); ?>
 				</div>
 				<div class="leading-30">
 					<?php if (have_rows('sitios')) : ?>
 						<?php while (have_rows('sitios')) : the_row(); ?>
-							<a href="<?php the_sub_field('link'); ?>" class="text-27 text-pink2 font-EBGaramond-Italic"><?php the_sub_field('clase'); ?></a><br>
+							<a href="<?php the_sub_field('link'); ?>" class="md:text-27 text-19 text-pink2 font-EBGaramond-Italic"><?php the_sub_field('clase'); ?></a><br>
 						<?php endwhile; ?>
 					<?php else : ?>
 						<?php // No rows found 
@@ -32,8 +32,7 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => ge
 				</div>
 
 			</div>
-			<div class="w-20% flex justify-end items-start
-			">
+			<div class="w-20% flex justify-end items-start md:static absolute left-270">
 				<div>
 					<?php if (have_rows('redes')) : ?>
 						<?php while (have_rows('redes')) : the_row(); ?>
