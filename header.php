@@ -64,18 +64,18 @@ get_header();
                 <?php
                 switch ($color) {
                   case 'black':
-                    echo '<img src="' . $GLOBALS['ruta'] . '/wp-content/uploads/2023/09/POSADA_ISO_1.webp" alt="Logo" class="w-62 h-62 hidden md:block">';
-                    echo '<img src="' . $GLOBALS['ruta'] . '/wp-content/uploads/2023/09/POSADA_LOGO_1.webp" alt="Logo" class="w-62 block md:hidden">';
+                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_ISO_1.webp" alt="Logo" class="w-62 h-62 hidden md:block">';
+                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_1.webp" alt="Logo" class="w-62 block md:hidden">';
 
                     break;
                   case 'white':
-                    echo '<img src="' . $GLOBALS['ruta'] . '/wp-content/uploads/2023/09/POSADA_ISO_3.webp" alt="Logo" class="w-62 h-62 hidden md:block">';
-                    echo '<img src="' . $GLOBALS['ruta'] . '/wp-content/uploads/2023/09/POSADA_LOGO_3.webp" alt="Logo" class="w-62 block md:hidden">';
+                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_ISO_3.webp" alt="Logo" class="w-62 h-62 hidden md:block">';
+                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_3.webp" alt="Logo" class="w-62 block md:hidden">';
 
                     break;
                   default:
-                    echo '<img src="' . $GLOBALS['ruta'] . '/wp-content/uploads/2023/09/POSADA_ISO_2.webp" alt="Logo" class="w-62 h-62 hidden md:block">';
-                    echo '<img src="' . $GLOBALS['ruta'] . '/wp-content/uploads/2023/09/POSADA_LOGO_2.webp" alt="Logo" class="w-170 block md:hidden">';
+                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_ISO_2.webp" alt="Logo" class="w-62 h-62 hidden md:block">';
+                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_2.webp" alt="Logo" class="w-170 block md:hidden">';
                 }
                 ?>
               </a>
@@ -86,15 +86,15 @@ get_header();
             switch ($color) {
               case 'black':
                 // echo '<p class="titu text-black hidden md:block">';
-                echo '<img src="' . $GLOBALS['ruta'] . '/wp-content/uploads/2023/09/POSADA_LOGO_10.webp" alt="Logo" class="w-240 hidden md:block">';
+                echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_10.webp" alt="Logo" class="w-240 hidden md:block">';
                 break;
               case 'white':
                 // echo '<p class="titu text-white hidden md:block">';
-                echo '<img src="' . $GLOBALS['ruta'] . '/wp-content/uploads/2023/09/POSADA_LOGO_12.webp" alt="Logo" class="w-240 hidden md:block">';
+                echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_12.webp" alt="Logo" class="w-240 hidden md:block">';
                 break;
               default:
                 // echo '<p class="titu text-pink2 hidden md:block">';
-                echo '<img src="' . $GLOBALS['ruta'] . '/wp-content/uploads/2023/09/POSADA_LOGO_11.webp" alt="Logo" class="w-240 hidden md:block">';
+                echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_11.webp" alt="Logo" class="w-240 hidden md:block">';
             }
             ?>
             <!-- <?php the_sub_field('titulo'); ?>

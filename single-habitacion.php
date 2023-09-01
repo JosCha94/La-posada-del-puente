@@ -25,7 +25,7 @@ get_header();
         <?php if (have_rows('detalle')) : ?>
             <?php while (have_rows('detalle')) : the_row(); ?>
                 <div class="absolute div-btn-volver">
-                    <a href="<?= home_url(); ?>/habitaciones/" class="btn-volver text-coffee"><img src="<?= $GLOBALS['ruta'] ?>/wp-content/uploads/2023/09/flecha.webp" alt="flecha" class="absolute flecha-return"> <?php the_sub_field('texto_boton_volver'); ?></a>
+                    <a href="<?= home_url(); ?>/habitaciones/" class="btn-volver text-coffee"><img src="<?= POSADA_URL_DIR ?>/public/image/habitacion/flecha.webp" alt="flecha" class="absolute flecha-return"> <?php the_sub_field('texto_boton_volver'); ?></a>
 
                 </div>
 
