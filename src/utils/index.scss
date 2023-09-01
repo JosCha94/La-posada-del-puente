@@ -37,3 +37,7 @@ body::-webkit-scrollbar {
 .br-text{
   @apply md:hidden block;
 }
+
+.ocultar-mov{
+  @apply hidden md:block;
+ }

@@ -105,7 +105,7 @@ get_header();
               <?php
               switch ($color) {
                 case 'black':
-                  echo '<a href="' . POSADA_URL . '/reservar/" class="btn-reserve btn-reserve3">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="' . POSADA_URL . '/reservar/" class="btn-black">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
 
                   break;
                 case 'white':
@@ -113,7 +113,7 @@ get_header();
 
                   break;
                 default:
-                  echo '<a href="' . POSADA_URL . '/reservar/" class="btn-reserve btn-reserve1">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="' . POSADA_URL . '/reservar/" class=" btn-pink2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
               }
               ?>
             </div>

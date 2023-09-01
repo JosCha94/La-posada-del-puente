@@ -44,7 +44,7 @@ get_header();
                 <section class="flex items-center justify-center py-80 section-4">
                     <div class="grid justify-items-center text-center ">
                         <h2 class="text-80 mb-75"><?php the_sub_field('titulo_parte_inferior'); ?></h2>
-                        <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee text-22"><?php the_sub_field('texto_boton'); ?></a>
+                        <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee"><?php the_sub_field('texto_boton'); ?></a>
                     </div>
 
                 </section>

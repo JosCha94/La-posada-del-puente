@@ -93,7 +93,7 @@ get_header();
 						<h2><?php the_sub_field('texto'); ?></h2>
 					</div>
 					<div class="flex justify-end md:items-end md:justify-end md:w-40% w-60% mt-30 justify-center">
-						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 md:ml-120 h-40 md:text-22 text-16 mb-10"><?php the_sub_field('texto_boton'); ?></a>
+						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 md:ml-120 h-40 mb-10"><?php the_sub_field('texto_boton'); ?></a>
 					</div>
 				</div>
 			<?php endwhile; ?>

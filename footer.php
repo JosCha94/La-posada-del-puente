@@ -12,7 +12,7 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => ge
 				<?php $imagen_logo = get_sub_field('imagen_logo'); ?>
 				<?php if ($imagen_logo) : ?>
 					<a href="<?= POSADA_URL ?>">
-					<img src="<?php echo esc_url($imagen_logo['url']); ?>" class="logo-foot" alt="<?php echo esc_attr($imagen_logo['alt']); ?>" />
+					<img src="<?= POSADA_URL_DIR ?>/public/image/footer/POSADA_LOGO_5.webp" class="logo-footer" alt="Logo" />
 					</a>
 				<?php endif; ?>
 			</div>
@@ -36,7 +36,7 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => ge
 				<div>
 					<?php if (have_rows('redes')) : ?>
 						<?php while (have_rows('redes')) : the_row(); ?>
-							<a href="<?php the_sub_field('link'); ?>" target="_blank" class="w-47 h-47 border border-pink2 rounded-50% text-28 flex items-center justify-center mb-16"><?php the_sub_field('icono'); ?></a>
+							<a href="<?php the_sub_field('link'); ?>" target="_blank" class="w-47 h-47 border border-pink2 rounded-50% text-28 flex items-center justify-center mb-16 hover:border-pink2 hover:bg-pink2 hover:text-white2"><?php the_sub_field('icono'); ?></a>
 						<?php endwhile; ?>
 					<?php else : ?>
 						<?php // No rows found 
