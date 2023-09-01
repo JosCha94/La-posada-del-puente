@@ -1,4 +1,3 @@
-
 #semi-circulo span {
     position: absolute;
     text-align: center;
@@ -9,6 +8,7 @@
 #semi-circulo span:nth-child(1) {
     transform: translateX(-50%) translateY(-50%) rotate(276deg) !important;
 }
+
 #semi-circulo span:nth-child(5) {
     left: calc(50% + 10.440056155142628px) !important;
     top: calc(50% + -22.12375476403309px) !important;
@@ -18,12 +18,87 @@
     @apply font-EBGaramond-Italic text-150;
 }
 
-.div2-descubrir{
-    h2{
+.div2-descubrir {
+    h2 {
+
         // @apply leading-70;
-        em{
+        em {
             @apply font-EBGaramond-Italic text-70;
         }
     }
-        
+
+}
+
+//RESPONSIVE
+
+@media (max-width:767px) {
+    .banner-descubrir {
+        @apply mb-0
+    }
+
+    .descubrir-sec {
+        @apply py-25 px-25 mb-0;
+
+        .img-box {
+            @apply mb-50
+        }
+
+        .div2-descubrir {
+            @apply ml-30 mr-45 mb-40;
+
+            h2 {
+                p {
+                    @apply text-25;
+                    line-height: calc(100vw*(25/var(--width-base)));
+
+                    em {
+                        @apply text-30;
+                    }
+                }
+            }
+        }
+
+        .div3-descubrir {
+            @apply ml-30 mr-45;
+
+            p {
+                @apply text-15;
+                line-height: calc(100vw*(15/var(--width-base)));
+            }
+        }
+
+        .cont-galeria {
+            @apply mx-30 mb-30 gap-x-3 gap-y-5;
+
+            .imagen1,
+            .imagen4 {
+                @apply w-85 h-170;
+            }
+
+            .imagen2,
+            .imagen3 {
+                @apply w-170 h-170;
+            }
+        }
+
+        .div5-descubrir {
+            @apply text-15 mt-0 mx-30 pt-20;
+            line-height: calc(100vw*(15/var(--width-base)));
+        }
+
+        .div6-descubrir {
+            @apply ml-30 mr-45 mb-40 mt-40;
+
+            h2 {
+                p {
+                    @apply text-25;
+                    line-height: calc(100vw*(25/var(--width-base)));
+
+                    em {
+                        @apply text-30;
+                    }
+                }
+            }
+        }
+    }
 }
