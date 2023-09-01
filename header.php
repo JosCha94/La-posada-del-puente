@@ -17,11 +17,11 @@ get_header();
   $ruta_actual = $_SERVER['REQUEST_URI'];
   $patron = "la-posada/";
   $patron2 = "habitaciones/";
-  $patron3 = "habitacion85es/";
+  $patron3 = "habitacion/";
   $color = '';
   if (substr($ruta_actual, -strlen($patron)) === $patron || substr($ruta_actual, -strlen($patron2)) === $patron2) {
     $color = "black";
-  } elseif (substr($ruta_actual, -strlen($patron)) === $patron3) {
+  } elseif (strpos($ruta_actual, $patron3) !== false) {
     $color = "white";
   } else {
     $color = "pink2";
@@ -32,8 +32,8 @@ get_header();
 
 <body <?php body_class(); ?> <?php generate_do_microdata('body'); ?>>
 
-  <header class="page-header hidden md:block">
-    <div class="menu-page flex justify-between items-center py-60 ">
+  <header class="page-header">
+    <div class="md:px-60 px-30 md:py-60 py-30 flex justify-between items-center  ">
 
       <!-- <?php if ($logo) : ?>
         <a href="<?= esc_url(home_url('/')) ?>">
@@ -64,56 +64,60 @@ get_header();
                 <?php
                 switch ($color) {
                   case 'black':
-                    echo '<img src="' . $GLOBALS['ruta'] . '/wp-content/uploads/2023/08/POSADA_ISO_1.png" alt="Logo" class="w-62">';
+                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_ISO_1.webp" alt="Logo" class="w-62 h-62 hidden md:block">';
+                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_1.webp" alt="Logo" class="w-62 block md:hidden">';
 
                     break;
                   case 'white':
-                    echo '<img src="' . $GLOBALS['ruta'] . '/wp-content/uploads/2023/08/POSADA_ISO_3.png" alt="Logo" class="w-62">';
+                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_ISO_3.webp" alt="Logo" class="w-62 h-62 hidden md:block">';
+                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_3.webp" alt="Logo" class="w-62 block md:hidden">';
 
                     break;
                   default:
-                    echo '<img src="' . $GLOBALS['ruta'] . '/wp-content/uploads/2023/08/POSADA_ISO_2.png" alt="Logo" class="w-62">';
+                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_ISO_2.webp" alt="Logo" class="w-62 h-62 hidden md:block">';
+                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_2.webp" alt="Logo" class="w-170 block md:hidden">';
                 }
                 ?>
               </a>
             </div>
           <?php endif; ?>
-          <a href="<?= home_url() ?>">
+          <a href="<?= POSADA_URL ?>">
             <?php
             switch ($color) {
               case 'black':
-                echo '<p class="titu text-black">';
-
+                // echo '<p class="titu text-black hidden md:block">';
+                echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_10.webp" alt="Logo" class="w-240 hidden md:block">';
                 break;
               case 'white':
-                echo '<p class="titu text-white">';
-
+                // echo '<p class="titu text-white hidden md:block">';
+                echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_12.webp" alt="Logo" class="w-240 hidden md:block">';
                 break;
               default:
-                echo '<p class="titu text-pink2">';
+                // echo '<p class="titu text-pink2 hidden md:block">';
+                echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_11.webp" alt="Logo" class="w-240 hidden md:block">';
             }
             ?>
-            <?php the_sub_field('titulo'); ?>
-            </p>
+            <!-- <?php the_sub_field('titulo'); ?>
+            </p> -->
           </a>
           <div class="flex">
-            <div class="cw-112 ch-100% flex text-center grid-items-center ">
+            <div class="cw-112 ch-100% flex text-center grid-items-center ocultar-mov">
               <?php
               switch ($color) {
                 case 'black':
-                  echo '<a href="' . home_url() . '/reservar/" class="btn-reserve btn-reserve3">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="' . POSADA_URL . '/reservar/" class="btn-reserve btn-reserve3">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
 
                   break;
                 case 'white':
-                  echo '<a href="' . home_url() . '/reservar/" class="btn-white2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="' . POSADA_URL . '/reservar/" class="btn-white2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
 
                   break;
                 default:
-                  echo '<a href="' . home_url() . '/reservar/" class="btn-reserve btn-reserve1">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="' . POSADA_URL . '/reservar/" class="btn-reserve btn-reserve1">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
               }
               ?>
             </div>
-            <div class="cw-112 ch-100% text-<?= $color ?> flex text-center grid-items-center px-22">
+            <div class="cw-112 ch-100% text-<?= $color ?> flex text-center grid-items-center px-22 ocultar-mov">
               <p class="language">
                 <a href="#" class="language__link is-active text-<?= $color ?>">ES</a> /
                 <a href="#" class="language__link text-<?= $color ?>">EN</a>
@@ -122,9 +126,11 @@ get_header();
             <div class="hamburger hamburger--spring opacity-100 [&.is-active_hamburger-inner:before]:bg-white">
 
               <?php if ($color == "black") : ?>
-                <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-menu-black.png" alt="Logo" class="w-62 h-62">
+                <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-menu-black.webp" alt="Logo" class="md:w-62 md:h-62 w-30 h-30">
+              <?php elseif ($color == "white") : ?>
+                <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-menu-white.webp" alt="Logo" class="md:w-62 md:h-62 w-30 h-30">
               <?php else : ?>
-                <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-menu.png" alt="Logo" class="w-62 h-62">
+                <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-menu.webp" alt="Logo" class="md:w-62 md:h-62 w-30 h-30">
               <?php endif; ?>
 
 
@@ -160,26 +166,27 @@ get_header();
   // 
   ?>
   <div id="slidemenu" class="bg-pink2 w-100% h-100%">
-    <div class="menu-page-open flex justify-between items-start py-22">
+    <div class="md:px-60 px-30 flex justify-between items-start md:mt-60 mt-30">
 
       <?php if (have_rows('header', 'option')) : ?>
         <?php while (have_rows('header', 'option')) : the_row(); ?>
           <?php $logo = get_sub_field('logo'); ?>
           <?php if ($logo) : ?>
             <a href="<?= esc_url(home_url('/')) ?>">
-              <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-menu-open.png" alt="Logo" class="w-62 h-62">
+              <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-menu-open.webp" alt="Logo" class="w-62 h-62 hidden md:block">
+              <img src="<?= POSADA_URL_DIR ?>/public/image/header/POSADA_LOGO_3.webp" alt="Logo" class="w-170 block md:hidden">
             </a>
           <?php endif; ?>
           <a href="<?= home_url() ?>">
-            <p class="titu text-white">
+            <p class="titu text-white hidden md:block">
               <?php the_sub_field('titulo'); ?>
             </p>
           </a>
           <div class="flex">
-            <div class="cw-112 ch-100% text-white flex text-center grid-items-center">
+            <div class="cw-112 ch-100% text-white flex text-center grid-items-center hidden  ocultar-mov">
               <a href="<?= home_url() ?>/reservar/" class="btn-reserve btn-reserve2"><?php the_sub_field('texto_boton_reservar'); ?></a>
             </div>
-            <div class="cw-112 ch-100% text-white flex text-center grid-items-center px-22">
+            <div class="cw-112 ch-100% text-white flex text-center grid-items-center px-22  ocultar-mov">
               <p class="language">
                 <a href="#" class="language__link is-active text-white active">ES</a> /
                 <a href="#" class="language__link text-white">EN</a>
@@ -187,7 +194,7 @@ get_header();
             </div>
             <div class="cw-112 ch-100% flex items-center justify-center">
               <a href="#" onclick="return false;" class="close-btn text-white">
-                <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-close.png" alt="Logo" class="w-62 h-62">
+                <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-close.webp" alt="Logo" class="md:w-62 md:h-62 w-30 h-30">
                 <!-- <svg width="29" height="21" viewBox="0 0 29 21" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path class="top" d="M26.7588 8.75H2.25879C1.2923 8.75 0.508789 9.53351 0.508789 10.5C0.508789 11.4665 1.2923 12.25 2.25879 12.25H26.7588C27.7253 12.25 28.5088 11.4665 28.5088 10.5C28.5088 9.53351 27.7253 8.75 26.7588 8.75Z" fill="#FFFFFF"></path>
                   <path class="middle" d="M2.25879 4.08301H26.7588C27.7253 4.08301 28.5088 3.2995 28.5088 2.33301C28.5088 1.36652 27.7253 0.583008 26.7588 0.583008H2.25879C1.2923 0.583008 0.508789 1.36652 0.508789 2.33301C0.508789 3.2995 1.2923 4.08301 2.25879 4.08301Z" fill="#FFFFFF"></path>
@@ -200,14 +207,44 @@ get_header();
       <?php endif; ?>
     </div>
 
-    <div style="--image-icon-after: url(<?= POSADA_URL_DIR ?>/public/image/header/arrow-menu.png)">
+    <div style="--image-icon-after: url(<?= POSADA_URL_DIR ?>/public/image/header/arrow-menu.webp)" class="mb-30">
       <?= wp_nav_menu(
         array(
           'menu' => 'Principal',
-          'menu_class' => "header-menu-list pt-42 h-full leading-120 text-100 text-white",
-          'container_class' => "header-menu-list-container px-63"
+          'menu_class' => "header-menu-list pt-42 h-full md:leading-120 leading-30 md:text-100 text-40 text-white",
+          'container_class' => "header-menu-list-container md:px-63 px-30"
         )
       ); ?>
     </div>
+    <div class="flex px-30 relative block md:hidden">
+      <?php if (have_rows('footer', 'option')) : ?>
+        <?php while (have_rows('footer', 'option')) : the_row(); ?>
+          <div class="w-80% md:static pt-25">
+            <div class="leading-30">
+              <?php if (have_rows('sitios')) : ?>
+                <?php while (have_rows('sitios')) : the_row(); ?>
+                  <a href="<?php the_sub_field('link'); ?>" class="md:text-27 text-19 text-white2 font-EBGaramond-Italic"><?php the_sub_field('clase'); ?></a><br>
+                <?php endwhile; ?>
+              <?php else : ?>
+                <?php // No rows found 
+                ?>
+              <?php endif; ?>
+            </div>
 
+          </div>
+          <div class="w-20% flex justify-end items-start md:static absolute left-270 top--12">
+            <div>
+              <?php if (have_rows('redes')) : ?>
+                <?php while (have_rows('redes')) : the_row(); ?>
+                  <a href="<?php the_sub_field('link'); ?>" target="_blank" class="w-47 h-47 border border-white2 text-white2 rounded-50% text-28 flex items-center justify-center mb-16"><?php the_sub_field('icono'); ?></a>
+                <?php endwhile; ?>
+              <?php else : ?>
+                <?php // No rows found 
+                ?>
+              <?php endif; ?>
+            </div>
+          </div>
+        <?php endwhile; ?>
+      <?php endif; ?>
+    </div>
   </div>

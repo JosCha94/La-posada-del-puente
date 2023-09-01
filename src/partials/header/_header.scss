@@ -2,10 +2,6 @@ header a {
   color: black;
 }
 
-.menu-page{
-  @apply pl-63 pr-63;
-}
-
 .header-menu-list-container > ul > li > a{
   @apply gap-50 flex items-center;
 }
@@ -55,14 +51,14 @@ header a {
   content: "";
   opacity: 0;
   display: block;
-  @apply w-290 h-72;
+  @apply md:w-290 md:h-72 h-50;
   background-image: var(--image-icon-after);
   background-repeat: no-repeat;
   background-size: contain;
 }
 
 .current-menu-item a{
-  @apply font-EBGaramond-Italic;
+  @apply font-EBGaramond-Italic md:text-100 text-40;
   &::after{
     opacity: 1!important;
   }
@@ -84,10 +80,6 @@ header a {
     font-weight: bold;
     font-style: normal;
   }
-}
-
-.menu-page-open{
-  @apply pl-63 pr-63  
 }
 
 #slidemenu {
@@ -142,4 +134,8 @@ header a {
 .bottom {
   transform: rotate(-45deg) translate(-25%, -50%);
   transform-origin: center top;
+}
+
+.ocultar-mov{
+ @apply hidden md:block;
 }
