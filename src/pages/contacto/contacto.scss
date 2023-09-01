@@ -1,34 +1,87 @@
-.div-form-reserva {
-  .date-today{
-    @apply flex justify-end mb-80 mt-30;
+.contacto {
+  @media (max-width:767px) {
+    @apply pt-120 pl-40 pr-40;
   }
-  .wpcf7 form {
-    .ipt-form {
+
+  .div-form-reserva {
+    @media (max-width:767px) {
+      @apply p-25 w-full;
+    }
+
+    .date-today {
+      @apply flex justify-end mb-80 mt-30 text-14;
+
+      @media (max-width:767px) {
+        @apply mt-0 mb-30;
+      }
+    }
+
+    .wpcf7 form {
+      .ipt-form {
         @apply mb-30;
         border-bottom: 1.5px solid #ffa187;
-         
+
+        @media (max-width:767px) {
+          @apply mb-0 text-14;
+        }
+
         input {
           @apply color-pink2;
           background: transparent;
           border: none;
+
+          @media (max-width:767px) {
+            @apply w-full pt-0 pb-0;
+            border-top: 1.5px solid #ffa187;
+
+          }
         }
-    }
+      }
 
-    input[type="submit"] {
+      .accept-form {
+        @media (max-width:767px) {
+          @apply mt-35 mb-15 text-10;
+        }
+
+        .wpcf7-list-item {
+          @apply ml-0;
+
+          input[type="checkbox"] {
+            @apply appearance-none h-30 w-30;
+            border-radius: 50%;
+            border: 1px solid #ffa187;
+
+            @media (max-width:767px) {
+              @apply h-10 w-10;
+
+            }
+          }
+
+          input:checked {
+            @apply p-1;
+            background: #ffa187;
+          }
+        }
+      }
+
+      input[type="submit"] {
         @apply btn-pink2 bg-transparent;
-    }
+      }
 
-    .wpcf7-response-output {
+      .wpcf7-response-output {
         display: none;
       }
     }
+  }
 }
 
 .politicas {
-    p {
-      @apply m-0 mb-20;
-    .wpcf7-list-item{
-        @apply m-0;
+  p {
+    @apply m-0 mb-20;
+
+    .wpcf7-list-item {
+      @apply m-0;
+
       label {
         @apply flex align-center justify-center gap-10;
 
@@ -55,35 +108,33 @@
 
         span {
           @apply text-15 lounding-400 mt-0;
-          
+
           @screen md {
             margin-top: calculate(10);
             @apply text-18;
           }
 
           a {
-            text-decoration: underline!important;
+            text-decoration: underline !important;
           }
         }
       }
     }
-   }
   }
+}
 
-  .wp-image-292{
-    @apply mt-50;
-   }
+.wp-image-292 {
+  @apply mt-50;
+}
 
-  .title-popup {
-    @apply pt-50 text-50 mx-50 font-Helvetica;
-    @screen md {
-    }
-  }
-  
-  .paragrah-popup {
-    @apply text-20 py-50 font-Helvetica;
-    @screen md {
-    }
-  }
+.title-popup {
+  @apply pt-50 text-50 mx-50 font-Helvetica;
 
+  @screen md {}
+}
 
+.paragrah-popup {
+  @apply text-20 py-50 font-Helvetica;
+
+  @screen md {}
+}
