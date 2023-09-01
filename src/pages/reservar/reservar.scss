@@ -1,18 +1,59 @@
 .sec-reserva {
-    h1 p{
-        @apply text-120;
+    @media (max-width:767px) {
+        @apply pt-130 pb-90 pl-50 pr-50 h-auto;
+    }
 
-        em {
-            @apply font-EBGaramond-Italic text-125;
+    h1 {
+        @media (max-width:767px) {
+            @apply mb-40;
+        }
+
+        p {
+            @apply text-120;
+
+            @media (max-width:767px) {
+                @apply text-40;
+                line-height: calc(100vw*(40/var(--width-base)));
+                ;
+            }
+
+            em {
+                @apply font-EBGaramond-Italic text-125;
+
+                @media (max-width:767px) {
+                    @apply text-50;
+                }
+            }
         }
     }
-    p{
-        @apply md:text-22 text-16;
+
+    p {
+        @apply md: text-22 text-16;
+
+        @media (max-width:767px) {
+            @apply text-17;
+        }
     }
 
 }
 
-.style-btn{
+@media (max-width:767px) {
+    .disponibilidad {
+        display: inherit;
+
+        a {
+            @apply px-40 py-8 text-20 w-full text-center flex justify-center
+        }
+
+        .style-btn {
+            @apply px-40 py-8 text-20 w-full mb-15
+        }
+    }
+}
+
+
+.style-btn {
+    border: 1px solid #ffa187;
     color: #ffa187 !important;
     border-color: #ffa187 !important;
     border-top-right-radius: 80px !important;
@@ -20,29 +61,38 @@
     border-top-left-radius: 80px !important;
     border-bottom-left-radius: 80px !important;
 }
-.style-btn::placeholder{
+
+.style-btn::placeholder {
     color: #ffa187 !important;
 }
 
-.flatpickr-calendar{
+.flatpickr-calendar {
     @apply mt-20 bg-coffee2;
     border: 1px solid #ffa187 !important;
     box-shadow: initial;
-    .flatpickr-months{
+
+    .flatpickr-months {
+
         .flatpickr-next-month svg,
-        .flatpickr-prev-month svg { fill: #ffa187;};
-        .flatpickr-month{
+        .flatpickr-prev-month svg {
+            fill: #ffa187;
+        }
+
+        ;
+
+        .flatpickr-month {
             color: #ffa187;
         }
     }
 }
+
 .arrowUp::after,
 .arrowDown::after,
 .flatpickr-day,
-.flatpickr-weekday{
+.flatpickr-weekday {
     color: #ffa187 !important;
 }
 
-.flatpickr-day.today{
+.flatpickr-day.today {
     border-color: #ffa187 !important;
 }
