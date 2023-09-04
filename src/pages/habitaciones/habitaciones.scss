@@ -1,13 +1,21 @@
+.sec-habitaciones-1 {
+    h1 {
+        @apply text-40;
 
-.sec-habitaciones-1{
-    h1{
-        @apply text-140 ;
-        em{
-            @apply font-EBGaramond-Italic text-150;
+        @screen md {
+            @apply text-140;
+        }
+
+        em {
+            @apply font-EBGaramond-Italic text-40;
+
+            @screen md {
+                @apply text-140;
+            }
         }
     }
-    p{
-      @apply text-center;
+
+    p {
+        @apply text-center;
     }
 }
-

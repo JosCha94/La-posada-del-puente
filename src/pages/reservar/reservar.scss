@@ -3,8 +3,8 @@
     h1 {
 
         p {
-            @apply text-40;
-            line-height: calc(100vw*(40/var(--width-base)));
+            @apply text-40 leading-40;
+
 
             @screen md {
                 @apply text-120;
@@ -21,30 +21,18 @@
     }
 
     p {
-        @apply text-16;
-        line-height: calc(100vw*(16/var(--width-base)));
+        @apply text-16 leading-16;
+
 
         @screen md {
-            @apply text-24;
-            line-height: calc(100vw*(24/var(--width-base)));
+            @apply text-24 leading-24;
+
         }
     }
 
 }
 
-@media (max-width:767px) {
-    .disponibilidad {
-        display: inherit;
 
-        a {
-            @apply px-40 py-8 text-20 w-full text-center flex justify-center
-        }
-
-        .style-btn {
-            @apply px-40 py-8 text-20 w-full mb-15
-        }
-    }
-}
 
 
 .style-btn {
@@ -62,9 +50,13 @@
 }
 
 .flatpickr-calendar {
-    @apply mt-20 bg-coffee2;
+    @apply bg-coffee2 w-full;
     border: 1px solid #ffa187 !important;
     box-shadow: initial;
+
+    @screen md {
+        @apply mt-20;
+    }
 
     .flatpickr-months {
 
@@ -80,6 +72,7 @@
         }
     }
 }
+
 
 .arrowUp::after,
 .arrowDown::after,
