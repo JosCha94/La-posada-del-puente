@@ -1,36 +1,32 @@
 .sec-reserva {
-    @media (max-width:767px) {
-        @apply pt-130 pb-90 pl-50 pr-50 h-auto;
-    }
 
     h1 {
-        @media (max-width:767px) {
-            @apply mb-40;
-        }
 
         p {
-            @apply text-120;
+            @apply text-40;
+            line-height: calc(100vw*(40/var(--width-base)));
 
-            @media (max-width:767px) {
-                @apply text-40;
-                line-height: calc(100vw*(40/var(--width-base)));
+            @screen md {
+                @apply text-120;
             }
 
             em {
-                @apply font-EBGaramond-Italic text-125;
+                @apply font-EBGaramond-Italic text-50;
 
-                @media (max-width:767px) {
-                    @apply text-50;
+                @screen md {
+                    @apply text-140;
                 }
             }
         }
     }
 
     p {
-        @apply md: text-22 text-16;
+        @apply text-16;
+        line-height: calc(100vw*(16/var(--width-base)));
 
-        @media (max-width:767px) {
-            @apply text-17;
+        @screen md {
+            @apply text-24;
+            line-height: calc(100vw*(24/var(--width-base)));
         }
     }
 
