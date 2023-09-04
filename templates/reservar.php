@@ -18,19 +18,21 @@ get_header();
                 </h1>
                 <?php the_sub_field('texto'); ?>
             <?php endwhile; ?>
-            <div class="disponibilidad flex mt-49 gap-20 flex justify-center">
+            <div class="disponibilidad flex md:flex-row flex-col mt-49 gap-20 flex justify-center">
 
                 <input type="datetime-local"
-                    class="arrival-time bg-transparent style-btn w-430 py-18 px-114 font-EBGaramond-Italic text-28 text-center"
+                    class="arrival-time bg-transparent style-btn md:w-430 w-full md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center"
                     placeholder="Llegada" id="date-input">
                 <input type="datetime-local"
-                    class="go_out-time bg-transparent style-btn w-430 py-18 px-114 font-EBGaramond-Italic text-28 text-center"
+                    class="go_out-time bg-transparent style-btn md:w-430 w-full md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center"
                     placeholder="Salida" id="date-input">
                 <input type="number" min="1"
-                    class="people bg-transparent style-btn w-430 py-18 px-114 font-EBGaramond-Italic text-28 text-center text-white"
+                    class="people bg-transparent style-btn md:w-430 w-full md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center text-white"
                     placeholder="Huéspedes">
 
-                <a href="#" class="btn-pink3 py-18 px-114 font-EBGaramond-Italic text-28 ">Ver Disponibilidad</a>
+                <a href="#"
+                    class="btn-pink3 md:w-fit w-full text-center md:py-20 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 flex justify-center">Ver
+                    Disponibilidad</a>
             </div>
         <?php endif; ?>
 

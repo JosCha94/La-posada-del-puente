@@ -7,7 +7,7 @@
     margin-bottom: calc(100vw*(90/var(--width-base)));
 
     img {
-        height: 100vh;
+        height: 100%;
     }
 
     .titulo-banner-habitacion {
@@ -23,6 +23,7 @@
         h1 p {
             color: #FFFFFF;
             @apply text-140;
+
             em {
                 @apply font-EBGaramond-Italic text-160;
             }
@@ -68,14 +69,23 @@
 }
 
 .sec3-habi {
-    margin-left: calc(100vw*(30/var(--width-base)));
-    margin-right: calc(100vw*(30/var(--width-base)));
-    margin-top: calc(100vw*(300/var(--width-base)));
-    margin-bottom: calc(100vw*(50/var(--width-base)));
+    @apply mt-0 mx-0;
+
+    @screen md {
+
+        margin-left: calc(100vw*(30/var(--width-base)));
+        margin-right: calc(100vw*(30/var(--width-base)));
+        margin-top: calc(100vw*(300/var(--width-base)));
+        margin-bottom: calc(100vw*(50/var(--width-base)));
+    }
 
     img {
-        height: calc(100vw*(850/var(--width-base)));
-        ;
+        @apply h-500;
+
+        @screen md {
+
+            @apply h-850;
+        }
     }
 }
 
@@ -90,7 +100,8 @@
     top: calc(100vw*(200/var(--width-base)));
     left: calc(100vw*(560/var(--width-base)));
 }
-.btn-map:hover{
+
+.btn-map:hover {
     @apply border-coffee2 text-coffee2
 }
 
@@ -120,6 +131,6 @@
     }
 }
 
-.ambiente{
+.ambiente {
     @apply w-full h-500
 }
