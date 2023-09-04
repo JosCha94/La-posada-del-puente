@@ -17,7 +17,5 @@ import $ from "jquery";
             
             angulo += gradosPorLetra;
         }
-
-        $('.slide-ambientes').slick();
     });
 

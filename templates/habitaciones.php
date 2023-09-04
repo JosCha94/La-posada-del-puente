@@ -8,9 +8,8 @@ get_header();
 <main class="container bg-pink2">
     <?php if (have_rows('nuestras_habitaciones')) : ?>
         <?php while (have_rows('nuestras_habitaciones')) : the_row(); ?>
-            <section class="sec-habitaciones-1 vh-full flex flex-col gap-125 justify-center items-center">
+            <section class="sec-habitaciones-1 vh-full flex flex-col gap-125  justify-center items-center mb-150">
                 <h1><?php the_sub_field('titulo'); ?></h1>
-
                 <?php the_sub_field('texto'); ?>
             </section>
             <section class="flex flex-col items-center">
@@ -21,7 +20,7 @@ get_header();
                                 <div>
                                     <?php $imagen = get_sub_field('imagen'); ?>
                                     <?php if ($imagen) : ?>
-                                        <img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="w-481 h-716 absolute" />
+                                        <img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="w-481 w-170 h-716  absolute" />
                                     <?php endif; ?>
                                 </div>
                                 <div class="w-88 h-88 absolute rounded-50% bg-coffee flex items-center justify-center top-670 left-254 text-22">
