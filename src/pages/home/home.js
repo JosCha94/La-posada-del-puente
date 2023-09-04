@@ -11,7 +11,7 @@ var circulo = $("#circulo");
 
     $(document).ready(function() {
 
-    const splide = new Splide( '.splide', {
+    const splide = new Splide( '#splide-home', {
 		type: "loop",
 		drag: "free",
 		focus: "center",
@@ -26,7 +26,6 @@ var circulo = $("#circulo");
 		autoScroll: {
 			speed: 1,
             pauseOnHover: false,
-            type: "loop",
 		},
 		drag: false,
        

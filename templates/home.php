@@ -5,7 +5,7 @@ get_header();
 
 <main>
 	<!-- BANNER -->
-	<section class="splide relative sec-banner-home text-pink2 ">
+	<section id="splide-home" class="splide relative sec-banner-home text-pink2 ">
 		<div class="splide__track " style="z-index:-1; position:relative">
 			<ul class="splide__list">
 				<li class="splide__slide">

@@ -120,12 +120,16 @@
     }
 }
 
-.slick-next{
-    right: 100px !important;
-    z-index: 900;
-}
+// .slick-next{
+//     right: 100px !important;
+//     z-index: 900;
+// }
 
-.slick-prev{
-    left: 100px !important;
-    z-index: 900;
+// .slick-prev{
+//     left: 100px !important;
+//     z-index: 900;
+// }
+
+.ambiente{
+    @apply w-full h-500
 }

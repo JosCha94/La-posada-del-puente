@@ -70,67 +70,28 @@ get_header();
             </svg></a>
     </div>
     <section class="sec3-habi">
-        <div class="slide-ambientes">
-            <?php if (have_rows('galeria')) : ?>
-                <?php while (have_rows('galeria')) : the_row(); ?>
-                    <?php $galeria_images = get_sub_field('galeria'); ?>
-                    <?php if ($galeria_images) :  ?>
-                        <?php foreach ($galeria_images as $galeria_image) : ?>
-                            <!-- <a href="<?php echo esc_url($galeria_image['url']); ?>"> -->
-                            <img src="<?php echo esc_url($galeria_image['sizes']['thumbnail']); ?>" alt="<?php echo esc_attr($galeria_image['alt']); ?>" class="w-100%" />
-                            <!-- </a> -->
-                            <!-- <p><?php echo esc_html($galeria_image['caption']); ?></p> -->
-                        <?php endforeach; ?>
+        <div id="slide-ambientes" class="splide">
+            <div class="splide__track">
+                <ul class="splide__list">
+                    <?php if (have_rows('galeria')) : ?>
+                        <?php while (have_rows('galeria')) : the_row(); ?>
+                            <?php $galeria_images = get_sub_field('galeria'); ?>
+                            <?php if ($galeria_images) :  ?>
+                                <?php foreach ($galeria_images as $galeria_image) : ?>
+                                    <li class="splide__slide">
+                                        <!-- <a href="<?php echo esc_url($galeria_image['url']); ?>"> -->
+                                        <img src="<?php echo esc_url($galeria_image['sizes']['thumbnail']); ?>" alt="<?php echo esc_attr($galeria_image['alt']); ?>" class="ambiente" />
+                                        <!-- </a> -->
+                                        <!-- <p><?php echo esc_html($galeria_image['caption']); ?></p> -->
+                                    </li>
+                                <?php endforeach; ?>
+                            <?php endif; ?>
+                        <?php endwhile; ?>
                     <?php endif; ?>
-                <?php endwhile; ?>
-            <?php endif; ?>
+                </ul>
+            </div>
         </div>
     </section>
-    <section class="splide" aria-label="Splide Basic HTML Example">
-        <div class="splide__track">
-            <ul class="splide__list">
-                <li class="splide__slide">
-                    <div class="vh-full w-full">
-                        <div class="flex justify-start" class="w-full h-20%">
-                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
-                        </div>
-                        <div class="flex justify-center" class="w-full h-50%">
-                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
-                        </div>
-                        <div class="flex justify-end" class="w-full h-30%">
-                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
-                        </div>
-                    </div>
-                </li>
-                <!-- <li class="splide__slide"><div class="vh-full w-full">
-                        <div class="flex justify-start" class="w-full h-20%">
-                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
-                        </div>
-                        <div class="flex justify-center" class="w-full h-50%">
-                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
-                        </div>
-                        <div class="flex justify-end" class="w-full h-30%">
-                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
-                        </div>
-                    </div>
-                </li> -->
-                <!-- <li class="splide__slide">
-                <div class="vh-full w-full">
-                        <div class="flex justify-start" class="w-full h-20%">
-                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
-                        </div>
-                        <div class="flex justify-center" class="w-full h-50%">
-                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
-                        </div>
-                        <div class="flex justify-end" class="w-full h-30%">
-                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
-                        </div>
-                    </div>
-                </li> -->
-            </ul>
-        </div>
-    </section>
-
 </main>
 
 <?php
