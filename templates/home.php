@@ -5,24 +5,40 @@ get_header();
 
 <main>
 	<!-- BANNER -->
-	<section class="container relative vh-full sec-banner-home text-pink2 relative">
-		<?php if (have_rows('banner')) : ?>
-			<?php while (have_rows('banner')) : the_row(); ?>
-				<?php $imagen1 = get_sub_field('imagen1'); ?>
-				<?php if ($imagen1) : ?>
-					<img class="absolute md:left-220 md:top--26 md:w-425 md:h-490 md:rounded-t-220 left-72 top-0 w-150 h-180" src="<?php echo esc_url($imagen1['url']); ?>" alt="<?php echo esc_attr($imagen1['alt']); ?>" />
-				<?php endif; ?>
-				<?php $imagen2 = get_sub_field('imagen2'); ?>
-				<?php if ($imagen2) : ?>
-					<img class="absolute md:left-1220 md:top-253 md:w-425 md:h-490 rounded-t-220 left-204 top-290 w-150 h-180" src="<?php echo esc_url($imagen2['url']); ?>" alt="<?php echo esc_attr($imagen2['alt']); ?>" />
-				<?php endif; ?>
-				<?php $imagen3 = get_sub_field('imagen3'); ?>
-				<?php if ($imagen3) : ?>
-					<img class="absolute md:left-330 md:top-696 md:w-425 md:h-490 md:rounded-t-220 index-1 left-38 top-610 w-165 h-165 rounded-50%" src="<?php echo esc_url($imagen3['url']); ?>" alt="<?php echo esc_attr($imagen3['alt']); ?>" />
-				<?php endif; ?>
-				<h1><?php the_sub_field('titulo'); ?></h1>
-			<?php endwhile; ?>
-		<?php endif; ?>
+	<section class="splide relative sec-banner-home text-pink2 ">
+		<div class="splide__track " style="z-index:-1; position:relative">
+			<ul class="splide__list">
+				<li class="splide__slide">
+					<div class="container">
+						<?php if (have_rows('banner')) : ?>
+							<?php while (have_rows('banner')) : the_row(); ?>
+								<div class="flex justify-start w-full h-auto pl-82">
+									<?php $imagen1 = get_sub_field('imagen1'); ?>
+									<?php if ($imagen1) : ?>
+										<img class="md:w-425 md:h-490 md:rounded-t-220 w-150 h-180" src="<?php echo esc_url($imagen1['url']); ?>" alt="<?php echo esc_attr($imagen1['alt']); ?>" />
+									<?php endif; ?>
+								</div>
+								<div class="flex justify-end w-full h-auto pr-120">
+									<?php $imagen2 = get_sub_field('imagen2'); ?>
+									<?php if ($imagen2) : ?>
+										<img class="md:w-425 md:h-490 rounded-t-220 w-150 h-180" src="<?php echo esc_url($imagen2['url']); ?>" alt="<?php echo esc_attr($imagen2['alt']); ?>" />
+									<?php endif; ?>
+								</div>
+								<div class="flex justify-start w-full h-auto pl-82">
+									<?php $imagen3 = get_sub_field('imagen3'); ?>
+									<?php if ($imagen3) : ?>
+										<img class="md:w-425 md:h-425 md:rounded-t-220 index-1 w-165 h-165 rounded-50%" src="<?php echo esc_url($imagen3['url']); ?>" alt="<?php echo esc_attr($imagen3['alt']); ?>" />
+									<?php endif; ?>
+								</div>
+							<?php endwhile; ?>
+						<?php endif; ?>
+					</div>
+				</li>
+			</ul>
+		</div>
+		<?php while (have_rows('banner')) : the_row(); ?>
+		<h1><?php the_sub_field('titulo'); ?></h1>
+		<?php endwhile; ?>
 	</section>
 	<section class="bg-pink2">
 		<!-- BIENVINIDA -->
@@ -67,20 +83,20 @@ get_header();
 			<?php
 			$mt = 10;
 			while (have_rows('ambientes')) : the_row(); ?>
-			<p class="mt-10 mt-80 mt-150 mt-220" style="display:none;"></p>
+				<p class="mt-10 mt-80 mt-150 mt-220" style="display:none;"></p>
 				<div class="flex justify-end gap-45 div-ambientes">
 					<?php if (have_rows('ambiente')) : ?>
 						<?php while (have_rows('ambiente')) : the_row(); ?>
-							
+
 							<?php $imagen = get_sub_field('imagen'); ?>
-							
-								<?php if ($imagen) : ?>
-									<div class="md:w-445 md:h-710 w-385 h-450 rounded-t-220 div-ambiente mt-<?php echo $mt?>" style="background: url(<?php echo esc_url($imagen['url']); ?>)">
+
+							<?php if ($imagen) : ?>
+								<div class="md:w-445 md:h-710 w-385 h-450 rounded-t-220 div-ambiente mt-<?php echo $mt ?>" style="background: url(<?php echo esc_url($imagen['url']); ?>)">
 									<h3><?php the_sub_field('titulo'); ?></h3>
 									<!-- <img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="w-425 h-490 rounded-t-220" /> -->
-									</div>
-								<?php endif; ?>
-							
+								</div>
+							<?php endif; ?>
+
 							<?php $mt = $mt + 70 ?>
 						<?php endwhile; ?>
 					<?php else : ?>
@@ -102,23 +118,23 @@ get_header();
 	<!-- DESCONEXION -->
 	<section class="bg-coffee2 container md:pt-229 pb-209 text-center text-pink2 h-1200 sec-reserva pt-80">
 
-        <?php if (have_rows('desconexion')) : ?>
-            <?php while (have_rows('desconexion')) : the_row(); ?>
-                <h2 class="mb-30 md:text-120 text-50 text-pink2"><?php the_sub_field('titulo'); ?></h1>
-                <?php the_sub_field('texto'); ?>                
-            <?php endwhile; ?>
-            <div class="flex mt-49 gap-20 flex justify-center flex md:flex-row flex-col items-center">
+		<?php if (have_rows('desconexion')) : ?>
+			<?php while (have_rows('desconexion')) : the_row(); ?>
+				<h2 class="mb-30 md:text-120 text-50 text-pink2"><?php the_sub_field('titulo'); ?></h1>
+					<?php the_sub_field('texto'); ?>
+				<?php endwhile; ?>
+				<div class="flex mt-49 gap-20 flex justify-center flex md:flex-row flex-col items-center">
 
-                    <input type="datetime-local" class="arrival-time bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center" placeholder="Llegada" id="date-input">
-                    <input type="datetime-local" class="go_out-time bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center" placeholder="Salida" id="date-input">
-                    <input type="number" min="1" class="people bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center text-white" placeholder="Huéspedes">
-                    
-                    <a href="#" class="btn-pink3 md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 justify-center">Ver Disponibilidad</a>
-                </div> 
-        <?php endif; ?>
+					<input type="datetime-local" class="arrival-time bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center" placeholder="Llegada" id="date-input">
+					<input type="datetime-local" class="go_out-time bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center" placeholder="Salida" id="date-input">
+					<input type="number" min="1" class="people bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center text-white" placeholder="Huéspedes">
 
-      
-    </section>
+					<a href="#" class="btn-pink3 md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 justify-center">Ver Disponibilidad</a>
+				</div>
+			<?php endif; ?>
+
+
+	</section>
 </main>
 
 <?php

@@ -1,5 +1,6 @@
 import $ from "jquery";
-
+import Splide from "@splidejs/splide"
+import { AutoScroll } from "@splidejs/splide-extension-auto-scroll"
 var circulo = $("#circulo");
     var carray = circulo.text().split('');
     circulo.empty();
@@ -10,5 +11,26 @@ var circulo = $("#circulo");
 
     $(document).ready(function() {
 
-        $('.slide-ambientes').slick();
+    const splide = new Splide( '.splide', {
+		type: "loop",
+		drag: "free",
+		focus: "center",
+		perPage: 1,
+		pagination: false,
+		arrows: false,
+		direction: "ttb",
+		height: "100vh",
+		autoHeight: true,
+		wheel: false,
+		gap: "1.5rem",
+		autoScroll: {
+			speed: 1,
+            pauseOnHover: false,
+            type: "loop",
+		},
+		drag: false,
+       
+	})
+	splide.mount({ AutoScroll })
+
     });
