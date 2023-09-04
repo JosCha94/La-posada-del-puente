@@ -17,7 +17,7 @@ $(document).ready(function () {
         height: "100vh",
         autoHeight: true,
         wheel: false,
-        gap: "1.5rem",
+        gap: "3rem",
         autoScroll: {
             speed: 1,
             pauseOnHover: false,
