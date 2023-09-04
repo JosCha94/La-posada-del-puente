@@ -7,3 +7,8 @@ $('.btn-map').click( function() {
 $('.btn-close-modal').click( function() {
     $('.plano-full').css('display', 'none')
 })
+
+$(document).ready(function() {
+
+    $('.slide-ambientes').slick();
+});
