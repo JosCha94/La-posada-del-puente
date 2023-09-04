@@ -64,10 +64,10 @@ get_header();
         <?php endif; ?>
 
         <a href="#" onclick="return false" class="absolute w-88 h-88 rounded-50% btn-white2 flex items-center justify-center btn-close-modal"><svg width="29" height="21" viewBox="0 0 29 21" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path class="top" d="M26.7588 8.75H2.25879C1.2923 8.75 0.508789 9.53351 0.508789 10.5C0.508789 11.4665 1.2923 12.25 2.25879 12.25H26.7588C27.7253 12.25 28.5088 11.4665 28.5088 10.5C28.5088 9.53351 27.7253 8.75 26.7588 8.75Z" fill="#FFFFFF"></path>
-                  <path class="middle" d="M2.25879 4.08301H26.7588C27.7253 4.08301 28.5088 3.2995 28.5088 2.33301C28.5088 1.36652 27.7253 0.583008 26.7588 0.583008H2.25879C1.2923 0.583008 0.508789 1.36652 0.508789 2.33301C0.508789 3.2995 1.2923 4.08301 2.25879 4.08301Z" fill="#FFFFFF"></path>
-                  <path class="bottom" d="M26.7588 16.916H2.25879C1.2923 16.916 0.508789 17.6995 0.508789 18.666C0.508789 19.6325 1.2923 20.416 2.25879 20.416H26.7588C27.7253 20.416 28.5088 19.6325 28.5088 18.666C28.5088 17.6995 27.7253 16.916 26.7588 16.916Z" fill="#FFFFFF"></path>
-                </svg></a>
+                <path class="top" d="M26.7588 8.75H2.25879C1.2923 8.75 0.508789 9.53351 0.508789 10.5C0.508789 11.4665 1.2923 12.25 2.25879 12.25H26.7588C27.7253 12.25 28.5088 11.4665 28.5088 10.5C28.5088 9.53351 27.7253 8.75 26.7588 8.75Z" fill="#FFFFFF"></path>
+                <path class="middle" d="M2.25879 4.08301H26.7588C27.7253 4.08301 28.5088 3.2995 28.5088 2.33301C28.5088 1.36652 27.7253 0.583008 26.7588 0.583008H2.25879C1.2923 0.583008 0.508789 1.36652 0.508789 2.33301C0.508789 3.2995 1.2923 4.08301 2.25879 4.08301Z" fill="#FFFFFF"></path>
+                <path class="bottom" d="M26.7588 16.916H2.25879C1.2923 16.916 0.508789 17.6995 0.508789 18.666C0.508789 19.6325 1.2923 20.416 2.25879 20.416H26.7588C27.7253 20.416 28.5088 19.6325 28.5088 18.666C28.5088 17.6995 27.7253 16.916 26.7588 16.916Z" fill="#FFFFFF"></path>
+            </svg></a>
     </div>
     <section class="sec3-habi">
         <div class="slide-ambientes">
@@ -84,6 +84,50 @@ get_header();
                     <?php endif; ?>
                 <?php endwhile; ?>
             <?php endif; ?>
+        </div>
+    </section>
+    <section class="splide" aria-label="Splide Basic HTML Example">
+        <div class="splide__track">
+            <ul class="splide__list">
+                <li class="splide__slide">
+                    <div class="vh-full w-full">
+                        <div class="flex justify-start" class="w-full h-20%">
+                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
+                        </div>
+                        <div class="flex justify-center" class="w-full h-50%">
+                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
+                        </div>
+                        <div class="flex justify-end" class="w-full h-30%">
+                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
+                        </div>
+                    </div>
+                </li>
+                <!-- <li class="splide__slide"><div class="vh-full w-full">
+                        <div class="flex justify-start" class="w-full h-20%">
+                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
+                        </div>
+                        <div class="flex justify-center" class="w-full h-50%">
+                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
+                        </div>
+                        <div class="flex justify-end" class="w-full h-30%">
+                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
+                        </div>
+                    </div>
+                </li> -->
+                <!-- <li class="splide__slide">
+                <div class="vh-full w-full">
+                        <div class="flex justify-start" class="w-full h-20%">
+                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
+                        </div>
+                        <div class="flex justify-center" class="w-full h-50%">
+                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
+                        </div>
+                        <div class="flex justify-end" class="w-full h-30%">
+                            <img src="https://remembersingapore.files.wordpress.com/2014/10/raffles-place4-1960s.jpg" alt="" class="w-300 h-500">
+                        </div>
+                    </div>
+                </li> -->
+            </ul>
         </div>
     </section>
 
