@@ -57,7 +57,7 @@ get_header();
 		<?php endif; ?>
 
 		<!-- OASIS -->
-		<div class="bg-coffee rounded-t-50% md:mt-100 w-full md:h-1920 flex justify-center mt-50 h-380 div-oasis relative">
+		<div class="bg-coffee md:mt-100 w-full md:h-1920 flex justify-center mt-50 h-380 div-oasis relative">
 			<?php if (have_rows('bienvenida_copiar')) : ?>
 				<?php while (have_rows('bienvenida_copiar')) : the_row(); ?>
 
