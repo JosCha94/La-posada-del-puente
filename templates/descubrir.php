@@ -10,7 +10,7 @@ get_header();
         <?php while (have_rows('banner')):
             the_row(); ?>
 
-            <section class="banner-descubrir vh-full w-full bg-coffee overflow-hidden mb-142">
+            <section class="banner-descubrir vh-full w-full bg-coffee overflow-hidden md:mb-142 mb-35">
                 <div class="container relative flex justify-center div1-descubrir">
 
                     <div class="w-1644 h-1644 rounded-50% absolute bg-pink2 top-180 left-125">
@@ -29,12 +29,12 @@ get_header();
         <?php endwhile; ?>
     <?php endif; ?>
 
-    <section class="container mb-90 descubrir-sec">
+    <section class="container md:mb-90 mb-40 descubrir-sec ">
         <!-- DESCRIPCION -->
         <?php if (have_rows('descripcion')): ?>
             <?php while (have_rows('descripcion')):
                 the_row(); ?>
-                <div class="img-box flex justify-center mb-90">
+                <div class="img-box flex justify-center md:mb-90 mb-50">
                     <?php $imagen = get_sub_field('imagen'); ?>
                     <?php if ($imagen): ?>
                         <img src="<?php echo esc_url($imagen['url']); ?>" class="w-1644 h-auto"
@@ -42,14 +42,15 @@ get_header();
                     <?php endif; ?>
                 </div>
 
-                <div class="div2-descubrir mb-120">
+                <div class="div2-descubrir md:mb-120 mb-40 md:ml-0 ml-30 md:mr-0 mr-45">
                     <h2 class="text-60 text-brown leading-60">
                         <?php the_sub_field('titulo'); ?>
                     </h2>
                 </div>
 
 
-                <div class="div3-descubrir text-30 flex justify-end">
+                <div
+                    class="div3-descubrir md:text-30 md:leading-40 text-15 leading-15 flex justify-end md:ml-0 ml-30 md:mr-0 mr-45">
                     <?php the_sub_field('texto'); ?>
                 </div>
 
@@ -58,14 +59,14 @@ get_header();
 
     </section>
 
-    <section class="container descubrir-sec mb-120">
+    <section class="container descubrir-sec md:mb-120 mb-50">
         <!-- GALERIA -->
         <?php if (have_rows('galeria')): ?>
             <?php while (have_rows('galeria')):
                 the_row(); ?>
                 <?php $galeria_images = get_sub_field('galeria'); ?>
                 <p class="w-1100 w-500" style="display:none">p</p>
-                <div class="cont-galeria flex gap-x-10 gap-y-20 flex-wrap">
+                <div class="cont-galeria flex md:gap-x-10 md:gap-y-20 flex-wrap md:mx-0 mx-30 md:mb-0 mb-30 gap-x-3 gap-y-5">
                     <?php if ($galeria_images): ?>
                         <?php $w = '500'; ?>
                         <?php
@@ -88,10 +89,11 @@ get_header();
                         <?php endforeach; ?>
                     <?php endif; ?>
                 </div>
-                <div class="div5-descubrir text-30 mt-90">
+                <div
+                    class="div5-descubrir md:text-30 md:leading-40 text-15 leading-15 md:mt-90 mt-0 md:mx-0 mx-30 md:pt-0 pt-20">
                     <?php the_sub_field('texto'); ?>
                 </div>
-                <div class="div6-descubrir flex justify-end">
+                <div class="div6-descubrir flex justify-end md:ml-0 ml-30 md:mr-0 mr-45 md:my-0 my-40">
                     <h2 class="text-60 text-brown">
                         <?php the_sub_field('frase'); ?>
                     </h2>

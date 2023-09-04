@@ -7,12 +7,13 @@ get_header();
 
 <main>
 
-    <section class="reservaciones bg-coffee2 container pt-229 pb-209 text-center text-pink2 h-1200 sec-reserva">
+    <section
+        class="reservaciones bg-coffee2 container md:pt-229 pt-130 md:pb-209 pb-90 md:px-138 px-50 text-center text-pink2 md:h-1200 h-auto sec-reserva ">
 
         <?php if (have_rows('desconexion')): ?>
             <?php while (have_rows('desconexion')):
                 the_row(); ?>
-                <h1 class="mb-30 text-120 text-pink2">
+                <h1 class="md:mb-50 mb-40 text-120 text-pink2">
                     <?php the_sub_field('titulo'); ?>
                 </h1>
                 <?php the_sub_field('texto'); ?>

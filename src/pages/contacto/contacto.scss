@@ -1,29 +1,11 @@
 .contacto {
-  @media (max-width:767px) {
-    @apply pt-120 pl-40 pr-40;
-  }
 
   .div-form-reserva {
-    @media (max-width:767px) {
-      @apply p-25 w-full;
-    }
-
-    .date-today {
-      @apply flex justify-end mb-80 mt-30 text-14;
-
-      @media (max-width:767px) {
-        @apply mt-0 mb-30;
-      }
-    }
 
     .wpcf7 form {
       .ipt-form {
-        @apply mb-30;
+        @apply md: mb-30 mb-0;
         border-bottom: 1.5px solid #ffa187;
-
-        @media (max-width:767px) {
-          @apply mb-0 text-14;
-        }
 
         input {
           @apply color-pink2;
@@ -39,27 +21,28 @@
       }
 
       .accept-form {
-        @media (max-width:767px) {
-          @apply mt-35 mb-15 text-10;
+        @apply mt-35 mb-15 text-10;
+
+        @screen md {
+          @apply mt-100 text-30
         }
+
 
         .wpcf7-list-item {
           @apply ml-0;
 
           input[type="checkbox"] {
-            @apply appearance-none h-30 w-30;
+            @apply appearance-none h-10 w-10;
             border-radius: 50%;
             border: 1px solid #ffa187;
 
-            @media (max-width:767px) {
-              @apply h-10 w-10;
-
+            @screen md {
+              @apply h-30 w-30;
             }
           }
 
           input:checked {
-            @apply p-1;
-            background: #ffa187;
+            @apply p-1 bg-pink2;
           }
         }
       }

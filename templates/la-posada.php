@@ -6,46 +6,54 @@ get_header();
 
     <section class="contain-posada">
 
-        <?php if (have_rows('bienvenida')) : ?>
-            <?php while (have_rows('bienvenida')) : the_row(); ?>
-                <section class="w-full h-800 flex items-end justify-center sec-bienvenida">
-                    <h1><?php the_sub_field('titulo'); ?></h1>
+        <?php if (have_rows('bienvenida')): ?>
+            <?php while (have_rows('bienvenida')):
+                the_row(); ?>
+                <section class="w-full md:pt-500 pt-120 md:pb-220 pb-70 text-center sec-bienvenida md:px-0 px-50">
+                    <h1 class=" md:text-140 text-45 leading-45">
+                        <?php the_sub_field('titulo'); ?>
+                    </h1>
                 </section>
-                <section class="flex h-650 section-1">
-                    <div class="w-50%">
+                <section class="flex md:flex-row flex-col md:h-650 h-auto section-1 md:mb-0 mb-60">
+                    <div class="md:w-50% w-full md:mb-0 mb-45">
                         <?php $imagen_1 = get_sub_field('imagen_1'); ?>
-                        <?php if ($imagen_1) : ?>
-                            <img src="<?php echo esc_url($imagen_1['url']); ?>" alt="<?php echo esc_attr($imagen_1['alt']); ?>" class="h-full w-full" />
+                        <?php if ($imagen_1): ?>
+                            <img src="<?php echo esc_url($imagen_1['url']); ?>" alt="<?php echo esc_attr($imagen_1['alt']); ?>"
+                                class="h-full w-full" />
                         <?php endif; ?>
                     </div>
-                    <div class="w-50% pl-50 text-50">
+                    <div class="md:w-50% w-full md:pl-50 md:mt-20 mt-0 pl-45 md:pr-0 pr-60 md:text-50 text-25">
                         <?php the_sub_field('texto_1'); ?>
                     </div>
                 </section>
-                <section class="flex h-450 section-2 mb-80">
-                    <div class="w-50% flex items-center justify-center text-22 ">
+                <section class="flex md:flex-row flex-col-reverse md:h-450 h-auto section-2 mb-50">
+                    <div
+                        class="md:w-50% w-full md:flex inherit items-center justify-center md:text-22 text-20 md:px-0 pl-45 pr-120 md:leadging-22 leading-20">
                         <?php the_sub_field('texto_2'); ?>
                     </div>
-                    <div class="w-50% pl-60">
+                    <div class="md:w-50% w-full md:pl-60 px-45 md:mb-0 mb-50">
                         <?php $imagen_2 = get_sub_field('imagen_2'); ?>
-                        <?php if ($imagen_2) : ?>
-                            <img src="<?php echo esc_url($imagen_2['url']); ?>" alt="<?php echo esc_attr($imagen_2['alt']); ?>" class="h-full w-70%" />
+                        <?php if ($imagen_2): ?>
+                            <img src="<?php echo esc_url($imagen_2['url']); ?>" alt="<?php echo esc_attr($imagen_2['alt']); ?>"
+                                class="h-full md:w-70% w-full" />
                         <?php endif; ?>
                     </div>
                 </section>
-                <section class="flex h-auto section-3 mb-80">
-                    <div class="w-50% flex items-center justify-center text-22">
+                <section class="flex md:flex-row flex-col h-auto section-3 md:mb-80 mb-0 md:px-0 px-45">
+                    <div class="md:w-50% w-full flex items-center justify-center md:text-22 md:leading-30 text-16 leading-16">
                         <?php the_sub_field('texto_3'); ?>
                     </div>
-                    <div class="w-50% pl-50 text-22">
+                    <div class="md:w-50% w-full md:pl-50 px-0 md:pt-0 pt-35 md:text-22 md:leading-30 text-16 leading-16">
                         <?php the_sub_field('texto_4'); ?>
                     </div>
                 </section>
-                <section class="flex items-center justify-center py-80 section-4">
-                    <div class="grid justify-items-center text-center ">
-                        <h2 class="text-80 mb-75"><?php the_sub_field('titulo_parte_inferior'); ?></h2>
-                        <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee"><?php the_sub_field('texto_boton'); ?></a>
-                    </div>
+                <section class=" flex items-center justify-center md:py-80 py-40 section-4">
+                        <div class="grid justify-items-center text-center ">
+                            <h2 class="md:text-80 text-25 md:leading-80 leading-25 md:mb-75 mb-40">
+                                <?php the_sub_field('titulo_parte_inferior'); ?>
+                            </h2>
+                            <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee"><?php the_sub_field('texto_boton'); ?></a>
+                        </div>
 
                 </section>
             <?php endwhile; ?>

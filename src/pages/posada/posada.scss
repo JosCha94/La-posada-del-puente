@@ -1,39 +1,64 @@
-.contain-posada{
-  .sec-bienvenida {
-      h1 {
-          @apply text-140 mb-220;
-  
-          em {
-              @apply font-EBGaramond-Italic text-150;
-          }
-      }
-  }
-  .section-1{
-      p {
-          @apply leading-55;
-          em {
-              @apply font-EBGaramond-Italic text-55;
-          }
-      }
-  }
-  
-  .section-2{
-      p{
-          @apply font-EBGaramond-Italic font-600;
-      }
-  }
-  
-  .section-3{
-      @apply font-EBGaramond-Italic;
-  }
-  
-  .section-4 {
-    p{
-        @apply font-Helvetica text-70 font-thin;
+.contain-posada {
+    .sec-bienvenida {
+        h1 {
+            em {
+                @apply font-EBGaramond-Italic text-45 leading-45;
+
+                @screen md {
+                    @apply text-150;
+                }
+            }
+
+        }
     }
-    em {
-      @apply font-EBGaramond-Italic text-85 ;
+
+    .section-1 {
+        p {
+            @apply leading-13;
+
+            @screen md {
+                @apply text-50 leading-25;
+            }
+
+            em {
+                @apply font-EBGaramond-Italic text-30;
+
+                @screen md {
+                    @apply text-50;
+                }
+            }
+        }
     }
-  }
+
+    .section-2 {
+        p {
+            @apply font-EBGaramond-Italic font-semibold;
+
+            @screen md {
+                @apply font-600;
+            }
+        }
+    }
+
+    .section-3 {
+        @apply font-EBGaramond-Italic;
+    }
+
+    .section-4 {
+        p {
+            @apply font-Helvetica font-thin text-25;
+
+            @screen md {
+                @apply text-70;
+            }
+        }
+
+        em {
+            @apply font-EBGaramond-Italic text-30;
+
+            @screen md {
+                @apply text-85;
+            }
+        }
+    }
 }
-  

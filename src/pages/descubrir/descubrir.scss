@@ -30,72 +30,66 @@
 }
 
 //RESPONSIVE
+.descubrir-sec {
+    .div2-descubrir {
+        h2 {
+            p {
+                @apply text-25 leading-25;
 
-@media (max-width:767px) {
-    .banner-descubrir {
-        @apply mb-0
-    }
+                @screen md {
+                    @apply text-60 leading-60;
+                }
 
-    .descubrir-sec {
-        @apply py-25 px-25 mb-0;
+                em {
+                    @apply text-30 leading-20;
 
-        .img-box {
-            @apply mb-50
-        }
-
-        .div2-descubrir {
-            @apply ml-30 mr-45 mb-40;
-
-            h2 {
-                p {
-                    @apply text-25;
-                    line-height: calc(100vw*(25/var(--width-base)));
-
-                    em {
-                        @apply text-30;
+                    @screen md {
+                        @apply text-70 leading-60;
                     }
                 }
             }
         }
+    }
 
-        .div3-descubrir {
-            @apply ml-30 mr-45;
 
+
+    .cont-galeria {
+
+        .imagen1,
+        .imagen4 {
+            @apply w-80 h-160;
+
+            @screen md {
+                @apply w-500 h-500;
+            }
+        }
+
+        .imagen2,
+        .imagen3 {
+            @apply w-160 h-160;
+
+            @screen md {
+                @apply w-1100 h-500;
+            }
+        }
+    }
+
+
+
+    .div6-descubrir {
+        h2 {
             p {
-                @apply text-15;
-                line-height: calc(100vw*(15/var(--width-base)));
-            }
-        }
+                @apply text-25 leading-25;
 
-        .cont-galeria {
-            @apply mx-30 mb-30 gap-x-3 gap-y-5;
+                @screen md {
+                    @apply text-60 leading-60;
+                }
 
-            .imagen1,
-            .imagen4 {
-                @apply w-85 h-170;
-            }
+                em {
+                    @apply text-30 leading-30;
 
-            .imagen2,
-            .imagen3 {
-                @apply w-170 h-170;
-            }
-        }
-
-        .div5-descubrir {
-            @apply text-15 mt-0 mx-30 pt-20;
-            line-height: calc(100vw*(15/var(--width-base)));
-        }
-
-        .div6-descubrir {
-            @apply ml-30 mr-45 mb-40 mt-40;
-
-            h2 {
-                p {
-                    @apply text-25;
-                    line-height: calc(100vw*(25/var(--width-base)));
-
-                    em {
-                        @apply text-30;
+                    @screen md {
+                        @apply text-60 leading-60;
                     }
                 }
             }
