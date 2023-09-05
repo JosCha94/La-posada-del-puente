@@ -9,28 +9,21 @@ get_header();
     <?php if (have_rows('banner')): ?>
         <?php while (have_rows('banner')):
             the_row(); ?>
+            <section
+                class="bg-coffee w-full md:h-1000 h-250 flex justify-center relative overflow-hidden md:pt-100 pt-0 md:mb-150 mb-20">
 
-            <section class="banner-descubrir vh-full w-full bg-coffee overflow-hidden md:mb-142 mb-35">
-                <div class="container relative flex justify-center div1-descubrir">
+                <h2 class="absolute text-coffee md:text-150 text-30 md:pt-100 pt-120" id="circulo3">
+                    <?php the_sub_field('titulo'); ?>
+                </h2>
 
-                    <div class="w-1644 h-1644 rounded-50% absolute bg-pink2 top-180 left-125">
-
-                        <div class="w-1024 h-1024 rounded-50% absolute bg-coffee top-310 left-310"></div>
-                    </div>
-                    <div class="absolute text-coffee text-130 top-650">
-                        <h1 id="semi-circulo">
-                            <?php the_sub_field('titulo'); ?>
-                        </h1>
-                    </div>
+                <div
+                    class="flex flex-col grid-items-center md:pt-107 pt-0 text-center md:w-900 w-160 md:h-900 h-160 rounded-50% md:mt-400 mt-180 relative bg-coffee borde-circular">
 
                 </div>
             </section>
 
         <?php endwhile; ?>
     <?php endif; ?>
-
-    <!-- POSIBLE NUEVO CIRCULO -->
-
     <!-- FIN -->
 
     <section class="container md:mb-90 mb-40 descubrir-sec ">
