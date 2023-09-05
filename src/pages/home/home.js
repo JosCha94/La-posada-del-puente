@@ -41,12 +41,12 @@ $(document).ready(function () {
 
 $(window).scroll(function() {
 
-    var scroll = $(window).scrollTop();
+    let scroll = $(window).scrollTop();
   
-    var tamanoScroll = [700,750, 800, 850, 900, 950, 1000, 1050, 1100, 1150, 1200, 1280];
-    var Redondeo = [50, 45, 40, 35, 30, 25, 20, 17, 13, 10, 5, 0];
+    let tamanoScroll = [700,750, 800, 850, 900, 950, 1000, 1050, 1100, 1150, 1200, 1280];
+    let Redondeo = [50, 45, 40, 35, 30, 25, 20, 17, 13, 10, 5, 0];
   
-    for (var i = 0; i < tamanoScroll.length; i++) {
+    for (let i = 0; i < tamanoScroll.length; i++) {
       if (scroll < tamanoScroll[i]) {
         $('.div-oasis').css({
           'border-top-left-radius': Redondeo[i] + '%',

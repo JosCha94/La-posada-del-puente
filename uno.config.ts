@@ -11,7 +11,7 @@ export default defineConfig({
       './partials/**/*.php',
       './header.php',
       './footer.php',
-      './single-productos.php'
+      './single-habitacion.php'
     ]
   },
   presets: [

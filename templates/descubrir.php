@@ -69,7 +69,7 @@ get_header();
             <?php while (have_rows('galeria')):
                 the_row(); ?>
                 <?php $galeria_images = get_sub_field('galeria'); ?>
-                <p class="w-1100 w-500" style="display:none">p</p>
+                <p class="w-1100 w-500 w-600 w-700 w-800 w-900 w-1000" style="display:none">p</p>
                 <div class="cont-galeria flex md:gap-x-10 md:gap-y-20 flex-wrap md:mx-0 mx-30 md:mb-0 mb-30 gap-x-3 gap-y-5">
                     <?php if ($galeria_images): ?>
                         <?php $w = '500'; ?>
