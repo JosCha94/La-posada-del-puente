@@ -1,83 +1,92 @@
-.div-btn-volver {
-    z-index: 900;
-}
-
 .sec1-habi {
     height: 100vh;
-    margin-bottom: calc(100vw*(90/var(--width-base)));
 
-    img {
-        height: 100%;
-    }
 
     .titulo-banner-habitacion {
-        top: calc(100vw*(300/var(--width-base)));
-        left: calc(100vw*(360/var(--width-base)));
         flex-direction: column;
+
+        @screen md {
+            flex-direction: column;
+            @apply text-140;
+        }
 
         div {
             border: 1px solid #FFFFFF;
             color: #FFFFFF;
+            @apply text-15;
+
+            @screen md {
+                @apply text-30;
+            }
         }
 
-        h1 p {
-            color: #FFFFFF;
-            @apply text-140;
+        h1 {
+            @apply text-center;
 
-            em {
-                @apply font-EBGaramond-Italic text-160;
+            p {
+                color: #FFFFFF;
+                @apply text-40 leading-45;
+
+                @screen md {
+                    @apply text-140 leading-140;
+                }
+
+                em {
+                    @apply font-EBGaramond-Italic text-45;
+
+                    @screen md {
+                        @apply text-160 leading-160;
+                    }
+                }
             }
         }
     }
 }
 
-.sec2-habi,
-.div-mb {
-    margin-bottom: calc(100vw*(50/var(--width-base)));
-}
-
-.img-plano {
-    @apply w-460 h-360;
-    z-index: 800;
-}
-
-.div-center {
-    display: flex;
-    justify-content: center;
-
-}
-
-.div-caracteristicas {
-    margin-top: calc(100vw*(200/var(--width-base)));
-    margin-left: calc(100vw*(180/var(--width-base)));
-
-    h3 {
-        @apply font-bold text-25 mb-20;
-    }
-
+.detalles-caracteristicas {
     p {
-        @apply text-19 leading-30;
+        @apply text-15 leading-20;
+
+        @screen md {
+
+            @apply text-19 leading-30;
+        }
     }
 }
 
-.texto-habi {
-    @apply text-35 text-coffee leading-45;
+.enunciado {
 
     em {
-        @apply font-EBGaramond-Italic text-40;
+        @apply font-EBGaramond-Italic text-30;
+
+        @screen md {
+
+            @apply text-40;
+        }
     }
 }
 
+// .div-caracteristicas {
+//     p {
+//         @apply text-19 leading-30;
+//     }
+// }
+
+// .texto-habi {
+//     @apply text-20 text-coffee leading-20;
+
+//     @screen md {
+
+//         @apply text-35 text-coffee leading-45;
+//     }
+
+//     em {
+//         @apply font-EBGaramond-Italic text-40;
+//     }
+// }
+
 .sec3-habi {
-    @apply mt-0 mx-0;
 
-    @screen md {
-
-        margin-left: calc(100vw*(30/var(--width-base)));
-        margin-right: calc(100vw*(30/var(--width-base)));
-        margin-top: calc(100vw*(300/var(--width-base)));
-        margin-bottom: calc(100vw*(50/var(--width-base)));
-    }
 
     img {
         @apply h-500;
@@ -94,33 +103,30 @@
     left: calc(100vw*(-80/var(--width-base)));
 }
 
-.btn-map {
-    z-index: 900;
-    @apply border-coffee text-coffee w-60 h-60;
-    top: calc(100vw*(200/var(--width-base)));
-    left: calc(100vw*(560/var(--width-base)));
-}
+
 
 .btn-map:hover {
     @apply border-coffee2 text-coffee2
 }
 
 .plano-full {
+    position: fixed;
     display: none;
-    @apply pl-100 pt-100;
     z-index: 990;
     top: 0;
     height: 100lh;
     background-color: rgba(0, 0, 0, 0.5);
 
     img {
-        @apply w-80%;
+        @apply w-90%;
+
+        @screen md {
+
+            @apply w-80%;
+        }
     }
 }
 
-.btn-close-modal {
-    @apply top-400 left-1600;
-}
 
 .btn-close-modal:hover {
     background: transparent;
