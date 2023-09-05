@@ -8,7 +8,9 @@
     }
 
 }
-
+#circulo3 span:nth-child(n+36):nth-child(-n+45) {
+    @apply font-EBGaramond-Italic md:text-180 text-40 font-500;
+}
 //RESPONSIVE
 .descubrir-sec {
     .div2-descubrir {
@@ -102,7 +104,7 @@
 }
 
 #circulo3 span:nth-child(41) {
-    transform: rotate(414deg) !important;
+    transform: rotate(412deg) !important;
 }
 
 #circulo3 span:nth-child(42) {
