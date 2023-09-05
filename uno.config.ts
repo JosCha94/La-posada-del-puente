@@ -114,7 +114,7 @@ export default defineConfig({
       'btn': 'inline-flex w-fit rounded-full whitespace-nowrap font-bold px-84 py-24 text-20',
       'btn-normal': 'btn',
       'btn-small': 'px-24 py-10',
-      'btn-small2': 'md:px-29 md:py-4 px-25 py-5 md:text-20 text-16' ,
+      'btn-small2': 'md:px-29 md:py-4 px-25 py-5 md:text-20 text-16',
       'btn-primary': 'btn bg-primary text-white hover:bg-brown2 hover:text-white',
       'btn-green': 'btn text-white bg-green hover:text-white hover:bg-green2',
       'btn-blue': 'btn text-white bg-blue !hover:text-white !hover:bg-blue2',
