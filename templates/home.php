@@ -79,7 +79,7 @@ get_header();
 		</div>
 	</section>
 	<!-- AMBIENTES -->
-	<section class="bg-coffee sec-ambientes md:pt-0 md:pt-200 pt-250">
+	<section class="bg-coffee sec-ambientes md:pt-0 md:pt-10 pt-250">
 		<?php if (have_rows('ambientes')) : ?>
 			<?php
 			$mt = 10;
