@@ -63,7 +63,7 @@ get_header();
 
 							<!-- <?php the_sub_field('titulo'); ?>		
 					<h2 class="absolute text-pink2" id="circulo"><?php the_sub_field('titulo'); ?></h2> -->
-					<img class="absolute top-200 w-1400 " src="<?= POSADA_URL_DIR?>/public/image/home/POSADA_TEXTOCIRCULAR.webp" alt="Oasis cercano y secreto">
+					<img class="absolute top-200 w-1400 titulo-oasis" src="<?= POSADA_URL_DIR?>/public/image/home/POSADA_TEXTOCIRCULAR.webp" alt="Oasis cercano y secreto">
 
 					<div class="flex flex-col grid-items-center md:pt-117 text-center w-900 h-900 rounded-50% mt-400 relative">
 						<?php $imagen = get_sub_field('imagen'); ?>
@@ -124,7 +124,7 @@ get_header();
 
 		<?php if (have_rows('desconexion')) : ?>
 			<?php while (have_rows('desconexion')) : the_row(); ?>
-				<h2 class="mb-30 md:text-120 text-50 text-pink2"><?php the_sub_field('titulo'); ?></h1>
+				<h2 class="mb-80 md:text-120 text-50 text-pink2"><?php the_sub_field('titulo'); ?></h1>
 					<?php the_sub_field('texto'); ?>
 				<?php endwhile; ?>
 				<div class="flex mt-49 gap-20 flex justify-center flex md:flex-row flex-col items-center">
