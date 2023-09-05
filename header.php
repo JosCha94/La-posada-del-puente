@@ -65,12 +65,12 @@ get_header();
                 switch ($color) {
                   case 'black':
                     echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_ISO_1.webp" alt="Logo" class="w-62 h-62 hidden md:block">';
-                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_1.webp" alt="Logo" class="w-62 block md:hidden">';
+                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_1.webp" alt="Logo" class="w-170 block md:hidden">';
 
                     break;
                   case 'white':
                     echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_ISO_3.webp" alt="Logo" class="w-62 h-62 hidden md:block">';
-                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_3.webp" alt="Logo" class="w-62 block md:hidden">';
+                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_3.webp" alt="Logo" class="w-170 block md:hidden">';
 
                     break;
                   default:

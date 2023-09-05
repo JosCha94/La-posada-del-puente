@@ -12,19 +12,19 @@ get_header();
 					<div class="container">
 						<?php if (have_rows('banner')) : ?>
 							<?php while (have_rows('banner')) : the_row(); ?>
-								<div class="flex justify-start w-full h-auto pl-82">
+								<div class="flex justify-start w-full h-auto md:pl-82 ">
 									<?php $imagen1 = get_sub_field('imagen1'); ?>
 									<?php if ($imagen1) : ?>
 										<img class="md:w-425 md:h-490 md:rounded-t-220 w-150 h-180" src="<?php echo esc_url($imagen1['url']); ?>" alt="<?php echo esc_attr($imagen1['alt']); ?>" />
 									<?php endif; ?>
 								</div>
-								<div class="flex justify-end w-full h-auto pr-120">
+								<div class="flex justify-end w-full h-auto md:pr-120">
 									<?php $imagen2 = get_sub_field('imagen2'); ?>
 									<?php if ($imagen2) : ?>
 										<img class="md:w-425 md:h-490 rounded-t-220 w-150 h-180" src="<?php echo esc_url($imagen2['url']); ?>" alt="<?php echo esc_attr($imagen2['alt']); ?>" />
 									<?php endif; ?>
 								</div>
-								<div class="flex justify-start w-full h-auto pl-82">
+								<div class="flex justify-start w-full h-auto md:pl-82">
 									<?php $imagen3 = get_sub_field('imagen3'); ?>
 									<?php if ($imagen3) : ?>
 										<img class="md:w-425 md:h-425 md:rounded-t-220 index-1 w-165 h-165 rounded-50%" src="<?php echo esc_url($imagen3['url']); ?>" alt="<?php echo esc_attr($imagen3['alt']); ?>" />
@@ -63,7 +63,7 @@ get_header();
 
 							<!-- <?php the_sub_field('titulo'); ?>		
 					<h2 class="absolute text-pink2" id="circulo"><?php the_sub_field('titulo'); ?></h2> -->
-					<img class="absolute top-200 w-1400 titulo-oasis" src="<?= POSADA_URL_DIR?>/public/image/home/POSADA_TEXTOCIRCULAR.webp" alt="Oasis cercano y secreto">
+					<img class="absolute md:top-200 top-30 md:w-1400 w-350 titulo-oasis" src="<?= POSADA_URL_DIR?>/public/image/home/POSADA_TEXTOCIRCULAR.webp" alt="Oasis cercano y secreto">
 
 					<div class="flex flex-col grid-items-center md:pt-117 text-center w-900 h-900 rounded-50% mt-400 relative">
 						<?php $imagen = get_sub_field('imagen'); ?>
@@ -79,7 +79,7 @@ get_header();
 		</div>
 	</section>
 	<!-- AMBIENTES -->
-	<section class="bg-coffee sec-ambientes md:pt-0 pt-200">
+	<section class="bg-coffee sec-ambientes md:pt-0 md:pt-200 pt-250">
 		<?php if (have_rows('ambientes')) : ?>
 			<?php
 			$mt = 10;
@@ -93,7 +93,7 @@ get_header();
 									<li class="splide__slide">
 										<?php $imagen = get_sub_field('imagen'); ?>
 										<?php if ($imagen) : ?>
-											<div class="md:w-445 md:h-710 w-385 h-450 rounded-t-220 div-ambiente mt-<?php echo $mt ?>" style="background: url(<?php echo esc_url($imagen['url']); ?>)">
+											<div class="md:w-445 md:h-710 w-185 h-250 rounded-t-220 div-ambiente mt-<?php echo $mt ?>" style="background: url(<?php echo esc_url($imagen['url']); ?>)">
 												<h3><?php the_sub_field('titulo'); ?></h3>
 												<!-- <img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="w-425 h-490 rounded-t-220" /> -->
 											</div>
