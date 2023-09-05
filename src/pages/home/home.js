@@ -1,4 +1,4 @@
-import $ from "jquery";
+import $, { speed } from "jquery";
 import Splide from "@splidejs/splide"
 import { AutoScroll } from "@splidejs/splide-extension-auto-scroll"
 
@@ -45,7 +45,15 @@ $(document).ready(function () {
       isNavigation: false,
       arrows:false,
       focus:"left",
-      gap: '1rem'
+      gap: "1rem",
+      speed:2000,
+      breakpoints: {
+        768: {
+          perPage: 2,
+          padding: "0",
+
+        },
+      }
     } );
     splide_ambientes.mount();
 
