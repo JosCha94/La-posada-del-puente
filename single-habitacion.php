@@ -4,16 +4,17 @@ get_header();
 
 ?>
 <main>
-    <section class="w-100% relative sec1-habi">
+    <section class="w-100% relative sec1-habi md:mb-90 mb-40">
         <?php if (have_rows('banner')): ?>
             <?php while (have_rows('banner')):
                 the_row(); ?>
                 <?php $imagen_de_fondo = get_sub_field('imagen_de_fondo'); ?>
                 <?php if ($imagen_de_fondo): ?>
-                    <img class="md:w-full w-auto h-full" src="<?php echo esc_url($imagen_de_fondo['url']); ?>"
+                    <img class="h-full w-full" src="<?php echo esc_url($imagen_de_fondo['url']); ?>"
                         alt="<?php echo esc_attr($imagen_de_fondo['alt']); ?>" />
-                    <div class="titulo-banner-habitacion gap-30 flex items-center justify-center absolute">
-                        <div class="w-88 h-88 rounded-50% bg-transparent flex items-center justify-center ">
+                    <div
+                        class="titulo-banner-habitacion gap-30 flex items-center justify-center absolute md:top-400 top-200 md:left-310 left-30 md:pr-0 pr-30">
+                        <div class="md:w-88 w-45 md:h-88 h-45 rounded-50% bg-transparent flex items-center justify-center ">
                             <?php the_sub_field('numero_habitacion'); ?>
                         </div>
                         <h1>
@@ -25,59 +26,64 @@ get_header();
             <?php endwhile; ?>
         <?php endif; ?>
     </section>
-    <section class="container sec2-habi relative">
-        <?php if (have_rows('detalle')): ?>
-            <?php while (have_rows('detalle')):
-                the_row(); ?>
-                <div class="absolute div-btn-volver">
-                    <a href="<?= home_url(); ?>/habitaciones/" class="btn-volver text-coffee"><img
-                            src="<?= POSADA_URL_DIR ?>/public/image/habitacion/flecha.webp" alt="flecha"
-                            class="absolute flecha-return"> <?php the_sub_field('texto_boton_volver'); ?></a>
-
+    <?php if (have_rows('detalle')): ?>
+        <?php while (have_rows('detalle')):
+            the_row(); ?>
+            <section class="contenido-detalles w-full relative md:px-30 px-20">
+                <div class="boton-volver-contenedo absolute">
+                    <a href="<?= home_url(); ?>/habitaciones/" class="flex text-coffee justify-center items-center">
+                        <img src="<?= POSADA_URL_DIR ?>/public/image/habitacion/flecha.webp" alt="flecha" class="md:w-100 w-40">
+                        <p class="md:text-30 text-15 ml-5 uppercase">
+                            <?php the_sub_field('texto_boton_volver'); ?>
+                        </p>
+                    </a>
                 </div>
 
-                <div class="flex relative div-mb">
-                    <div class="w-50% div-center">
-                        <?php $imagen_plano = get_sub_field('imagen_plano'); ?>
-                        <?php if ($imagen_plano): ?>
-                            <img src="<?php echo esc_url($imagen_plano['url']); ?>"
-                                alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="absolute img-plano" />
-                        <?php endif; ?>
-                    </div>
-                    <div class="w-50% texto-habi">
-                        <?php the_sub_field('frase'); ?>
-                    </div>
-                    <a href="#" onclick="return false"
-                        class="absolute rounded-50% border flex items-center justify-center btn-map">+</a>
-                </div>
-                <div class="flex relative div-mb">
-                    <div class="w-50%">
-                        <div class="div-caracteristicas">
-                            <h3>
+                <div class="flex md:flex-row flex-col md:mx-350 mx-0 md:pt-0 pt-70 md:px-0 px-40">
+                    <div class="detalles-box md:w-50% w-full md:mr-50 mr-0 md:mb-0 mb-30">
+                        <!-- imagen zoom -->
+                        <div class="relative md:mb-150 mb-50">
+                            <?php $imagen_plano = get_sub_field('imagen_plano'); ?>
+                            <?php if ($imagen_plano): ?>
+                                <img src="<?php echo esc_url($imagen_plano['url']); ?>"
+                                    alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="w-full" />
+                            <?php endif; ?>
+                            <a href="#" onclick="return false"
+                                class="absolute rounded-50% border flex items-center justify-center btn-map border-coffee text-coffee md:w-60 w-40 md:h-60 h-40 md:bottom-40 bottom-20 md:right-40 right-20 z-950">+</a>
+                        </div>
+                        <div class="detalles-caracteristicas">
+                            <h3 class="uppercase font-bold md:text-25 text-15 md:mb-20 mb-10">
                                 <?php the_sub_field('titulo_caracteristicas'); ?>
                             </h3>
                             <?php the_sub_field('texto_caracteristicas'); ?>
+
                         </div>
                     </div>
-                    <div class="w-50%">
+                    <div class="md:w-50% w-full md:ml-50 ml-0">
+                        <div
+                            class="enunciado md:text-35 md:leading-45 md:text-20 text-25 text-coffee leading-25 md:mb-100 mb-50">
+                            <?php the_sub_field('frase'); ?>
+                        </div>
                         <?php $imagen_caracteristicas = get_sub_field('imagen_caracteristicas'); ?>
                         <?php if ($imagen_caracteristicas): ?>
                             <img src="<?php echo esc_url($imagen_caracteristicas['url']); ?>"
-                                alt="<?php echo esc_attr($imagen_caracteristicas['alt']); ?>" class="w-481 h-716 absolute" />
-                        </div>
+                                alt="<?php echo esc_attr($imagen_caracteristicas['alt']); ?>" class="w-full md:h-716 h-360" />
+                        <?php endif; ?>
                     </div>
-                <?php endif; ?>
-            <?php endwhile; ?>
-        <?php endif; ?>
-    </section>
-    <div class="plano-full absolute w-full flex items-start justify-start">
+                </div>
+                </div>
+            </section>
+        <?php endwhile; ?>
+    <?php endif; ?>
+
+    <div class="plano-full absolute w-full flex items-start justify-start md:pl-300 pl-45 md:pt-150 pt-250">
         <?php if ($imagen_plano): ?>
             <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>"
                 class="" />
         <?php endif; ?>
 
         <a href="#" onclick="return false"
-            class="absolute w-88 h-88 rounded-50% btn-white2 flex items-center justify-center btn-close-modal"><svg
+            class="absolute md:w-88 w-30 md:h-88 h-50 rounded-50% btn-white2 flex items-center justify-center btn-close-modal md:top-150 top-200 md:left-1600 left-300"><svg
                 width="29" height="21" viewBox="0 0 29 21" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path class="top"
                     d="M26.7588 8.75H2.25879C1.2923 8.75 0.508789 9.53351 0.508789 10.5C0.508789 11.4665 1.2923 12.25 2.25879 12.25H26.7588C27.7253 12.25 28.5088 11.4665 28.5088 10.5C28.5088 9.53351 27.7253 8.75 26.7588 8.75Z"
@@ -90,7 +96,7 @@ get_header();
                     fill="#FFFFFF"></path>
             </svg></a>
     </div>
-    <section class="sec3-habi">
+    <section class="sec3-habi md:mx-30 md:mt-100 md:mb-50 mt-50 mx-0">
         <div id="slide-ambientes" class="splide">
             <div class="splide__track">
                 <ul class="splide__list">
