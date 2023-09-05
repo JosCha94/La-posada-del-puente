@@ -57,14 +57,15 @@ get_header();
 		<?php endif; ?>
 
 		<!-- OASIS -->
-		<div class="bg-coffee md:mt-100 w-full md:h-1920 flex justify-center mt-50 h-380 div-oasis relative">
+		<div class="bg-coffee rounded-t-50% md:mt-100 w-full md:h-1920 flex justify-center mt-50 h-380 div-oasis relative">
 			<?php if (have_rows('bienvenida_copiar')) : ?>
 				<?php while (have_rows('bienvenida_copiar')) : the_row(); ?>
 
-					<!-- 		<?php the_sub_field('titulo'); ?>		 -->
-					<h2 class="absolute text-pink2" id="circulo"><?php the_sub_field('titulo'); ?></h2>
+							<!-- <?php the_sub_field('titulo'); ?>		
+					<h2 class="absolute text-pink2" id="circulo"><?php the_sub_field('titulo'); ?></h2> -->
+					<img class="absolute top-200 w-1400 " src="<?= POSADA_URL_DIR?>/public/image/home/POSADA_TEXTOCIRCULAR.webp" alt="Oasis cercano y secreto">
 
-					<div class="flex flex-col grid-items-center md:pt-107 text-center w-900 h-900 rounded-50% mt-400 relative">
+					<div class="flex flex-col grid-items-center md:pt-117 text-center w-900 h-900 rounded-50% mt-400 relative">
 						<?php $imagen = get_sub_field('imagen'); ?>
 						<?php if ($imagen) : ?>
 							<img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="rounded-50% md:w-476 md:h-476 md:static mb-48 w-175 h-175 absolute top--80" />
