@@ -126,3 +126,8 @@
     @apply md:h-820 w-20 mt-30 h-180
 }
 
+
+.titulo-oasis:hover{
+    -webkit-transform: rotate(360deg);
+    transition: 10s ease-in-out;
+}
