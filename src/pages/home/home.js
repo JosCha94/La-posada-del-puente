@@ -35,18 +35,38 @@ $(document).ready(function () {
     for (let i = 0; i < carray.length; i++) {
         circulo.append('<span style="transform: rotate(' + ((i + 1) * 7) + 'deg)">' + carray[i] + '</span>');
     }
+
+    // SLIDER AMBIENTES
+    const splide_ambientes = new Splide( '#splide-ambientes',{
+      type: "loop",
+      pagination: false,
+      perPage: 4,
+      perMove: 1,
+      isNavigation: false,
+      arrows:false,
+      focus:"left",
+      gap: '1rem'
+    } );
+    splide_ambientes.mount();
+
 });
+
+
+// $('#splide-ambientes .splide__track .splide__list .is-active .div-ambiente').css('margin-top', 'calc(100vw * (10 / var(--width-base)))');
+// $('#splide-ambientes .splide__track .splide__list .is-next .div-ambiente').css('margin-top', 'calc(100vw * (80 / var(--width-base)))');
+// $('#splide-ambientes-slide03 .div-ambiente').css('margin-top', 'calc(100vw * (150 / var(--width-base)))');
+// $('#splide-ambientes-slide04 .div-ambiente').css('margin-top', 'calc(100vw * (220 / var(--width-base)))');
 
     // BORDER OASIS
 
 $(window).scroll(function() {
 
-    var scroll = $(window).scrollTop();
+    let scroll = $(window).scrollTop();
   
-    var tamanoScroll = [700,750, 800, 850, 900, 950, 1000, 1050, 1100, 1150, 1200, 1280];
-    var Redondeo = [50, 45, 40, 35, 30, 25, 20, 17, 13, 10, 5, 0];
+    let tamanoScroll = [700,750, 800, 850, 900, 950, 1000, 1050, 1100, 1150, 1200, 1280];
+    let Redondeo = [50, 45, 40, 35, 30, 25, 20, 17, 13, 10, 5, 0];
   
-    for (var i = 0; i < tamanoScroll.length; i++) {
+    for (let i = 0; i < tamanoScroll.length; i++) {
       if (scroll < tamanoScroll[i]) {
         $('.div-oasis').css({
           'border-top-left-radius': Redondeo[i] + '%',
