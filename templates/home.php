@@ -37,7 +37,7 @@ get_header();
 			</ul>
 		</div>
 		<?php while (have_rows('banner')) : the_row(); ?>
-		<h1><?php the_sub_field('titulo'); ?></h1>
+			<h1><?php the_sub_field('titulo'); ?></h1>
 		<?php endwhile; ?>
 	</section>
 	<section class="bg-pink2">
@@ -84,25 +84,28 @@ get_header();
 			$mt = 10;
 			while (have_rows('ambientes')) : the_row(); ?>
 				<p class="mt-10 mt-80 mt-150 mt-220" style="display:none;"></p>
-				<div class="flex justify-end gap-45 div-ambientes">
-					<?php if (have_rows('ambiente')) : ?>
-						<?php while (have_rows('ambiente')) : the_row(); ?>
-
-							<?php $imagen = get_sub_field('imagen'); ?>
-
-							<?php if ($imagen) : ?>
-								<div class="md:w-445 md:h-710 w-385 h-450 rounded-t-220 div-ambiente mt-<?php echo $mt ?>" style="background: url(<?php echo esc_url($imagen['url']); ?>)">
-									<h3><?php the_sub_field('titulo'); ?></h3>
-									<!-- <img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="w-425 h-490 rounded-t-220" /> -->
-								</div>
-							<?php endif; ?>
-
-							<?php $mt = $mt + 70 ?>
-						<?php endwhile; ?>
-					<?php else : ?>
-						<?php // No rows found style="background: url(<?php echo esc_url($imagen['url'])
-						?>
-					<?php endif; ?>
+				<div class="flex justify-end gap-45 div-ambientes splide" id="splide-ambientes">
+					<div class="splide__track">
+						<ul class="splide__list">
+							<?php if (have_rows('ambiente')) : ?>
+								<?php while (have_rows('ambiente')) : the_row(); ?>
+									<li class="splide__slide">
+										<?php $imagen = get_sub_field('imagen'); ?>
+										<?php if ($imagen) : ?>
+											<div class="md:w-445 md:h-710 w-385 h-450 rounded-t-220 div-ambiente mt-<?php echo $mt ?>" style="background: url(<?php echo esc_url($imagen['url']); ?>)">
+												<h3><?php the_sub_field('titulo'); ?></h3>
+												<!-- <img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="w-425 h-490 rounded-t-220" /> -->
+											</div>
+										<?php endif; ?>	
+									</li>
+								<?php $mt = $mt + 70 ?>
+							<?php endwhile; ?>
+						<?php else : ?>
+							<?php // No rows found style="background: url(<?php echo esc_url($imagen['url'])
+							?>
+						<?php endif; ?>
+						</ul>
+					</div>
 				</div>
 				<div class="container flex md:mt-15 pb-150 md:flex-row flex-col mt-30 items-center">
 					<div class="md:w-60% w-80%">
