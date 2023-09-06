@@ -57,15 +57,11 @@ $(document).ready(function () {
 //   }
 // }
 
-// $(window).scroll(function () {
 
-//   let scroll = $(window).scrollTop();
-
-
-  $(window).scroll(function () {
-    let scroll = $(window).scrollTop();
-    let divWidth, marginLeft;
-    if ($(window).width() > 768) {
+$(window).scroll(function () {
+  let scroll = $(window).scrollTop();
+  let divWidth, marginLeft;
+  if ($(window).width() > 768) {
     if (scroll < 1000) {
       divWidth = '100%';
       marginLeft = '0px';
@@ -75,10 +71,10 @@ $(document).ready(function () {
     } else if (scroll >= 1100 && scroll < 1200) {
       divWidth = `calc(100vw * (3000 / var(--width-base)))`;
       marginLeft = `calc(100vw * (-545 / var(--width-base)))`;
-    }else if (scroll >= 1200 && scroll < 1280) {
+    } else if (scroll >= 1200 && scroll < 1280) {
       divWidth = `calc(100vw * (3500 / var(--width-base)))`;
       marginLeft = `calc(100vw * (-1025 / var(--width-base)))`;
-    }else if (scroll >= 1200) {
+    } else if (scroll >= 1200) {
       divWidth = '100%';
       marginLeft = '0px';
     }
@@ -90,10 +86,10 @@ $(document).ready(function () {
       'border-top-right-radius': (scroll < 1200) ? '50%' : '0%',
       'transition': '2s'
     });
-  }else{
+  } else {
 
   }
-  });
+});
 
 // SLIDER AMBIENTES
 
