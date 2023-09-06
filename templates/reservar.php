@@ -13,7 +13,7 @@ get_header();
         <?php if (have_rows('desconexion')): ?>
             <?php while (have_rows('desconexion')):
                 the_row(); ?>
-                <h1 class="md:mb-50 mb-40 text-120 text-pink2">
+                <h1 class="md:mb-80 mb-40 md:text-120 text-50 text-pink2">
                     <?php the_sub_field('titulo'); ?>
                 </h1>
                 <?php the_sub_field('texto'); ?>
