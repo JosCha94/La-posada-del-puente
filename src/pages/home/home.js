@@ -62,45 +62,10 @@ $(document).ready(function () {
 //   let scroll = $(window).scrollTop();
 
 
-//   if (scroll < 1000) {
-//     $('.div-oasis').css({
-//       'width': '100%',
-//       'margin-left': '0px',
-//       'border-top-left-radius': '50%',
-// 'border-top-right-radius': '50%',
-// 'transition':'2s'
-//     });
-//   }
-//   if (scroll >= 1000) {
-//     $('.div-oasis').css({
-//       'width': 'calc(100vw*(500/var(--width-base)))',
-//       'margin-left': 'calc(100vw*(-95/var(--width-base)))',
-//       'transition':'2s'
-//     });
-//   }
-//   if (scroll >= 1100) {
-//     $('.div-oasis').css({
-//       'width': 'calc(100vw*(3000/var(--width-base)))',
-//       'margin-left': 'calc(100vw*(-545/var(--width-base)))',
-//       'transition':'2s'
-//     });
-//   }
-//   if (scroll >= 1200) {
-//     $('.div-oasis').css({
-//       'width': '100%',
-//       'margin-left': '0px',
-//       'border-top-left-radius': '0%',
-// 'border-top-right-radius': '0%',
-// // 'transition':'2s'
-//     });
-//   }
-
-// });
-if ($(window).width() > 768) {
   $(window).scroll(function () {
     let scroll = $(window).scrollTop();
     let divWidth, marginLeft;
-
+    if ($(window).width() > 768) {
     if (scroll < 1000) {
       divWidth = '100%';
       marginLeft = '0px';
@@ -110,7 +75,10 @@ if ($(window).width() > 768) {
     } else if (scroll >= 1100 && scroll < 1200) {
       divWidth = `calc(100vw * (3000 / var(--width-base)))`;
       marginLeft = `calc(100vw * (-545 / var(--width-base)))`;
-    } else if (scroll >= 1200) {
+    }else if (scroll >= 1200 && scroll < 1280) {
+      divWidth = `calc(100vw * (3500 / var(--width-base)))`;
+      marginLeft = `calc(100vw * (-1025 / var(--width-base)))`;
+    }else if (scroll >= 1200) {
       divWidth = '100%';
       marginLeft = '0px';
     }
@@ -122,10 +90,11 @@ if ($(window).width() > 768) {
       'border-top-right-radius': (scroll < 1200) ? '50%' : '0%',
       'transition': '2s'
     });
+  }else{
+
+  }
   });
-}else{
-  
-}
+
 // SLIDER AMBIENTES
 
 if ($("#splide-home").length > 0) {
