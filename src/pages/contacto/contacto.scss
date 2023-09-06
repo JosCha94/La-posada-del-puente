@@ -44,6 +44,15 @@
           input:checked {
             @apply p-1 bg-pink2;
           }
+
+          .wpcf7-list-item-label {
+            @apply text-10 lounding-400 mt-0;
+
+            @screen md {
+              @apply text-30 mt-5;
+            }
+
+          }
         }
       }
 
@@ -89,18 +98,7 @@
           }
         }
 
-        span {
-          @apply text-15 lounding-400 mt-0;
 
-          @screen md {
-            margin-top: calculate(10);
-            @apply text-18;
-          }
-
-          a {
-            text-decoration: underline !important;
-          }
-        }
       }
     }
   }
