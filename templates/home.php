@@ -40,7 +40,7 @@ get_header();
 			<h1><?php the_sub_field('titulo'); ?></h1>
 		<?php endwhile; ?>
 	</section>
-	<section class="bg-pink2">
+	<section class="bg-pink2 overflow-hidden">
 		<!-- BIENVINIDA -->
 		<?php if (have_rows('bienvenida')) : ?>
 			<?php while (have_rows('bienvenida')) : the_row(); ?>
