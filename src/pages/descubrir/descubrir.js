@@ -24,7 +24,7 @@ $(window).scroll(function () {
         }
     }
 
-    if (scroll2 >= 1820) {
+    if (scroll2 >= 2020) {
         let newWidth = 500 + (scroll2 - 1520); // Calcula el nuevo ancho
         let newWidth2 = 1100 - (scroll2 - 1520); // Calcula el nuevo ancho
         if (newWidth <= 1100) {

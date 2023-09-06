@@ -7,8 +7,6 @@ $(document).ready(function () {
 
     // SLIDER HOME
 
-
-
     if($("#splide-home").length > 0){
       
         const splide = new Splide('#splide-home', {
@@ -42,42 +40,8 @@ $(document).ready(function () {
     for (let i = 0; i < carray.length; i++) {
         circulo.append('<span style="transform: rotate(' + ((i + 1) * 7) + 'deg)">' + carray[i] + '</span>');
     }
-
-    // SLIDER AMBIENTES
-
-    if($("#splide-home").length > 0){
-
-      const splide_ambientes = new Splide( '#splide-ambientes',{
-        type: "loop",
-        pagination: false,
-        perPage: 4,
-        perMove: 1,
-        isNavigation: false,
-        arrows:false,
-        focus:"left",
-        gap: "1rem",
-        speed:2000,
-        breakpoints: {
-          768: {
-            perPage: 2,
-            padding: "0",
-  
-          },
-        },
-      });
-      splide_ambientes.mount();
-      
-    }
-
-
-
 });
 
-
-// $('#splide-ambientes .splide__track .splide__list .is-active .div-ambiente').css('margin-top', 'calc(100vw * (10 / var(--width-base)))');
-// $('#splide-ambientes .splide__track .splide__list .is-next .div-ambiente').css('margin-top', 'calc(100vw * (80 / var(--width-base)))');
-// $('#splide-ambientes-slide03 .div-ambiente').css('margin-top', 'calc(100vw * (150 / var(--width-base)))');
-// $('#splide-ambientes-slide04 .div-ambiente').css('margin-top', 'calc(100vw * (220 / var(--width-base)))');
 
     // BORDER OASIS
 
@@ -98,3 +62,29 @@ $(window).scroll(function() {
       }
     }
   });
+
+      // SLIDER AMBIENTES
+
+      if($("#splide-home").length > 0){
+
+        const splide_ambientes = new Splide( '#splide-ambientes',{
+          type: "loop",
+          pagination: false,
+          perPage: 4,
+          perMove: 1,
+          isNavigation: false,
+          arrows:false,
+          focus:"left",
+          gap: "1rem",
+          speed:2000,
+          breakpoints: {
+            768: {
+              perPage: 2,
+              padding: "0",
+    
+            },
+          },
+        });
+        splide_ambientes.mount();
+        
+      }
