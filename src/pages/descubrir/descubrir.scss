@@ -1,39 +1,32 @@
-// .div2-descubrir {
-//     h2 {
-
-//         // @apply leading-70;
-//         em {
-//             @apply font-EBGaramond-Italic text-70;
-//         }
-//     }
-
-// }
-#circulo3 span:nth-child(n+36):nth-child(-n+45) {
-    @apply font-EBGaramond-Italic md:text-180 text-40 font-500;
-}
-//RESPONSIVE
 .descubrir-sec {
-    // .div2-descubrir {
-    //     h2 {
-    //         p {
-    //             @apply text-25 leading-25;
+    .div2-descubrir {
+        h2 {
 
-    //             @screen md {
-    //                 @apply text-60 leading-60;
-    //             }
+            @apply leading-70;
 
-    //             em {
-    //                 @apply text-30 leading-20;
+            em {
+                @apply font-EBGaramond-Italic text-70;
+            }
 
-    //                 @screen md {
-    //                     @apply text-70 leading-60;
-    //                 }
-    //             }
-    //         }
-    //     }
-    // }
+            p {
+                @apply text-25 leading-25;
 
+                @screen md {
+                    @apply text-60 leading-60;
+                }
 
+                em {
+                    @apply text-30 leading-20 font-EBGaramond-Italic;
+
+                    @screen md {
+                        @apply text-70 leading-60 font-EBGaramond-Italic;
+                    }
+                }
+            }
+
+        }
+
+    }
 
     .cont-galeria {
 
@@ -55,8 +48,6 @@
             }
         }
     }
-
-
 
     .div6-descubrir {
         h2 {
@@ -115,8 +106,13 @@
     transform: rotate(432deg) !important;
 }
 
+#circulo3 span:nth-child(n+36):nth-child(-n+45) {
+    @apply font-EBGaramond-Italic text-30 font-500;
 
-
+    @screen md {
+        @apply font-EBGaramond-Italic md: text-180 text-180 font-500;
+    }
+}
 
 #circulo3 span {
     transform-origin: bottom center;
