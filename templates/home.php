@@ -15,7 +15,7 @@ get_header();
 								<div class="flex justify-start w-full h-auto md:pl-82 ">
 									<?php $imagen1 = get_sub_field('imagen1'); ?>
 									<?php if ($imagen1) : ?>
-										<img class="md:w-425 md:h-490 md:rounded-t-220 w-150 h-180" src="<?php echo esc_url($imagen1['url']); ?>" alt="<?php echo esc_attr($imagen1['alt']); ?>" />
+										<img class="md:w-425 md:h-425 w-150 h-150" src="<?php echo esc_url($imagen1['url']); ?>" alt="<?php echo esc_attr($imagen1['alt']); ?>" />
 									<?php endif; ?>
 								</div>
 								<div class="flex justify-end w-full h-auto md:pr-120">
