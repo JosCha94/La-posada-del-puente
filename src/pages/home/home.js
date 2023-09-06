@@ -68,10 +68,10 @@ $(window).scroll(function () {
     } else if (scroll >= 1000 && scroll < 1100) {
       divWidth = `calc(100vw * (2500 / var(--width-base)))`;
       marginLeft = `calc(100vw * (-295 / var(--width-base)))`;
-    } else if (scroll >= 1100 && scroll < 1200) {
+    } else if (scroll >= 1100 && scroll < 1280) {
       divWidth = `calc(100vw * (3000 / var(--width-base)))`;
       marginLeft = `calc(100vw * (-545 / var(--width-base)))`;
-    } else if (scroll >= 1200) {
+    } else if (scroll >= 1280) {
       divWidth = '100%';
       marginLeft = '0px';
     }
