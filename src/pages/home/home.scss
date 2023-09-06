@@ -80,11 +80,11 @@
         @apply md:text-170 md:ml-0 md:mt-0 text-40 ml--5 mt--5;
     }
     p {
-        @apply md:text-22 text-14;
+        @apply md:text-22 text-14 md:mt-0 mt-40;
     }
 
     a {
-        @apply mt-34;
+        @apply md:mt-34 mt-44;
     }
 }
 
