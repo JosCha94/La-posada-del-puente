@@ -1,28 +1,31 @@
 .sec-banner-home {
+
     // @apply md:hidden
-    h1{
-        @apply md:text-142 text-center md:top-280 md:left-510 absolute text-40 top-300 left-65 ;
+    h1 {
+        @apply md:text-142 text-center md:top-280 md:left-510 absolute text-40 top-300 left-65;
 
         em {
             @apply font-EBGaramond-Italic md:text-162 text-44;
-   
+
         }
     }
 }
 
 .div-bienvenida {
-    h2 p{
+    h2 p {
         @apply md:text-43 leading-40 text-38;
 
         em {
             @apply font-EBGaramond-Italic md:text-48 text-44;
         }
     }
-    img{
+
+    img {
         @apply md:h-385 md:w-385 w-155 h-155;
-       }
-    p{
-      @apply md:text-22 text-14;
+    }
+
+    p {
+        @apply md:text-22 text-14;
     }
 
     a {
@@ -30,6 +33,7 @@
     }
 
 }
+
 // texto circular home
 // OASIS - 1
 // #circulo span:nth-child(1) {
@@ -76,9 +80,10 @@
 // }
 
 .div-oasis {
-    h2{
+    h2 {
         @apply md:text-170 md:ml-0 md:mt-0 text-40 ml--5 mt--5;
     }
+
     p {
         @apply md:text-22 text-14;
     }
@@ -89,13 +94,15 @@
 }
 
 .sec-ambientes {
-    .div-ambiente{
+    .div-ambiente {
         background-size: cover !important;
         @apply flex justify-center items-center;
-        h3{
-            @apply md:text-80 text-white text-40; 
+
+        h3 {
+            @apply md:text-80 text-white text-40;
         }
     }
+
     h2 {
         @apply md:text-70 text-white md:leading-70 text-26;
 
@@ -106,14 +113,15 @@
 }
 
 .sec-reserva {
-    h2 p{
+    h2 p {
         @apply md:text-120 text-30 leading-30;
 
         em {
             @apply font-EBGaramond-Italic md:text-125 text-40;
         }
     }
-    p{
+
+    p {
         @apply md:text-22 text-16;
     }
 
@@ -128,7 +136,7 @@
 
 
 // TITULO CIRCULAR OASIS
-.titulo-oasis:hover{
+.titulo-oasis:hover {
     -webkit-transform: rotate(360deg);
     transition: 10s ease-in-out;
 }
@@ -136,19 +144,30 @@
 
 // SLIDER AMBIENTES
 
-#splide-ambientes .splide__track .splide__list .is-visible.is-active .div-ambiente{
+#splide-ambientes .splide__track .splide__list .is-visible.is-active .div-ambiente {
     @apply mt-10;
     transition: 2s;
 }
 
-#splide-ambientes .splide__track .splide__list .is-visible.is-next .div-ambiente{
+#splide-ambientes .splide__track .splide__list .is-visible.is-next .div-ambiente {
     @apply mt-80;
     transition: 2s;
 }
 
-#splide-ambientes .splide__track .splide__list .is-visible .div-ambiente{
+#splide-ambientes .splide__track .splide__list .is-visible .div-ambiente {
     @apply mt-150;
     transition: 2s;
 }
 
+//SLIDER CON INCLINACION
+.section-home-slider{
+ display:none
+}
+.flickity-viewport{
+    width:100%;
+    height: 100%
+}
 
+.flickity-button {
+    display: none;
+}
