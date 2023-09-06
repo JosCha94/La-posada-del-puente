@@ -90,7 +90,7 @@ get_header();
 						<ul class="splide__list">
 							<?php if (have_rows('ambiente')) : ?>
 								<?php while (have_rows('ambiente')) : the_row(); ?>
-									<li class="splide__slide">
+									<li class="splide__slide divi">
 										<?php $imagen = get_sub_field('imagen'); ?>
 										<?php if ($imagen) : ?>
 											<div class="md:w-445 md:h-710 w-185 h-250 rounded-t-220 div-ambiente mt-<?php echo $mt ?>" style="background: url(<?php echo esc_url($imagen['url']); ?>)">

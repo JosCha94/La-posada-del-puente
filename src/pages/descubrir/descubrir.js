@@ -12,17 +12,7 @@ $(document).ready(function () {
     }
 });
 
-// $(window).scroll(function () {
-//     let scroll2 = $(window).scrollTop();
-//     if (scroll2 >= 1520) {
-//         $('.imagen1').removeClass('w-500')
-//         $('.imagen2').removeClass('w-1100')
-//         $('.imagen1').addClass('w-600')
-//         $('.imagen2').addClass('w-1000')
-//     }
-
-// });
-
+// GALERIA IMGS
 $(window).scroll(function () {
     let scroll2 = $(window).scrollTop();
     if (scroll2 >= 1520) {
