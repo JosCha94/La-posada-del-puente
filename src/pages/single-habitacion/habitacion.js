@@ -10,11 +10,13 @@ $('.btn-close-modal').click( function() {
 
 $(document).ready(function() {
     
+if($("#slide-ambientes").length > 0){
+
 	const banner = document.querySelector("#slide-ambientes")
 	const slides = banner.querySelectorAll(".splide__slide")
 	const cantSlides = slides.length
-    const splide = new Splide( '#slide-ambientes',{
-        type: "loop",
+	const splide = new Splide( '#slide-ambientes',{
+		type: "loop",
 		speed: 2000,
 		autoplay: false,
 		interval: 6000,
@@ -25,6 +27,8 @@ $(document).ready(function() {
 		perPage: 1,
 		perMove: 1,
 		drag: (cantSlides > 1) ? true : false,
-    });
-    splide.mount();
+	});
+	splide.mount();
+}
+
 });

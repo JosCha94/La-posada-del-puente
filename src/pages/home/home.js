@@ -6,26 +6,33 @@ import { AutoScroll } from "@splidejs/splide-extension-auto-scroll"
 $(document).ready(function () {
 
     // SLIDER HOME
-    const splide = new Splide('#splide-home', {
-        type: "loop",
-        drag: "free",
-        focus: "center",
-        perPage: 1,
-        pagination: false,
-        arrows: false,
-        direction: "ttb",
-        height: "100vh",
-        autoHeight: true,
-        wheel: false,
-        gap: "3rem",
-        autoScroll: {
-            speed: 1,
-            pauseOnHover: false,
-        },
-        drag: false,
 
-    })
-    splide.mount({ AutoScroll })
+
+
+    if($("#splide-home").length > 0){
+      
+        const splide = new Splide('#splide-home', {
+            type: "loop",
+            drag: "free",
+            focus: "center",
+            perPage: 1,
+            pagination: false,
+            arrows: false,
+            direction: "ttb",
+            height: "100vh",
+            autoHeight: true,
+            wheel: false,
+            gap: "3rem",
+            autoScroll: {
+                speed: 1,
+                pauseOnHover: false,
+            },
+            drag: false,
+    
+        })
+        splide.mount({ AutoScroll })
+    }
+
 
     // TEXTO CIRCULAR
     let circulo = $("#circulo");
@@ -37,25 +44,30 @@ $(document).ready(function () {
     }
 
     // SLIDER AMBIENTES
-    const splide_ambientes = new Splide( '#splide-ambientes',{
-      type: "loop",
-      pagination: false,
-      perPage: 4,
-      perMove: 1,
-      isNavigation: false,
-      arrows:false,
-      focus:"left",
-      gap: "1rem",
-      speed:2000,
-      breakpoints: {
-        768: {
-          perPage: 2,
-          padding: "0",
 
+    if($("#splide-home").length > 0){
+
+      const splide_ambientes = new Splide( '#splide-ambientes',{
+        type: "loop",
+        pagination: false,
+        perPage: 4,
+        perMove: 1,
+        isNavigation: false,
+        arrows:false,
+        focus:"left",
+        gap: "1rem",
+        speed:2000,
+        breakpoints: {
+          768: {
+            perPage: 2,
+            padding: "0",
+  
+          },
         },
-      },
-    });
-    splide_ambientes.mount();
+      });
+      splide_ambientes.mount();
+      
+    }
 
 
 
