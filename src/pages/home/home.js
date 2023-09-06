@@ -71,9 +71,6 @@ $(window).scroll(function () {
     } else if (scroll >= 1100 && scroll < 1200) {
       divWidth = `calc(100vw * (3000 / var(--width-base)))`;
       marginLeft = `calc(100vw * (-545 / var(--width-base)))`;
-    } else if (scroll >= 1200 && scroll < 1280) {
-      divWidth = `calc(100vw * (3500 / var(--width-base)))`;
-      marginLeft = `calc(100vw * (-1025 / var(--width-base)))`;
     } else if (scroll >= 1200) {
       divWidth = '100%';
       marginLeft = '0px';
