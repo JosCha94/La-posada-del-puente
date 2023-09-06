@@ -52,7 +52,7 @@ get_header();
                             <h2 class="md:text-80 text-25 md:leading-80 leading-25 md:mb-75 mb-40">
                                 <?php the_sub_field('titulo_parte_inferior'); ?>
                             </h2>
-                            <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee"><?php the_sub_field('texto_boton'); ?></a>
+                            <a href="<?php the_sub_field('link_boton'); ?>" class="btn-black"><?php the_sub_field('texto_boton'); ?></a>
                         </div>
 
                 </section>

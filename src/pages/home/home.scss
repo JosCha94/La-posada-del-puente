@@ -32,48 +32,48 @@
 }
 // texto circular home
 // OASIS - 1
-#circulo span:nth-child(1) {
-    transform: rotate(4deg) !important;
-}
-#circulo span:nth-child(2) {
-    transform: rotate(15deg) !important;
-}
-#circulo span:nth-child(3) {
-    transform: rotate(23deg) !important;
-}
-#circulo span:nth-child(4) {
-    transform: rotate(30deg) !important;
-}
-#circulo span:nth-child(5) {
-    transform: rotate(33deg) !important;
-}
-// OASIS - 2
-#circulo span:nth-child(27) {
-    transform: rotate(186deg) !important;
-}
-#circulo span:nth-child(28) {
-    transform: rotate(197deg) !important;
-}
-#circulo span:nth-child(29) {
-    transform: rotate(205deg) !important;
-}
-#circulo span:nth-child(30) {
-    transform: rotate(212deg) !important;
-}
-#circulo span:nth-child(31) {
-    transform: rotate(215deg) !important;
-}
-// GUION
-#circulo span:nth-child(51) {
-    transform: rotate(354deg) !important;
-}
+// #circulo span:nth-child(1) {
+//     transform: rotate(4deg) !important;
+// }
+// #circulo span:nth-child(2) {
+//     transform: rotate(15deg) !important;
+// }
+// #circulo span:nth-child(3) {
+//     transform: rotate(23deg) !important;
+// }
+// #circulo span:nth-child(4) {
+//     transform: rotate(30deg) !important;
+// }
+// #circulo span:nth-child(5) {
+//     transform: rotate(33deg) !important;
+// }
+// // OASIS - 2
+// #circulo span:nth-child(27) {
+//     transform: rotate(186deg) !important;
+// }
+// #circulo span:nth-child(28) {
+//     transform: rotate(197deg) !important;
+// }
+// #circulo span:nth-child(29) {
+//     transform: rotate(205deg) !important;
+// }
+// #circulo span:nth-child(30) {
+//     transform: rotate(212deg) !important;
+// }
+// #circulo span:nth-child(31) {
+//     transform: rotate(215deg) !important;
+// }
+// // GUION
+// #circulo span:nth-child(51) {
+//     transform: rotate(354deg) !important;
+// }
 
-#circulo span:nth-child(n+15):nth-child(-n+24) {
-    @apply font-EBGaramond-Italic md:text-180 text-50;
-}
-#circulo span:nth-child(n+41):nth-child(-n+50) {
-    @apply font-EBGaramond-Italic md:text-180 text-50;
-}
+// #circulo span:nth-child(n+15):nth-child(-n+24) {
+//     @apply font-EBGaramond-Italic md:text-180 text-50;
+// }
+// #circulo span:nth-child(n+41):nth-child(-n+50) {
+//     @apply font-EBGaramond-Italic md:text-180 text-50;
+// }
 
 .div-oasis {
     h2{
@@ -103,8 +103,8 @@
             @apply font-EBGaramond-Italic md:text-80 text-30;
         }
     }
-
 }
+
 .sec-reserva {
     h2 p{
         @apply md:text-120 text-30 leading-30;
@@ -119,15 +119,36 @@
 
 }
 
-#circulo span {
-    position: absolute;
-    text-align: center;
-    transform-origin: bottom center;
-    @apply md:h-820 w-20 mt-30 h-180
-}
+// #circulo span {
+//     position: absolute;
+//     text-align: center;
+//     transform-origin: bottom center;
+//     @apply md:h-820 w-20 mt-30 h-180
+// }
 
 
+// TITULO CIRCULAR OASIS
 .titulo-oasis:hover{
     -webkit-transform: rotate(360deg);
     transition: 10s ease-in-out;
 }
+
+
+// SLIDER AMBIENTES
+
+#splide-ambientes .splide__track .splide__list .is-visible.is-active .div-ambiente{
+    @apply mt-10;
+    transition: 2s;
+}
+
+#splide-ambientes .splide__track .splide__list .is-visible.is-next .div-ambiente{
+    @apply mt-80;
+    transition: 2s;
+}
+
+#splide-ambientes .splide__track .splide__list .is-visible .div-ambiente{
+    @apply mt-150;
+    transition: 2s;
+}
+
+

@@ -53,9 +53,11 @@ $(document).ready(function () {
           padding: "0",
 
         },
-      }
-    } );
+      },
+    });
     splide_ambientes.mount();
+
+
 
 });
 
