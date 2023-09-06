@@ -44,34 +44,88 @@ $(document).ready(function () {
 
 
 // BORDER OASIS
+// let tamanoScroll = [700,750, 800, 850, 900, 950, 1000, 1050, 1100, 1150, 1200, 1280];
+// let Redondeo = [50, 45, 40, 35, 30, 25, 20, 17, 13, 10, 5, 0];
 
-$(window).scroll(function () {
-  let scroll = $(window).scrollTop();
-  let divWidth, marginLeft;
+// for (let i = 0; i < tamanoScroll.length; i++) {
+//   if (scroll < tamanoScroll[i]) {
+//     $('.div-oasis').css({
+//       'border-top-left-radius': Redondeo[i] + '%',
+//       'border-top-right-radius': Redondeo[i] + '%'
+//     });
+//     break; 
+//   }
+// }
 
-  if (scroll < 1000) {
-    divWidth = '100%';
-    marginLeft = '0px';
-  } else if (scroll >= 1000 && scroll < 1100) {
-    divWidth = `calc(100vw * (2500 / var(--width-base)))`;
-    marginLeft = `calc(100vw * (-295 / var(--width-base)))`;
-  } else if (scroll >= 1100 && scroll < 1200) {
-    divWidth = `calc(100vw * (3000 / var(--width-base)))`;
-    marginLeft = `calc(100vw * (-545 / var(--width-base)))`;
-  } else if (scroll >= 1200) {
-    divWidth = '100%';
-    marginLeft = '0px';
-  }
+// $(window).scroll(function () {
 
-  $('.div-oasis').css({
-    'width': divWidth,
-    'margin-left': marginLeft,
-    'border-top-left-radius': (scroll < 1200) ? '50%' : '0%',
-    'border-top-right-radius': (scroll < 1200) ? '50%' : '0%',
-    'transition': '2s'
+//   let scroll = $(window).scrollTop();
+
+
+//   if (scroll < 1000) {
+//     $('.div-oasis').css({
+//       'width': '100%',
+//       'margin-left': '0px',
+//       'border-top-left-radius': '50%',
+// 'border-top-right-radius': '50%',
+// 'transition':'2s'
+//     });
+//   }
+//   if (scroll >= 1000) {
+//     $('.div-oasis').css({
+//       'width': 'calc(100vw*(500/var(--width-base)))',
+//       'margin-left': 'calc(100vw*(-95/var(--width-base)))',
+//       'transition':'2s'
+//     });
+//   }
+//   if (scroll >= 1100) {
+//     $('.div-oasis').css({
+//       'width': 'calc(100vw*(3000/var(--width-base)))',
+//       'margin-left': 'calc(100vw*(-545/var(--width-base)))',
+//       'transition':'2s'
+//     });
+//   }
+//   if (scroll >= 1200) {
+//     $('.div-oasis').css({
+//       'width': '100%',
+//       'margin-left': '0px',
+//       'border-top-left-radius': '0%',
+// 'border-top-right-radius': '0%',
+// // 'transition':'2s'
+//     });
+//   }
+
+// });
+if ($(window).width() > 768) {
+  $(window).scroll(function () {
+    let scroll = $(window).scrollTop();
+    let divWidth, marginLeft;
+
+    if (scroll < 1000) {
+      divWidth = '100%';
+      marginLeft = '0px';
+    } else if (scroll >= 1000 && scroll < 1100) {
+      divWidth = `calc(100vw * (2500 / var(--width-base)))`;
+      marginLeft = `calc(100vw * (-295 / var(--width-base)))`;
+    } else if (scroll >= 1100 && scroll < 1200) {
+      divWidth = `calc(100vw * (3000 / var(--width-base)))`;
+      marginLeft = `calc(100vw * (-545 / var(--width-base)))`;
+    } else if (scroll >= 1200) {
+      divWidth = '100%';
+      marginLeft = '0px';
+    }
+
+    $('.div-oasis').css({
+      'width': divWidth,
+      'margin-left': marginLeft,
+      'border-top-left-radius': (scroll < 1200) ? '50%' : '0%',
+      'border-top-right-radius': (scroll < 1200) ? '50%' : '0%',
+      'transition': '2s'
+    });
   });
-});
-
+}else{
+  
+}
 // SLIDER AMBIENTES
 
 if ($("#splide-home").length > 0) {

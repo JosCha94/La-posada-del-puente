@@ -77,9 +77,12 @@ get_header();
 				<?php endwhile; ?>
 			<?php endif; ?>
 		</div>
+		<div class="w-full h-250 bg-coffee md:hidden">
+
+		</div>
 	</section>
 	<!-- AMBIENTES -->
-	<section class="bg-coffee sec-ambientes md:pt-0 md:pt-10 pt-250">
+	<section class="bg-coffee sec-ambientes md:pt-0 md:pt-10 md:pt-50 pt-100">
 		<?php if (have_rows('ambientes')) : ?>
 			<?php
 			$mt = 10;
