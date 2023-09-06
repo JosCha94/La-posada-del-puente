@@ -49,14 +49,10 @@
     color: #ffa187 !important;
 }
 
+//CALENDARIO
 .flatpickr-calendar {
-    @apply bg-coffee2 w-full;
-    border: 1px solid #ffa187 !important;
-    box-shadow: initial;
-
-    @screen md {
-        @apply mt-20;
-    }
+    //border: 1px solid #ffa187 !important;
+    //box-shadow: initial;
 
     .flatpickr-months {
 
