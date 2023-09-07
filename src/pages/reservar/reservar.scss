@@ -25,15 +25,12 @@
 
 
         @screen md {
-            @apply text-24 leading-24;
+            @apply text-24 leading-30;
 
         }
     }
 
 }
-
-
-
 
 .style-btn {
     border: 1px solid #ffa187;
@@ -51,8 +48,6 @@
 
 //CALENDARIO
 .flatpickr-calendar {
-    //border: 1px solid #ffa187 !important;
-    //box-shadow: initial;
 
     .flatpickr-months {
 
