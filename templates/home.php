@@ -88,53 +88,7 @@ get_header();
 
 		</div>
 	</section>
-	<!-- AMBIENTES SLIDER ANTIGUO codigo guardado por si acaso -->
-	<!-- <section class="bg-coffee sec-ambientes md:pt-0 md:pt-10 md:pt-50 pt-100">
-		<?php if (have_rows('ambientes')) : ?>
-			<?php
-			$mt = 10;
-			while (have_rows('ambientes')) :
-				the_row(); ?>
-				<p class="mt-10 mt-80 mt-150 mt-220" style="display:none;"></p>
-				<div class="flex justify-end gap-45 div-ambientes splide" id="splide-ambientes">
-					<div class="splide__track">
-						<ul class="splide__list">
-							<?php if (have_rows('ambiente')) : ?>
-								<?php while (have_rows('ambiente')) :
-									the_row(); ?>
-									<li class="splide__slide divi">
-										<?php $imagen = get_sub_field('imagen'); ?>
-										<?php if ($imagen) : ?>
-											<div class="md:w-445 md:h-710 w-185 h-250 rounded-t-220 div-ambiente mt-<?php echo $mt ?>" style="background: url(<?php echo esc_url($imagen['url']); ?>)">
-												<h3>
-													<?php the_sub_field('titulo'); ?>
-												</h3>
-												
-											</div>
-										<?php endif; ?>
-									</li>
-									<?php $mt = $mt + 70 ?>
-								<?php endwhile; ?>
-							<?php else: ?>
-								<?php // No rows found style="background: url(<?php echo esc_url($imagen['url'])
-											?>
-							<?php endif; ?>
-						</ul>
-					</div>
-				</div>
-				<div class="container flex md:mt-15 pb-150 md:flex-row flex-col mt-30 items-center">
-					<div class="md:w-60% w-80%">
-						<h2>
-							<?php the_sub_field('texto'); ?>
-						</h2>
-					</div>
-					<div class="flex justify-end md:items-end md:justify-end md:w-40% w-60% mt-30 justify-center">
-						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 md:ml-120 h-40 mb-10"><?php the_sub_field('texto_boton'); ?></a>
-					</div>
-				</div>
-			<?php endwhile; ?>
-		<?php endif; ?>
-	</section> -->
+	
 
 	<!-- SLIDER NUEVO AMBIENTES -->
 	<section class="slider-ambientes-nuevo">
@@ -207,39 +161,7 @@ get_header();
 
 	</section>
 
-	<?php if (have_rows('ambientes')): ?>
-		<?php
-
-		while (have_rows('ambientes')):
-			the_row(); ?>
-			<div class="section-home-slider bg-coffee w-full h-900 overflow-hidden">
-				<div id="lightbox-carousel" class="tricks-slider">
-					<?php if (have_rows('ambiente')): ?>
-						<?php while (have_rows('ambiente')):
-							the_row(); ?>
-							<div class="tricks-slider_slide">
-								<div class="tricks-slider_wrap relative flex overflow-hidden w-full justify-center">
-									<?php $imagen2 = get_sub_field('imagen'); ?>
-									<?php if ($imagen2): ?>
-										<img loading="lazy" src="<?php echo esc_url($imagen2['url']); ?>" alt=""
-											class="image-10 w-500 h-500 object-cover" />
-										<div class="tricks-slider_flex absolute top-200 left-0 text-white">
-											<p class="tricks-slider_text-2 text-80">
-												<?php the_sub_field('titulo'); ?>
-											</p>
-										</div>
-									<?php endif; ?>
-								</div>
-							</div>
-						<?php endwhile; ?>
-					<?php endif; ?>
-				</div>
-				<div class="progress">
-					<div class="progress_fill"></div>
-				</div>
-			</div>
-		<?php endwhile; ?>
-	<?php endif; ?>
+	
 </main>
 
 <?php
