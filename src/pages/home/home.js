@@ -1,6 +1,8 @@
 import $, { speed } from "jquery";
 import Splide from "@splidejs/splide"
 import { AutoScroll } from "@splidejs/splide-extension-auto-scroll"
+import Flickity from "flickity";
+import flatpickr from "flatpickr";
 
 
 $(document).ready(function () {
@@ -88,31 +90,6 @@ $(window).scroll(function () {
   }
 });
 
-// SLIDER AMBIENTES antiguo, codigo guardado por si acaso
-
-// if ($("#splide-home").length > 0) {
-
-//   const splide_ambientes = new Splide('#splide-ambientes', {
-//     type: "loop",
-//     pagination: false,
-//     perPage: 4,
-//     perMove: 1,
-//     isNavigation: false,
-//     arrows: false,
-//     focus: "left",
-//     gap: "1rem",
-//     speed: 2000,
-//     breakpoints: {
-//       768: {
-//         perPage: 2,
-//         padding: "0",
-
-//       },
-//     },
-//   });
-//   splide_ambientes.mount();
-
-// }
 
 //SLIDER 2
 let mainCarousel = ".tricks-slider";
@@ -121,7 +98,7 @@ let mainCarousel = ".tricks-slider";
     let verticalAmount = 60;
     let rotationAmount = 10;
     let flkty = new Flickity(mainCarousel, {
-      // contain: true,
+      contain: true,
       freeScroll: true,
       percentPosition: true,
       pageDots: false,
