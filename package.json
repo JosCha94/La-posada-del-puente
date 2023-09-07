@@ -29,6 +29,7 @@
     "@splidejs/splide-extension-grid": "^0.4.1",
     "@unocss/reset": "^0.53.3",
     "flatpickr": "^4.6.13",
+    "flickity": "^3.0.0",
     "hamburgers": "^1.2.1",
     "jquery": "^3.7.0"
   },
