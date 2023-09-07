@@ -70,7 +70,7 @@ get_header();
 					the_row(); ?>
 					<img class="absolute md:top-200 top-30 md:w-1400 w-350 titulo-oasis" src="<?= POSADA_URL_DIR ?>/public/image/home/POSADA_TEXTOCIRCULAR.webp" alt="Oasis cercano y secreto">
 
-					<div class="flex flex-col grid-items-center md:pt-60 text-center w-auto h-auto rounded-50% mt-460 relative">
+					<div class="flex flex-col grid-items-center md:pt-60 text-center w-auto h-auto rounded-50% md:mt-400 mt-460 relative">
 						<h3 class="mb-56 md:static absolute top--25"> <?php the_sub_field('titulo'); ?>
 						</h3>
 						<?php $imagen = get_sub_field('imagen'); ?>
