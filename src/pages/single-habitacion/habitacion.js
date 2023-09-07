@@ -46,11 +46,12 @@ if ($("#slide-numeros").length > 0) {
     gap: "5px",
     speed: 2000,
     breakpoints: {
-    //   768: {
-    //     perPage: 2,
-    //     padding: "0",
+      768: {
+        perPage: 4,
+        padding: "0",
+		arrows: false,
 
-    //   },
+      },
     },
   });
   splide_ambientes.mount();

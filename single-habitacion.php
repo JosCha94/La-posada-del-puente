@@ -24,7 +24,7 @@ get_header();
             <?php endwhile; ?>
         <?php endif; ?>
             <!-- ------------------ -->
-    <div class="w-600 absolute top-800 left-630">
+    <div class="md:w-600 w-300 absolute top-800 md:left-630 left-10">
         <?php
         $numeros = get_field('numeros_habitaciones', 22);
         if ($numeros) :
