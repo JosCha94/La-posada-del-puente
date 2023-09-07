@@ -28,7 +28,7 @@ get_header();
                 </section>
                 <section class="flex md:flex-row flex-col-reverse md:h-450 h-auto section-2 mb-50">
                     <div
-                        class="md:w-50% w-full md:flex inherit items-center justify-center md:text-22 text-20 md:px-0 pl-45 pr-120 md:leadging-22 leading-20">
+                        class="md:w-50% w-full md:flex inherit items-center justify-center md:text-25 text-20 md:px-0 pl-45 pr-120">
                         <?php the_sub_field('texto_2'); ?>
                     </div>
                     <div class="md:w-50% w-full md:pl-60 px-45 md:mb-0 mb-50">
@@ -49,7 +49,7 @@ get_header();
                 </section>
                 <section class=" flex items-center justify-center md:py-80 py-40 section-4">
                         <div class="grid justify-items-center text-center ">
-                            <h2 class="md:text-80 text-25 md:leading-80 leading-25 md:mb-75 mb-40">
+                            <h2 class="md:text-80 text-25 md:leading-80 leading-25 md:mb-68 mb-40">
                                 <?php the_sub_field('titulo_parte_inferior'); ?>
                             </h2>
                             <a href="<?php the_sub_field('link_boton'); ?>" class="btn-black"><?php the_sub_field('texto_boton'); ?></a>

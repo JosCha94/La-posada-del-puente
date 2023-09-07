@@ -17,14 +17,14 @@
             @apply leading-13;
 
             @screen md {
-                @apply text-50 leading-25;
+                @apply text-55 leading-25;
             }
 
             em {
                 @apply font-EBGaramond-Italic text-30;
 
                 @screen md {
-                    @apply text-50;
+                    @apply text-65;
                 }
             }
         }
@@ -32,10 +32,10 @@
 
     .section-2 {
         p {
-            @apply font-EBGaramond-Italic font-semibold;
+            @apply font-EBGaramond-Italic font-semibold leading-20;
 
             @screen md {
-                @apply font-600;
+                @apply font-semibold leading-30;
             }
         }
     }
@@ -49,7 +49,7 @@
             @apply font-Helvetica font-thin text-25;
 
             @screen md {
-                @apply text-70;
+                @apply text-70 ;
             }
         }
 

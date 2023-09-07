@@ -15,10 +15,8 @@ get_header();
 								the_row(); ?>
 								<div class="flex justify-start w-full h-auto md:pl-82 ">
 									<?php $imagen1 = get_sub_field('imagen1'); ?>
-									<?php if ($imagen1): ?>
-										<img class="md:w-425 md:h-490 md:rounded-t-220 w-150 h-180"
-											src="<?php echo esc_url($imagen1['url']); ?>"
-											alt="<?php echo esc_attr($imagen1['alt']); ?>" />
+									<?php if ($imagen1) : ?>
+										<img class="md:w-425 md:h-425 w-150 h-150" src="<?php echo esc_url($imagen1['url']); ?>" alt="<?php echo esc_attr($imagen1['alt']); ?>" />
 									<?php endif; ?>
 								</div>
 								<div class="flex justify-end w-full h-auto md:pr-120">
@@ -50,7 +48,7 @@ get_header();
 			</h1>
 		<?php endwhile; ?>
 	</section>
-	<section class="bg-pink2">
+	<section class="bg-pink2 overflow-hidden">
 		<!-- BIENVINIDA -->
 		<?php if (have_rows('bienvenida')): ?>
 			<?php while (have_rows('bienvenida')):
@@ -84,9 +82,8 @@ get_header();
 
 					<div class="flex flex-col grid-items-center md:pt-117 text-center w-900 h-900 rounded-50% mt-400 relative">
 						<?php $imagen = get_sub_field('imagen'); ?>
-						<?php if ($imagen): ?>
-							<img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>"
-								class="rounded-50% md:w-476 md:h-476 md:static mb-48 w-175 h-175 absolute top--80" />
+						<?php if ($imagen) : ?>
+							<img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="rounded-50% md:w-476 md:h-476 md:static mb-48 w-175 h-175 absolute md:top--80 top--75" />
 						<?php endif; ?>
 						<?php the_sub_field('texto'); ?>
 						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3"><?php the_sub_field('texto_boton'); ?></a>
@@ -95,10 +92,13 @@ get_header();
 				<?php endwhile; ?>
 			<?php endif; ?>
 		</div>
+		<div class="w-full h-250 bg-coffee md:hidden">
+
+		</div>
 	</section>
 	<!-- AMBIENTES -->
-	<section class="bg-coffee sec-ambientes md:pt-0 md:pt-10 pt-250">
-		<?php if (have_rows('ambientes')): ?>
+	<section class="bg-coffee sec-ambientes md:pt-0 md:pt-10 md:pt-50 pt-100">
+		<?php if (have_rows('ambientes')) : ?>
 			<?php
 			$mt = 10;
 			while (have_rows('ambientes')):
@@ -150,12 +150,9 @@ get_header();
 	<!-- DESCONEXION -->
 	<section class="bg-coffee2 container md:pt-229 pb-209 text-center text-pink2 h-1200 sec-reserva pt-80">
 
-		<?php if (have_rows('desconexion')): ?>
-			<?php while (have_rows('desconexion')):
-				the_row(); ?>
-				<h2 class="mb-80 md:text-120 text-50 text-pink2">
-					<?php the_sub_field('titulo'); ?>
-					</h1>
+		<?php if (have_rows('desconexion')) : ?>
+			<?php while (have_rows('desconexion')) : the_row(); ?>
+				<h2 class="md:mb-80 mb-40 md:text-120 text-50 text-pink2"><?php the_sub_field('titulo'); ?></h1>
 					<?php the_sub_field('texto'); ?>
 				<?php endwhile; ?>
 				<div class="flex mt-49 gap-20 flex justify-center flex md:flex-row flex-col items-center">

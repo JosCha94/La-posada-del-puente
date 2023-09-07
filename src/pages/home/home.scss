@@ -85,11 +85,11 @@
     }
 
     p {
-        @apply md:text-22 text-14;
+        @apply md:text-22 text-14 md:mt-0 mt-40;
     }
 
     a {
-        @apply mt-34;
+        @apply md:mt-34 mt-44;
     }
 }
 
