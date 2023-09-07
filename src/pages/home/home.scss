@@ -80,10 +80,18 @@
 // }
 
 .div-oasis {
-    h2 {
-        @apply md:text-170 md:ml-0 md:mt-0 text-40 ml--5 mt--5;
+    // h2 {
+    //     @apply md:text-170 md:ml-0 md:mt-0 text-40 ml--5 mt--5;
+    // }
+
+    h3 p{
+        @apply md:text-50 text-22 md:leading-55 leading-35;
+        em{
+        @apply md:text-60 text-28 font-EBGaramond-Italic
     }
 
+    }
+     
     p {
         @apply md:text-22 text-14 md:mt-0 mt-40;
     }
