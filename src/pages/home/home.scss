@@ -167,15 +167,37 @@
     transition: 2s;
 }
 
-//SLIDER CON INCLINACION
-.section-home-slider{
- display:none
-}
+
+//SLIDER AMBIENTES-IMPORTANTE PARA QUE SE MUESTRE
 .flickity-viewport{
-    width:100%;
-    height: 100%
+    @apply w-full p-20;
+    
+    height: calc(100vw*(350/var(--width-base))) !important;
+    
+    @screen md {
+        @apply w-full;
+        height: calc(100vw*(900/var(--width-base))) !important;
+    }
 }
+
 
 .flickity-button {
     display: none;
+}
+
+.tricks-slider{
+    outline: 5px solid white;
+}
+
+
+.slider-texto-inf {
+    div{
+    h2 {
+        @apply md:text-70 text-white md:leading-70 text-26;
+
+        em {
+            @apply font-EBGaramond-Italic md:text-80 text-30;
+        }
+    }
+}
 }
