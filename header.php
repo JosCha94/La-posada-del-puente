@@ -178,13 +178,13 @@ get_header();
             </a>
           <?php endif; ?>
           <a href="<?= home_url() ?>">
-            <p class="titu text-white hidden md:block">
+            <p class="titu text-white hidden md:block ml-306">
               <?php the_sub_field('titulo'); ?>
             </p>
           </a>
           <div class="flex">
             <div class="cw-112 ch-100% text-white flex text-center grid-items-center hidden  ocultar-mov">
-              <a href="<?= home_url() ?>/reservar/" class="btn-reserve btn-reserve2"><?php the_sub_field('texto_boton_reservar'); ?></a>
+              <a href="<?= home_url() ?>/reservar/" class="btn-white2"><?php the_sub_field('texto_boton_reservar'); ?></a>
             </div>
             <div class="cw-112 ch-100% text-white flex text-center grid-items-center px-22  ocultar-mov">
               <p class="language">
