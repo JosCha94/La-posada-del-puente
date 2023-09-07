@@ -21,17 +21,17 @@ get_header();
             <div class="disponibilidad flex md:flex-row flex-col mt-49 gap-20 flex justify-center">
 
                 <input type="datetime-local"
-                    class="arrival-time bg-transparent style-btn md:w-430 w-full md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center"
+                    class="arrival-time bg-transparent style-btn md:w-430 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center"
                     placeholder="Llegada" id="date-input">
                 <input type="datetime-local"
-                    class="go_out-time bg-transparent style-btn md:w-430 w-full md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center"
+                    class="go_out-time bg-transparent style-btn md:w-430 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center"
                     placeholder="Salida" id="date-input">
                 <input type="number" min="1"
-                    class="people bg-transparent style-btn md:w-430 w-full md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center text-white"
+                    class="people bg-transparent style-btn md:w-430 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center text-white"
                     placeholder="Huéspedes">
 
                 <a href="#"
-                    class="btn-pink3 md:w-fit w-full text-center md:py-20 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 flex justify-center">Ver
+                    class="btn-pink3 md:w-fit w-80% md:mx-0 mx-auto text-center md:py-20 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 flex justify-center">Ver
                     Disponibilidad</a>
             </div>
         <?php endif; ?>
