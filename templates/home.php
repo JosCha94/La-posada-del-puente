@@ -13,24 +13,42 @@ get_header();
 						<?php if (have_rows('banner')) : ?>
 							<?php while (have_rows('banner')) :
 								the_row(); ?>
-								<div class="flex justify-start w-full h-auto md:pl-82 ">
-									<?php $imagen1 = get_sub_field('imagen1'); ?>
-									<?php if ($imagen1) : ?>
-										<img class="md:w-425 md:h-425 w-150 h-150" src="<?php echo esc_url($imagen1['url']); ?>" alt="<?php echo esc_attr($imagen1['alt']); ?>" />
-									<?php endif; ?>
-								</div>
-								<div class="flex justify-end w-full h-auto md:pr-120">
-									<?php $imagen2 = get_sub_field('imagen2'); ?>
-									<?php if ($imagen2) : ?>
-										<img class="md:w-425 md:h-490 rounded-t-220 w-150 h-180" src="<?php echo esc_url($imagen2['url']); ?>" alt="<?php echo esc_attr($imagen2['alt']); ?>" />
-									<?php endif; ?>
-								</div>
-								<div class="flex justify-start w-full h-auto md:pl-82">
-									<?php $imagen3 = get_sub_field('imagen3'); ?>
-									<?php if ($imagen3) : ?>
-										<img class="md:w-425 md:h-425 md:rounded-t-220 index-1 w-165 h-165 rounded-50%" src="<?php echo esc_url($imagen3['url']); ?>" alt="<?php echo esc_attr($imagen3['alt']); ?>" />
-									<?php endif; ?>
-								</div>
+								<?php $imagenes = get_sub_field('imagenes'); ?>
+								<?php
+								$index = 0;
+								foreach ($imagenes as $img) : ?>
+									<?php if ($index == 0) : ?>
+										<div class="flex justify-start w-full h-auto md:pl-82 ">
+											<img class="<?php
+														if ($img['tipo_imagen'] == 'Cuadrado') {
+															echo "md:w-425 md:h-425 w-150 h-150";
+														} elseif ($img['tipo_imagen'] == 'Ventana') {
+															echo "md:w-425 md:h-490 rounded-t-220 w-150 h-180";
+														} elseif ($img['tipo_imagen'] == 'Circulo') {
+															echo "md:w-425 md:h-425 md:rounded-t-220 w-165 h-165 rounded-50%";
+														}
+														?>
+									" src="<?= $img['imagen']['url'] ?>" alt="<?= $img['imagen']['name'] ?>" />
+										</div>
+									<?php else : ?>
+										<div class="flex justify-end w-full h-auto md:pr-120">
+											<img class="<?php
+														if ($img['tipo_imagen'] == 'Cuadrado') {
+															echo "md:w-425 md:h-425 w-150 h-150";
+														} elseif ($img['tipo_imagen'] == 'Ventana') {
+															echo "md:w-425 md:h-490 rounded-t-220 w-150 h-180";
+														} elseif ($img['tipo_imagen'] == 'Circulo') {
+															echo "md:w-425 md:h-425 md:rounded-t-220 w-165 h-165 rounded-50%";
+														}
+														?>
+									" src="<?= $img['imagen']['url'] ?>" alt="<?= $img['imagen']['name'] ?>" />
+										</div>
+									<?php endif ?>
+									<?php
+									$index++;
+									$index = ($index >= 2) ? 0 : $index;
+									?>
+								<?php endforeach; ?>
 							<?php endwhile; ?>
 						<?php endif; ?>
 					</div>
@@ -88,42 +106,41 @@ get_header();
 
 		</div>
 	</section>
-	
+
 
 	<!-- SLIDER NUEVO AMBIENTES -->
 	<section class="slider-ambientes-nuevo">
-	<?php if (have_rows('ambientes')): ?>
-		<?php
-		while (have_rows('ambientes')):
-			the_row(); ?>
-			<div class="section-home-slider bg-coffee w-full md:h-900 h-auto overflow-hidden">
-				<div id="lightbox-carousel" class="tricks-slider">
-					<?php if (have_rows('ambiente')): ?>
-						<?php while (have_rows('ambiente')):
-							the_row(); ?>
-							<div class="tricks-slider_slide md:w-520 w-200 h-full">
-								<div class="tricks-slider_wrap relative flex overflow-hidden w-full justify-center">
-									<?php $imagen2 = get_sub_field('imagen'); ?>
-									<?php if ($imagen2): ?>
-										<img loading="lazy" src="<?php echo esc_url($imagen2['url']); ?>" alt=""
-											class="image-10 md:w-445 w-180 md:h-750 h-300 object-cover rounded-t-250" />
-										<div class="tricks-slider_flex absolute w-full h-full text-white flex items-center">
-											<p class="tricks-slider_text-2 md:text-80 text-20 mx-auto">
-												<?php the_sub_field('titulo'); ?>
-											</p>
-										</div>
-									<?php endif; ?>
+		<?php if (have_rows('ambientes')) : ?>
+			<?php
+			while (have_rows('ambientes')) :
+				the_row(); ?>
+				<div class="section-home-slider bg-coffee w-full md:h-900 h-auto overflow-hidden">
+					<div id="lightbox-carousel" class="tricks-slider">
+						<?php if (have_rows('ambiente')) : ?>
+							<?php while (have_rows('ambiente')) :
+								the_row(); ?>
+								<div class="tricks-slider_slide md:w-520 w-200 h-full">
+									<div class="tricks-slider_wrap relative flex overflow-hidden w-full justify-center">
+										<?php $imagen2 = get_sub_field('imagen'); ?>
+										<?php if ($imagen2) : ?>
+											<img loading="lazy" src="<?php echo esc_url($imagen2['url']); ?>" alt="" class="image-10 md:w-445 w-180 md:h-750 h-300 object-cover rounded-t-250" />
+											<div class="tricks-slider_flex absolute w-full h-full text-white flex items-center">
+												<p class="tricks-slider_text-2 md:text-80 text-20 mx-auto">
+													<?php the_sub_field('titulo'); ?>
+												</p>
+											</div>
+										<?php endif; ?>
+									</div>
 								</div>
-							</div>
-						<?php endwhile; ?>
-					<?php endif; ?>
+							<?php endwhile; ?>
+						<?php endif; ?>
+					</div>
+					<div class="progress">
+						<div class="progress_fill"></div>
+					</div>
+
 				</div>
-				<div class="progress">
-					<div class="progress_fill"></div>
-				</div>
-				
-			</div>
-			<div class="slider-texto-inf container flex md:mt-0 mt-0 md:pt-80 pt-50 pb-150 md:flex-row flex-col items-center bg-coffee">
+				<div class="slider-texto-inf container flex md:mt-0 mt-0 md:pt-80 pt-50 pb-150 md:flex-row flex-col items-center bg-coffee">
 					<div class="md:w-60% w-80%">
 						<h2>
 							<?php the_sub_field('texto'); ?>
@@ -133,8 +150,8 @@ get_header();
 						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 md:ml-120 h-40 mb-10"><?php the_sub_field('texto_boton'); ?></a>
 					</div>
 				</div>
-		<?php endwhile; ?>
-	<?php endif; ?>
+			<?php endwhile; ?>
+		<?php endif; ?>
 	</section>
 
 
@@ -161,7 +178,7 @@ get_header();
 
 	</section>
 
-	
+
 </main>
 
 <?php
