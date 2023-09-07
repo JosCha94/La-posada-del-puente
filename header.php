@@ -28,6 +28,7 @@ get_header();
   }
 
   ?>
+  <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
 </head>
 
 <body <?php body_class(); ?> <?php generate_do_microdata('body'); ?>>

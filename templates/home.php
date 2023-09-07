@@ -110,27 +110,27 @@ get_header();
 
 	<!-- SLIDER NUEVO AMBIENTES -->
 	<section class="slider-ambientes-nuevo">
-		<?php if (have_rows('ambientes')) : ?>
-			<?php
-			while (have_rows('ambientes')) :
-				the_row(); ?>
-				<div class="section-home-slider bg-coffee w-full md:h-900 h-auto overflow-hidden">
-					<div id="lightbox-carousel" class="tricks-slider">
-						<?php if (have_rows('ambiente')) : ?>
-							<?php while (have_rows('ambiente')) :
-								the_row(); ?>
-								<div class="tricks-slider_slide md:w-520 w-200 h-full">
-									<div class="tricks-slider_wrap relative flex overflow-hidden w-full justify-center">
-										<?php $imagen2 = get_sub_field('imagen'); ?>
-										<?php if ($imagen2) : ?>
-											<img loading="lazy" src="<?php echo esc_url($imagen2['url']); ?>" alt="" class="image-10 md:w-445 w-180 md:h-750 h-300 object-cover rounded-t-250" />
-											<div class="tricks-slider_flex absolute w-full h-full text-white flex items-center">
-												<p class="tricks-slider_text-2 md:text-80 text-20 mx-auto">
-													<?php the_sub_field('titulo'); ?>
-												</p>
-											</div>
-										<?php endif; ?>
-									</div>
+	<?php if (have_rows('ambientes')): ?>
+		<?php
+		while (have_rows('ambientes')):
+			the_row(); ?>
+			<div class="section-home-slider bg-coffee w-full md:h-900 h-auto overflow-hidden">
+				<div id="lightbox-carousel" class="tricks-slider relative">
+					<?php if (have_rows('ambiente')): ?>
+						<?php while (have_rows('ambiente')):
+							the_row(); ?>
+							<div class="tricks-slider_slide md:mx-20 mx-5 md:w-445 w-200 h-full absolute">
+								<div class="tricks-slider_wrap md:h-710 h-300 relative flex overflow-hidden w-full justify-center">
+									<?php $imagen2 = get_sub_field('imagen'); ?>
+									<?php if ($imagen2): ?>
+										<img loading="lazy" src="<?php echo esc_url($imagen2['url']); ?>" alt=""
+											class="image-10 md:w-445 w-180 md:h-750 h-300 object-cover rounded-t-250" />
+										<div class="tricks-slider_flex absolute w-full h-full text-white flex items-center">
+											<p class="tricks-slider_text-2 md:text-80 text-20 mx-auto">
+												<?php the_sub_field('titulo'); ?>
+											</p>
+										</div>
+									<?php endif; ?>
 								</div>
 							<?php endwhile; ?>
 						<?php endif; ?>
