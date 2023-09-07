@@ -32,3 +32,28 @@ if($("#slide-ambientes").length > 0){
 }
 
 });
+
+if ($("#slide-numeros").length > 0) {
+
+  const splide_ambientes = new Splide('#slide-numeros', {
+    type: "loop",
+    pagination: false,
+    perPage: 8,
+    perMove: 1,
+    isNavigation: false,
+    arrows: true,
+    focus: "center",
+    gap: "5px",
+    speed: 2000,
+    breakpoints: {
+      768: {
+        perPage: 4,
+        padding: "0",
+		arrows: false,
+
+      },
+    },
+  });
+  splide_ambientes.mount();
+
+}

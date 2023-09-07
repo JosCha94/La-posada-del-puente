@@ -140,3 +140,18 @@
 .ambiente {
     @apply w-full h-500
 }
+
+#slide-numeros .splide__arrow--prev{
+    @apply left--10;
+    svg{
+        fill:#FFFFFF;
+    }
+
+}
+
+#slide-numeros .splide__arrow--next{
+    @apply right--10;
+    svg{
+        fill:#FFFFFF
+    }
+}
