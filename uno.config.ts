@@ -123,7 +123,7 @@ export default defineConfig({
       'btn-coffee': 'btn btn-small2 border border-coffee text-coffee hover:text-pink2 hover:bg-coffee hover:border-pink2 font-normal',
       'btn-white2': 'btn btn-small2 border border-white text-white hover:text-pink2 hover:bg-white font-normal',
       'btn-pink2': 'btn btn-small2 border border-pink2 text-pink2 hover:text-white hover:bg-pink2 font-normal',
-      'btn-pink3': 'btn btn-small2 border border-pink2 text-pink2 hover:text-coffee hover:bg-pink2 font-normal focus:text-pink2',
+      'btn-pink3': 'btn btn-small2 border border-pink2 text-pink2 hover:text-coffee2 hover:bg-pink2 font-normal focus:text-pink2',
       'btn-black': 'btn btn-small2 border border-black text-black hover:text-white hover:bg-black font-normal',
 
 
@@ -162,9 +162,9 @@ export default defineConfig({
       gray: '#5A5A5A',
       gray2: '#E2E2E2',
       yellow: '#FFF3DF',
-      pink2: '#ffa187',
-      coffee: '#a65a41',
-      coffee2: '#302622',
+      pink2: '#ffb299',
+      coffee: '#b75a41',
+      coffee2: '#302621',
       black: '#000000',
       white2: '#FFFFFF'
     },
