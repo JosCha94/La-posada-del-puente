@@ -79,8 +79,8 @@ $(window).scroll(function () {
     $('.div-oasis').css({
       'width': divWidth,
       'margin-left': marginLeft,
-      'border-top-left-radius': (scroll < 1200) ? '50%' : '0%',
-      'border-top-right-radius': (scroll < 1200) ? '50%' : '0%',
+      'border-top-left-radius': (scroll < 1280) ? '50%' : '0%',
+      'border-top-right-radius': (scroll < 1280) ? '50%' : '0%',
       'transition': '2s'
     });
   } else {
