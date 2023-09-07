@@ -88,28 +88,95 @@ $(window).scroll(function () {
   }
 });
 
-// SLIDER AMBIENTES
+// SLIDER AMBIENTES antiguo, codigo guardado por si acaso
 
-if ($("#splide-home").length > 0) {
+// if ($("#splide-home").length > 0) {
 
-  const splide_ambientes = new Splide('#splide-ambientes', {
-    type: "loop",
-    pagination: false,
-    perPage: 4,
-    perMove: 1,
-    isNavigation: false,
-    arrows: false,
-    focus: "left",
-    gap: "1rem",
-    speed: 2000,
-    breakpoints: {
-      768: {
-        perPage: 2,
-        padding: "0",
+//   const splide_ambientes = new Splide('#splide-ambientes', {
+//     type: "loop",
+//     pagination: false,
+//     perPage: 4,
+//     perMove: 1,
+//     isNavigation: false,
+//     arrows: false,
+//     focus: "left",
+//     gap: "1rem",
+//     speed: 2000,
+//     breakpoints: {
+//       768: {
+//         perPage: 2,
+//         padding: "0",
 
-      },
-    },
-  });
-  splide_ambientes.mount();
+//       },
+//     },
+//   });
+//   splide_ambientes.mount();
 
-}
+// }
+
+//SLIDER 2
+let mainCarousel = ".tricks-slider";
+    let mainSlides = ".tricks-slider_slide";
+    let parallaxAmount = 49;
+    let verticalAmount = 60;
+    let rotationAmount = 10;
+    let flkty = new Flickity(mainCarousel, {
+      // contain: true,
+      freeScroll: true,
+      percentPosition: true,
+      pageDots: false,
+      cellSelector: mainSlides,
+      cellAlign: "center",
+      wrapAround: true,
+      resize: true,
+      selectedAttraction: 0.01,
+      dragThreshold: 1,
+      freeScrollFriction: 0.05
+    });
+    setInterval(() => { swiper.resize() }, 1);
+    flkty.on("scroll", function (progress) {
+      setImagePositions();
+      $(".progress_fill").css("width", `${progress * 100}%`);
+    });
+    function setImagePositions() {
+      $(mainSlides).each(function (index) {
+        let targetElement = $(this);
+        // Progress Left
+        let elementOffsetLeft =
+          targetElement.offset().left +
+          targetElement.width() -
+          $(mainCarousel).offset().left;
+        let progressLeft =
+          elementOffsetLeft / ($(mainCarousel).width() + targetElement.width());
+        // Progress Center
+        let elementOffsetCenter =
+          targetElement.offset().left +
+          targetElement.width() / 3 -
+          $(mainCarousel).width() / 3;
+        let parentWidth = $(mainCarousel).width() + targetElement.width();
+        let progressCenter = elementOffsetCenter / parentWidth;
+        // Progress Center invert
+        let progressCenterInvert = progressCenter;
+        if (progressCenterInvert < 0) {
+          progressCenterInvert = progressCenterInvert * -1;
+        }
+        // Image Move Distance
+        let imageMoveDistance = parallaxAmount * progressLeft;
+        if (imageMoveDistance > parallaxAmount) {
+          imageMoveDistance = parallaxAmount;
+        } else if (imageMoveDistance < 0) {
+          imageMoveDistance = 0;
+        }
+        targetElement
+          .find(".image")
+          .css("transform", `translateX(-${imageMoveDistance}%)`);
+        targetElement
+          .find(".tricks-slider_wrap")
+          .css(
+            "transform",
+            `translateY(${verticalAmount * progressCenter}%) rotate(${rotationAmount * progressCenter
+            }deg)`
+          );
+      });
+    }
+    setImagePositions();
