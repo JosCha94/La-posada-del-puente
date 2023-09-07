@@ -2,7 +2,6 @@
 //Template name: Home
 get_header();
 ?>
-
 <main>
 	<!-- BANNER -->
 	<section id="splide-home" class="splide relative sec-banner-home text-pink2 ">
@@ -80,14 +79,12 @@ get_header();
 				</div>
 			<?php endwhile; ?>
 		<?php endif; ?>
-
 		<!-- OASIS -->
 		<div class="bg-coffee rounded-t-50% md:mt-100 w-full md:h-1920 flex justify-center mt-50 h-380 div-oasis relative">
 			<?php if (have_rows('oasis')) : ?>
 				<?php while (have_rows('oasis')) :
 					the_row(); ?>
 					<img class="absolute md:top-200 top-30 md:w-1400 w-350 titulo-oasis" src="<?= POSADA_URL_DIR ?>/public/image/home/POSADA_TEXTOCIRCULAR.webp" alt="Oasis cercano y secreto">
-
 					<div class="flex flex-col grid-items-center md:pt-60 text-center w-auto h-auto rounded-50% md:mt-400 mt-460 relative">
 						<h3 class="mb-56 md:static absolute top--25"> <?php the_sub_field('titulo'); ?>
 						</h3>
@@ -97,17 +94,14 @@ get_header();
 						<?php endif; ?>
 						<?php the_sub_field('texto'); ?>
 						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3"><?php the_sub_field('texto_boton'); ?></a>
-
 					</div>
 				<?php endwhile; ?>
 			<?php endif; ?>
 		</div>
 		<div class="w-full h-300 bg-coffee md:hidden">
-
 		</div>
 	</section>
-
-
+	
 	<!-- SLIDER NUEVO AMBIENTES -->
 	<section class="slider-ambientes-nuevo">
 	<?php if (have_rows('ambientes')): ?>
@@ -132,15 +126,16 @@ get_header();
 										</div>
 									<?php endif; ?>
 								</div>
-							<?php endwhile; ?>
-						<?php endif; ?>
-					</div>
-					<div class="progress">
-						<div class="progress_fill"></div>
-					</div>
-
+							</div>
+						<?php endwhile; ?>
+					<?php endif; ?>
 				</div>
-				<div class="slider-texto-inf container flex md:mt-0 mt-0 md:pt-80 pt-50 pb-150 md:flex-row flex-col items-center bg-coffee">
+				<div class="progress">
+					<div class="progress_fill"></div>
+				</div>
+				
+			</div>
+			<div class="slider-texto-inf container flex md:mt-0 mt-0 md:pt-80 pt-50 pb-150 md:flex-row flex-col items-center bg-coffee">
 					<div class="md:w-60% w-80%">
 						<h2>
 							<?php the_sub_field('texto'); ?>
@@ -150,37 +145,27 @@ get_header();
 						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 md:ml-120 h-40 mb-10"><?php the_sub_field('texto_boton'); ?></a>
 					</div>
 				</div>
-			<?php endwhile; ?>
-		<?php endif; ?>
+		<?php endwhile; ?>
+	<?php endif; ?>
 	</section>
-
-
-
 	<!-- DESCONEXION -->
 	<section class="bg-coffee2 container md:pt-229 pb-209 text-center text-pink2 h-1200 sec-reserva pt-80">
-
 		<?php if (have_rows('desconexion')) : ?>
 			<?php while (have_rows('desconexion')) : the_row(); ?>
 				<h2 class="md:mb-80 mb-40 md:text-120 text-50 text-pink2"><?php the_sub_field('titulo'); ?></h1>
 					<?php the_sub_field('texto'); ?>
 				<?php endwhile; ?>
 				<div class="flex mt-49 gap-20 flex justify-center flex md:flex-row flex-col items-center">
-
 					<input type="datetime-local" class="arrival-time bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center" placeholder="Llegada" id="date-input">
 					<input type="datetime-local" class="go_out-time bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center" placeholder="Salida" id="date-input">
 					<input type="number" min="1" class="people bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center text-white" placeholder="Huéspedes">
-
 					<a href="#" class="btn-pink3 md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 justify-center">Ver
 						Disponibilidad</a>
 				</div>
 			<?php endif; ?>
-
-
 	</section>
-
-
+	
 </main>
-
 <?php
 get_footer();
 ?>
