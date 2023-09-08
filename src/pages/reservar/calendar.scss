@@ -1,3 +1,36 @@
+//CALENDARIO
+.flatpickr-calendar {
+
+  .flatpickr-months {
+
+      .flatpickr-next-month svg,
+      .flatpickr-prev-month svg {
+          fill: #ffb299;
+      }
+
+      ;
+
+      .flatpickr-month {
+          color: #ffb299;
+      }
+  }
+}
+
+
+.arrowUp::after,
+.arrowDown::after,
+.flatpickr-day,
+.flatpickr-weekday {
+  color: #ffb299;
+}
+
+.flatpickr-day.today {
+  border-color: #ffb299;
+}
+
+.flatpickr-day.prevMonthDay, .flatpickr-day.nextMonthDay{
+  @apply text-pink2;
+}
 .flatpickr-months .flatpickr-prev-month,
 .flatpickr-months .flatpickr-next-month {
   @apply p-14;
@@ -11,11 +44,11 @@
 
 .flatpickr-calendar {
   @apply p-15 rounded-25 w-220 bg-coffee2 mt-10;
-  border: 1px solid #ffa187;
+  border: 1px solid #ffb299;
   box-shadow: initial;
 
   @screen md {
-    @apply w-380 mt-20 px-50 py-30 rounded-50;
+    @apply w-360 mt-20 px-50 py-30 rounded-50;
   }
 
   .flatpickr-months {
@@ -67,7 +100,7 @@
 
     .flatpickr-prev-month {
       @apply relative p-0 w-20 h-20;
-      background-image: url("https://apros-qa.net.pe/posadadelpuente/wp-content/uploads/2023/09/cal-left-arrow.png");
+      background-image: url("https://apros-qa.net.pe/posadadelpuente/wp-content/uploads/2023/09/POSADA_FLECHA_CALENDARIO_IZQUIERDA.png");
       background-size: 100% 100%;
       background-repeat: no-repeat;
 
@@ -82,7 +115,7 @@
 
     .flatpickr-next-month {
       @apply relative p-10 w-20 h-20;
-      background-image: url("https://apros-qa.net.pe/posadadelpuente/wp-content/uploads/2023/09/cal-right-arrow.png");
+      background-image: url("https://apros-qa.net.pe/posadadelpuente/wp-content/uploads/2023/09/POSADA_FLECHA_CALENDARIO_DERECHA.png");
       background-size: 100% 100%;
       background-repeat: no-repeat;
 
@@ -152,9 +185,13 @@
           }
 
           &.selected {
-            @apply bg-primary text-white;
+            @apply bg-pink2 text-coffee2 border-none;
+            
           }
 
+        }
+        .flatpickr-day:hover{
+          @apply bg-pink2 text-coffee2 border-none;
         }
       }
     }

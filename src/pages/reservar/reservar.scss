@@ -7,14 +7,14 @@
 
 
             @screen md {
-                @apply text-120;
+                @apply text-150;
             }
 
             em {
                 @apply font-EBGaramond-Italic text-50;
 
                 @screen md {
-                    @apply text-140;
+                    @apply text-170;
                 }
             }
         }
@@ -25,7 +25,7 @@
 
 
         @screen md {
-            @apply text-24 leading-30;
+            @apply text-30 leading-30 text-regular;
 
         }
     }
@@ -34,8 +34,8 @@
 
 .style-btn {
     border: 1px solid #ffa187;
-    color: #ffa187 !important;
-    border-color: #ffa187 !important;
+    color: #ffb299 !important;
+    border-color: #ffb299 !important;
     border-top-right-radius: 80px !important;
     border-bottom-right-radius: 80px !important;
     border-top-left-radius: 80px !important;
@@ -43,35 +43,6 @@
 }
 
 .style-btn::placeholder {
-    color: #ffa187 !important;
+    color: #ffb299 !important;
 }
 
-//CALENDARIO
-.flatpickr-calendar {
-
-    .flatpickr-months {
-
-        .flatpickr-next-month svg,
-        .flatpickr-prev-month svg {
-            fill: #ffa187;
-        }
-
-        ;
-
-        .flatpickr-month {
-            color: #ffa187;
-        }
-    }
-}
-
-
-.arrowUp::after,
-.arrowDown::after,
-.flatpickr-day,
-.flatpickr-weekday {
-    color: #ffa187 !important;
-}
-
-.flatpickr-day.today {
-    border-color: #ffa187 !important;
-}

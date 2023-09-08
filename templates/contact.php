@@ -8,7 +8,7 @@ get_header();
 <main>
     <section class="contacto pb-90 md:pt-240 pt-120 md:px-0 px-40 flex items-center justify-center">
 
-        <div class="div-form-reserva border border-pink2 rounded-20 md:p-30 p-25 text-pink2">
+        <div class="div-form-reserva border border-pink2 rounded-20 md:py-30 py-25 md:px-60 px-25 text-pink2">
             <div class="date-today flex justify-end md:mb-80 mb-30 md:mt-30 mt-0 md:text-35 text-14">
                 <?php
                 date_default_timezone_set('America/Mexico_City');

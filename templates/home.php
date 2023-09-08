@@ -149,21 +149,38 @@ get_header();
 	<?php endif; ?>
 	</section>
 	<!-- DESCONEXION -->
-	<section class="bg-coffee2 container md:pt-229 pb-209 text-center text-pink2 h-1200 sec-reserva pt-80">
-		<?php if (have_rows('desconexion')) : ?>
-			<?php while (have_rows('desconexion')) : the_row(); ?>
-				<h2 class="md:mb-80 mb-40 md:text-120 text-50 text-pink2"><?php the_sub_field('titulo'); ?></h1>
-					<?php the_sub_field('texto'); ?>
-				<?php endwhile; ?>
-				<div class="flex mt-49 gap-20 flex justify-center flex md:flex-row flex-col items-center">
-					<input type="datetime-local" class="arrival-time bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center" placeholder="Llegada" id="date-input">
-					<input type="datetime-local" class="go_out-time bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center" placeholder="Salida" id="date-input">
-					<input type="number" min="1" class="people bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center text-white" placeholder="Huéspedes">
-					<a href="#" class="btn-pink3 md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 justify-center">Ver
-						Disponibilidad</a>
-				</div>
-			<?php endif; ?>
-	</section>
+	
+	<section
+        class="reservaciones bg-coffee2 container md:pt-400 pt-130 md:pb-209 pb-90 md:px-180 px-50 text-center text-pink2 md:h-1200 h-auto sec-reserva ">
+
+        <?php if (have_rows('desconexion')): ?>
+            <?php while (have_rows('desconexion')):
+                the_row(); ?>
+                <h1 class="md:mb-80 mb-40 md:text-120 text-50 text-pink2">
+                    <?php the_sub_field('titulo'); ?>
+                </h1>
+                <?php the_sub_field('texto'); ?>
+            <?php endwhile; ?>
+            <div class="disponibilidad flex md:flex-row flex-col mt-49 gap-20 flex justify-center">
+
+                <input type="datetime-local"
+                    class="arrival-time bg-transparent style-btn md:w-430 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center"
+                    placeholder="Llegada" id="date-input">
+                <input type="datetime-local"
+                    class="go_out-time bg-transparent style-btn md:w-430 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center"
+                    placeholder="Salida" id="date-input">
+                <input type="number" min="1"
+                    class="people bg-transparent style-btn md:w-430 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center text-white"
+                    placeholder="Huéspedes">
+
+                <a href="#"
+                    class="btn-pink3 md:w-fit w-80% md:mx-0 mx-auto text-center md:py-20 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 flex justify-center">Ver
+                    Disponibilidad</a>
+            </div>
+        <?php endif; ?>
+
+
+    </section>
 	
 </main>
 <?php
