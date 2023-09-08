@@ -2,7 +2,7 @@
 $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => get_bloginfo('name')]);
 ?>
 <footer
-	class=" md:py-100 py-30 bg-white text-pink2 flex md:px-60 px-30 border border-t-pink2 md:flex-row flex-col relative">
+	class=" md:py-60 py-30 bg-white text-pink2 flex md:px-60 px-30 border border-t-pink2 md:flex-row flex-col relative">
 	<?php if (have_rows('footer', 'option')): ?>
 		<?php while (have_rows('footer', 'option')):
 			the_row(); ?>
@@ -19,14 +19,14 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => ge
 				<?php endif; ?>
 			</div>
 			<div class="w-40% md:static absolute top-107">
-				<div class="md:mb-80 mb-27 leading-30 md:text-22 text-14">
+				<div class="md:mb-135 mb-27 leading-30 md:text-24 text-14">
 					<?php the_sub_field('direccion'); ?>
 				</div>
 				<div class="leading-30">
 					<?php if (have_rows('sitios')): ?>
 						<?php while (have_rows('sitios')):
 							the_row(); ?>
-							<a href="<?php the_sub_field('link'); ?>" class="md:text-27 text-19 text-pink2 font-EBGaramond-Italic hover:font-600 hover:text-pink2"><?php the_sub_field('clase'); ?></a><br>
+							<a href="<?php the_sub_field('link'); ?>" class="md:text-29 text-19 text-pink2 font-EBGaramond-Italic hover:font-600 hover:text-pink2"><?php the_sub_field('clase'); ?></a><br>
 						<?php endwhile; ?>
 					<?php else: ?>
 						<?php // No rows found 
@@ -41,7 +41,7 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => ge
 						<?php while (have_rows('redes')):
 							the_row(); ?>
 							<a href="<?php the_sub_field('link'); ?>" target="_blank"
-								class="w-47 h-47 border border-pink2 rounded-50% text-28 flex items-center justify-center mb-16 hover:border-pink2 hover:bg-pink2 hover:text-white2"><?php the_sub_field('icono'); ?></a>
+								class="md:w-52 h-52 border border-pink2 rounded-50% text-28 flex items-center justify-center mb-16 hover:border-pink2 hover:bg-pink2 hover:text-white2"><?php the_sub_field('icono'); ?></a>
 						<?php endwhile; ?>
 					<?php else: ?>
 						<?php // No rows found 
