@@ -2,7 +2,6 @@
 //Template name: Home
 get_header();
 ?>
-
 <main>
 	<!-- BANNER -->
 	<section id="splide-home" class="splide relative sec-banner-home text-pink2 ">
@@ -13,24 +12,42 @@ get_header();
 						<?php if (have_rows('banner')) : ?>
 							<?php while (have_rows('banner')) :
 								the_row(); ?>
-								<div class="flex justify-start w-full h-auto md:pl-82 ">
-									<?php $imagen1 = get_sub_field('imagen1'); ?>
-									<?php if ($imagen1) : ?>
-										<img class="md:w-425 md:h-425 w-150 h-150" src="<?php echo esc_url($imagen1['url']); ?>" alt="<?php echo esc_attr($imagen1['alt']); ?>" />
-									<?php endif; ?>
-								</div>
-								<div class="flex justify-end w-full h-auto md:pr-120">
-									<?php $imagen2 = get_sub_field('imagen2'); ?>
-									<?php if ($imagen2) : ?>
-										<img class="md:w-425 md:h-490 rounded-t-220 w-150 h-180" src="<?php echo esc_url($imagen2['url']); ?>" alt="<?php echo esc_attr($imagen2['alt']); ?>" />
-									<?php endif; ?>
-								</div>
-								<div class="flex justify-start w-full h-auto md:pl-82">
-									<?php $imagen3 = get_sub_field('imagen3'); ?>
-									<?php if ($imagen3) : ?>
-										<img class="md:w-425 md:h-425 md:rounded-t-220 index-1 w-165 h-165 rounded-50%" src="<?php echo esc_url($imagen3['url']); ?>" alt="<?php echo esc_attr($imagen3['alt']); ?>" />
-									<?php endif; ?>
-								</div>
+								<?php $imagenes = get_sub_field('imagenes'); ?>
+								<?php
+								$index = 0;
+								foreach ($imagenes as $img) : ?>
+									<?php if ($index == 0) : ?>
+										<div class="flex justify-start w-full h-auto md:pl-82 ">
+											<img class="<?php
+														if ($img['tipo_imagen'] == 'Cuadrado') {
+															echo "md:w-425 md:h-425 w-150 h-150";
+														} elseif ($img['tipo_imagen'] == 'Ventana') {
+															echo "md:w-425 md:h-490 rounded-t-220 w-150 h-180";
+														} elseif ($img['tipo_imagen'] == 'Circulo') {
+															echo "md:w-425 md:h-425 md:rounded-t-220 w-165 h-165 rounded-50%";
+														}
+														?>
+									" src="<?= $img['imagen']['url'] ?>" alt="<?= $img['imagen']['name'] ?>" />
+										</div>
+									<?php else : ?>
+										<div class="flex justify-end w-full h-auto md:pr-120">
+											<img class="<?php
+														if ($img['tipo_imagen'] == 'Cuadrado') {
+															echo "md:w-425 md:h-425 w-150 h-150";
+														} elseif ($img['tipo_imagen'] == 'Ventana') {
+															echo "md:w-425 md:h-490 rounded-t-220 w-150 h-180";
+														} elseif ($img['tipo_imagen'] == 'Circulo') {
+															echo "md:w-425 md:h-425 md:rounded-t-220 w-165 h-165 rounded-50%";
+														}
+														?>
+									" src="<?= $img['imagen']['url'] ?>" alt="<?= $img['imagen']['name'] ?>" />
+										</div>
+									<?php endif ?>
+									<?php
+									$index++;
+									$index = ($index >= 2) ? 0 : $index;
+									?>
+								<?php endforeach; ?>
 							<?php endwhile; ?>
 						<?php endif; ?>
 					</div>
@@ -62,14 +79,12 @@ get_header();
 				</div>
 			<?php endwhile; ?>
 		<?php endif; ?>
-
 		<!-- OASIS -->
 		<div class="bg-coffee rounded-t-50% md:mt-100 w-full md:h-1920 flex justify-center mt-50 h-380 div-oasis relative">
 			<?php if (have_rows('oasis')) : ?>
 				<?php while (have_rows('oasis')) :
 					the_row(); ?>
 					<img class="absolute md:top-200 top-30 md:w-1400 w-350 titulo-oasis" src="<?= POSADA_URL_DIR ?>/public/image/home/POSADA_TEXTOCIRCULAR.webp" alt="Oasis cercano y secreto">
-
 					<div class="flex flex-col grid-items-center md:pt-60 text-center w-auto h-auto rounded-50% md:mt-400 mt-460 relative">
 						<h3 class="mb-56 md:static absolute top--25"> <?php the_sub_field('titulo'); ?>
 						</h3>
@@ -79,17 +94,14 @@ get_header();
 						<?php endif; ?>
 						<?php the_sub_field('texto'); ?>
 						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3"><?php the_sub_field('texto_boton'); ?></a>
-
 					</div>
 				<?php endwhile; ?>
 			<?php endif; ?>
 		</div>
 		<div class="w-full h-300 bg-coffee md:hidden">
-
 		</div>
 	</section>
 	
-
 	<!-- SLIDER NUEVO AMBIENTES -->
 	<section class="slider-ambientes-nuevo">
 	<?php if (have_rows('ambientes')): ?>
@@ -136,34 +148,24 @@ get_header();
 		<?php endwhile; ?>
 	<?php endif; ?>
 	</section>
-
-
-
 	<!-- DESCONEXION -->
 	<section class="bg-coffee2 container md:pt-229 pb-209 text-center text-pink2 h-1200 sec-reserva pt-80">
-
 		<?php if (have_rows('desconexion')) : ?>
 			<?php while (have_rows('desconexion')) : the_row(); ?>
 				<h2 class="md:mb-80 mb-40 md:text-120 text-50 text-pink2"><?php the_sub_field('titulo'); ?></h1>
 					<?php the_sub_field('texto'); ?>
 				<?php endwhile; ?>
 				<div class="flex mt-49 gap-20 flex justify-center flex md:flex-row flex-col items-center">
-
 					<input type="datetime-local" class="arrival-time bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center" placeholder="Llegada" id="date-input">
 					<input type="datetime-local" class="go_out-time bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center" placeholder="Salida" id="date-input">
 					<input type="number" min="1" class="people bg-transparent style-btn md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 text-center text-white" placeholder="Huéspedes">
-
 					<a href="#" class="btn-pink3 md:w-430 w-230 md:py-18 py-9 md:px-114 px-74 font-EBGaramond-Italic md:text-28 text-18 justify-center">Ver
 						Disponibilidad</a>
 				</div>
 			<?php endif; ?>
-
-
 	</section>
-
 	
 </main>
-
 <?php
 get_footer();
 ?>

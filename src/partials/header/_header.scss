@@ -21,10 +21,12 @@ header a {
   @apply text-20 gap-10;
 }
 
+
 .language__link:hover,
-.language__link.is-active{
-  @apply font-EBGaramond-Italic text-22;
+.language__link:focus{
+  @apply font-EBGaramond-Italic text-22 text-white;
 }
+
 
 .btn-reserve{
   @apply px-40 border 1px text-20 leading-20 py-13 border-1 text-pink2 border-pink2 rounded-full hover:text-white hover:bg-pink2 ;
@@ -139,3 +141,11 @@ header a {
 }
 
 
+.p-30{
+  padding-top:calc(100vw * (30 / var(--width-base)));
+  padding-bottom:calc(100vw * (30 / var(--width-base)));
+}
+.p-60{
+  padding-top:calc(100vw * (60 / var(--width-base)));
+  padding-bottom:calc(100vw * (60 / var(--width-base)));
+}

@@ -35,13 +35,13 @@ $(document).ready(function () {
 
 
   // TEXTO CIRCULAR
-  let circulo = $("#circulo");
-  let carray = circulo.text().split('');
-  circulo.empty();
+//   let circulo = $("#circulo");
+//   let carray = circulo.text().split('');
+//   circulo.empty();
 
-  for (let i = 0; i < carray.length; i++) {
-    circulo.append('<span style="transform: rotate(' + ((i + 1) * 7) + 'deg)">' + carray[i] + '</span>');
-  }
+//   for (let i = 0; i < carray.length; i++) {
+//     circulo.append('<span style="transform: rotate(' + ((i + 1) * 7) + 'deg)">' + carray[i] + '</span>');
+//   }
 });
 
 
@@ -88,6 +88,12 @@ $(window).scroll(function () {
   } else {
 
   }
+  // if (scroll < 750) {
+  //   $('.titulo-oasi').css({
+  //     '-webkit-transform': 'rotate(360deg)',
+  //     'transition': '10s ease-in-out'
+  //   });
+  // }
 });
 
 

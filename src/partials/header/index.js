@@ -24,8 +24,14 @@ $(document).ready(function () {
       let scroll = $(window).scrollTop();
       if(scroll > 80){
         header.removeClass('bg-trans')
+        $('header .div-head').removeClass('p-60')
+        $('header .div-head').addClass('py-30')
+
       }else {
         header.addClass('bg-trans')
+        $('header .div-head').removeClass('p-30')
+        $('header .div-head').addClass('p-60')
+
       }
 
     }

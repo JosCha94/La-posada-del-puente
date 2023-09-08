@@ -34,7 +34,7 @@ get_header();
 <body <?php body_class(); ?> <?php generate_do_microdata('body'); ?>>
 
   <header class="page-header bg-trans">
-    <div class="md:px-60 px-30 py-30 flex justify-between items-center  ">
+    <div class="md:px-60 px-30 p-60 flex justify-between items-center  div-head">
 
       <!-- <?php if ($logo) : ?>
         <a href="<?= esc_url(home_url('/')) ?>">
@@ -167,7 +167,7 @@ get_header();
   // 
   ?>
   <div id="slidemenu" class="bg-pink2 w-100% h-100%">
-    <div class="md:px-60 px-30 flex justify-between items-start md:mt-45 mt-30">
+    <div class="md:px-60 px-30 flex justify-between items-start md:mt-60 mt-30">
 
       <?php if (have_rows('header', 'option')) : ?>
         <?php while (have_rows('header', 'option')) : the_row(); ?>
