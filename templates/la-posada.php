@@ -9,7 +9,7 @@ get_header();
         <?php if (have_rows('bienvenida')): ?>
             <?php while (have_rows('bienvenida')):
                 the_row(); ?>
-                <section class="w-full md:pt-500 pt-120 md:pb-220 pb-70 text-center sec-bienvenida md:px-0 px-50">
+                <section class="w-full md:pt-500 pt-120 md:pb-350 pb-70 text-center sec-bienvenida md:px-0 px-50">
                     <h1 class=" md:text-140 text-45 leading-45">
                         <?php the_sub_field('titulo'); ?>
                     </h1>
@@ -22,13 +22,13 @@ get_header();
                                 class="h-full w-full" />
                         <?php endif; ?>
                     </div>
-                    <div class="md:w-50% w-full md:pl-50 md:mt-20 mt-0 pl-45 md:pr-0 pr-60 md:text-50 text-25">
+                    <div class="md:w-34% w-full md:pl-50 md:mt-0 mt-0 pl-45 md:pr-0 pr-80 md:text-50 text-25">
                         <?php the_sub_field('texto_1'); ?>
                     </div>
                 </section>
                 <section class="flex md:flex-row flex-col-reverse md:h-450 h-auto section-2 mb-50">
                     <div
-                        class="md:w-50% w-full md:flex inherit items-center justify-center md:text-25 text-20 md:px-0 pl-45 pr-120">
+                        class="md:w-50% w-full md:flex inherit items-center justify-center md:text-30 text-20 md:px-0 pl-45 pr-120">
                         <?php the_sub_field('texto_2'); ?>
                     </div>
                     <div class="md:w-50% w-full md:pl-60 px-45 md:mb-0 mb-50">
@@ -39,11 +39,11 @@ get_header();
                         <?php endif; ?>
                     </div>
                 </section>
-                <section class="flex md:flex-row flex-col h-auto section-3 md:mb-80 mb-0 md:px-0 px-45">
-                    <div class="md:w-50% w-full flex items-center justify-center md:text-22 md:leading-30 text-16 leading-16">
+                <section class="flex md:flex-row flex-col justify-center h-auto section-3 md:mb-80 mb-0 md:px-300 px-45 gap-x-60">
+                    <div class="md:w-530 w-full flex items-center justify-center md:text-26 md:leading-30 text-16 leading-16">
                         <?php the_sub_field('texto_3'); ?>
                     </div>
-                    <div class="md:w-50% w-full md:pl-50 px-0 md:pt-0 pt-35 md:text-22 md:leading-30 text-16 leading-16">
+                    <div class="md:w-580 w-full md:pl-50 px-0 md:pt-0 pt-35 md:text-26 md:leading-30 text-16 leading-16">
                         <?php the_sub_field('texto_4'); ?>
                     </div>
                 </section>
