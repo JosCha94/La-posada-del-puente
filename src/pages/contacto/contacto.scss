@@ -27,11 +27,12 @@
         }
         
         p{
-          @apply text-12 md:text-35 overflow-hidden;
+          @apply text-12 md:text-35;
         }
 
+        //estilos para validaciones, texto rojo
         .wpcf7-not-valid-tip{
-          @apply md: text-8 text-helvetica block pt-0;
+          @apply text-8 text-helvetica  pt-0 text-right;
           border-top: none;
           @screen md {
             @apply text-20;
@@ -39,7 +40,27 @@
           }
         }
         
-
+      }
+      .informacion-sobre{
+        @apply h-auto w-full;
+        p{
+          input{
+            @apply pt-0;
+            @screen md {
+              @apply w-full pt-15;
+              border-top: 1px solid #ffb299;
+            }
+          }
+        }
+        .wpcf7-form-control-wrap{
+          @apply relative;
+          .wpcf7-not-valid-tip{
+            @apply top-15 right-0;
+            @screen md {
+              @apply absolute top-45 right-0;
+            }
+          }
+        }
       }
 
       .accept-form {
@@ -76,8 +97,9 @@
   
             }
           }
+          //hover ley de proteccion de datos
           a:hover{
-            @apply text-coffee2 font-regular;
+            @apply text-pink2 font-bold;
           }
           
         }
