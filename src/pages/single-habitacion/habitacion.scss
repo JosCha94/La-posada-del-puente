@@ -117,14 +117,13 @@
     height: 100lh;
     background-color: rgba(0, 0, 0, 0.5);
 
-    img {
-        @apply w-90%;
+    // .plano {
+    //     @apply w-90%;
 
-        @screen md {
-
-            @apply w-80%;
-        }
-    }
+    //     @screen md {
+    //         @apply w-80% ;
+    //     }
+    // }
 }
 
 

@@ -23,33 +23,33 @@ get_header();
                 <?php endif; ?>
             <?php endwhile; ?>
         <?php endif; ?>
-            <!-- ------------------ -->
-    <div class="md:w-600 w-300 absolute top-800 md:left-630 left-10">
-        <?php
-        $numeros = get_field('numeros_habitaciones', 22);
-        if ($numeros) :
-        ?>
+        <!-- ------------------ -->
+        <div class="md:w-600 w-300 absolute top-800 md:left-630 left-10">
+            <?php
+            $numeros = get_field('numeros_habitaciones', 22);
+            if ($numeros) :
+            ?>
 
-            <div id="slide-numeros" class="splide">
-                <div class="splide__track">
-                    <ul class="splide__list">
-                        <?php foreach ($numeros as $numero) : ?>
-                            <?php
-                            $url = $numero['url_habitacion'];
-                            $num = $numero['numero_habitacion'];
-                            ?>
-                            <li class="splide__slide">
-                                <a class="text-white2" href="<?= esc_url($url) ?>">
-                                    <p><?= esc_html($num) ?></p>
-                                </a>
-                            </li>
-                        <?php endforeach; ?>
-                    </ul>
+                <div id="slide-numeros" class="splide">
+                    <div class="splide__track">
+                        <ul class="splide__list">
+                            <?php foreach ($numeros as $numero) : ?>
+                                <?php
+                                $url = $numero['url_habitacion'];
+                                $num = $numero['numero_habitacion'];
+                                ?>
+                                <li class="splide__slide">
+                                    <a class="text-white2" href="<?= esc_url($url) ?>">
+                                        <p><?= esc_html($num) ?></p>
+                                    </a>
+                                </li>
+                            <?php endforeach; ?>
+                        </ul>
+                    </div>
                 </div>
-            </div>
-        <?php endif; ?>
-    </div>
-    <!-- ----------------- -->
+            <?php endif; ?>
+        </div>
+        <!-- ----------------- -->
 
     </section>
 
@@ -73,7 +73,7 @@ get_header();
                         <div class="relative md:mb-150 mb-50">
                             <?php $imagen_plano = get_sub_field('imagen_plano'); ?>
                             <?php if ($imagen_plano) : ?>
-                                <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="w-full map map-pointer"/>
+                                <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="w-full map map-pointer" />
 
                             <?php endif; ?>
                         </div>
@@ -100,16 +100,14 @@ get_header();
         <?php endwhile; ?>
     <?php endif; ?>
 
-    <div class="plano-full absolute w-full flex items-start justify-start md:pl-300 pl-45 md:pt-150 pt-250">
+    <div class="plano-full absolute w-full flex items-start justify-start md:pl-300 pl-0 md:pt-60 pt-250">
         <?php if ($imagen_plano) : ?>
-            <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="" />
+            <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="rounded-20 plano md:w-75% w-full" />
         <?php endif; ?>
 
-        <a href="#" onclick="return false" class="absolute md:w-88 w-30 md:h-88 h-50 rounded-50% btn-white2 flex items-center justify-center btn-close-modal md:top-150 top-200 md:left-1600 left-300"><svg width="29" height="21" viewBox="0 0 29 21" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path class="top" d="M26.7588 8.75H2.25879C1.2923 8.75 0.508789 9.53351 0.508789 10.5C0.508789 11.4665 1.2923 12.25 2.25879 12.25H26.7588C27.7253 12.25 28.5088 11.4665 28.5088 10.5C28.5088 9.53351 27.7253 8.75 26.7588 8.75Z" fill="#FFFFFF"></path>
-                <path class="middle" d="M2.25879 4.08301H26.7588C27.7253 4.08301 28.5088 3.2995 28.5088 2.33301C28.5088 1.36652 27.7253 0.583008 26.7588 0.583008H2.25879C1.2923 0.583008 0.508789 1.36652 0.508789 2.33301C0.508789 3.2995 1.2923 4.08301 2.25879 4.08301Z" fill="#FFFFFF"></path>
-                <path class="bottom" d="M26.7588 16.916H2.25879C1.2923 16.916 0.508789 17.6995 0.508789 18.666C0.508789 19.6325 1.2923 20.416 2.25879 20.416H26.7588C27.7253 20.416 28.5088 19.6325 28.5088 18.666C28.5088 17.6995 27.7253 16.916 26.7588 16.916Z" fill="#FFFFFF"></path>
-            </svg></a>
+        <a href="#" onclick="return false">
+            <img src="<?= POSADA_URL_DIR ?>/public/image/habitacion/ZOOM_CERRAR.webp" alt="Logo" class="w-88 btn-close-modal absolute md:top-150 top-600 md:left-1600 left-150">
+        </a>
     </div>
     <section class="sec3-habi md:mx-30 md:mt-100 md:mb-50 mt-50 mx-0">
         <div id="slide-ambientes" class="splide">

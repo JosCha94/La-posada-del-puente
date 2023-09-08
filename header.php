@@ -71,7 +71,7 @@ get_header();
                     break;
                   case 'white':
                     echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_ISO_4.webp" alt="Logo" class="w-62 h-62 hidden md:block">';
-                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_3.webp" alt="Logo" class="w-170 block md:hidden">';
+                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_4.webp" alt="Logo" class="w-170 block md:hidden">';
 
                     break;
                   default:
@@ -167,7 +167,7 @@ get_header();
   // 
   ?>
   <div id="slidemenu" class="bg-pink2 w-100% h-100%">
-    <div class="md:px-60 px-30 flex justify-between items-start md:mt-60 mt-30">
+    <div class="md:px-60 px-30 flex justify-between items-start md:mt-70 mt-30">
 
       <?php if (have_rows('header', 'option')) : ?>
         <?php while (have_rows('header', 'option')) : the_row(); ?>
@@ -176,7 +176,7 @@ get_header();
             <div class="w-360">
             <a href="<?= esc_url(home_url('/')) ?>">
               <img src="<?= POSADA_URL_DIR ?>/public/image/header/POSADA_ISO_4.webp" alt="Logo" class="w-62 h-62 hidden md:block md:mt--3">
-              <img src="<?= POSADA_URL_DIR ?>/public/image/header/POSADA_LOGO_3.webp" alt="Logo" class="w-170 block md:hidden">
+              <img src="<?= POSADA_URL_DIR ?>/public/image/header/POSADA_LOGO_4.webp" alt="Logo" class="w-170 block md:hidden">
             </a>
             </div>
           <?php endif; ?>
