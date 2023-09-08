@@ -70,7 +70,7 @@ get_header();
 
                     break;
                   case 'white':
-                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_ISO_3.webp" alt="Logo" class="w-62 h-62 hidden md:block">';
+                    echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_ISO_4.webp" alt="Logo" class="w-62 h-62 hidden md:block">';
                     echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_3.webp" alt="Logo" class="w-170 block md:hidden">';
 
                     break;
@@ -91,7 +91,7 @@ get_header();
                 break;
               case 'white':
                 // echo '<p class="titu text-white hidden md:block">';
-                echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_12.webp" alt="Logo" class="w-240 hidden md:block">';
+                echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_13.webp" alt="Logo" class="w-240 hidden md:block">';
                 break;
               default:
                 // echo '<p class="titu text-pink2 hidden md:block">';
@@ -173,16 +173,21 @@ get_header();
         <?php while (have_rows('header', 'option')) : the_row(); ?>
           <?php $logo = get_sub_field('logo'); ?>
           <?php if ($logo) : ?>
+            <div class="w-360">
             <a href="<?= esc_url(home_url('/')) ?>">
-              <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-menu-open.webp" alt="Logo" class="w-62 h-62 hidden md:block md:mt--3">
+              <img src="<?= POSADA_URL_DIR ?>/public/image/header/POSADA_ISO_4.webp" alt="Logo" class="w-62 h-62 hidden md:block md:mt--3">
               <img src="<?= POSADA_URL_DIR ?>/public/image/header/POSADA_LOGO_3.webp" alt="Logo" class="w-170 block md:hidden">
             </a>
+            </div>
           <?php endif; ?>
+          
           <a href="<?= home_url() ?>">
-            <p class="titu text-white hidden md:block ml-306">
+          <img src="<?= POSADA_URL_DIR ?>/public/image/header/POSADA_LOGO_13.webp" alt="Logo" class="w-240 hidden md:block ">
+            <!-- <p class="titu text-white hidden md:block ml-306">
               <?php the_sub_field('titulo'); ?>
-            </p>
+            </p> -->
           </a>
+
           <div class="flex">
             <div class="cw-112 ch-100% text-white flex text-center grid-items-center hidden  ocultar-mov">
               <a href="<?= home_url() ?>/reservar/" class="btn-white2"><?php the_sub_field('texto_boton_reservar'); ?></a>

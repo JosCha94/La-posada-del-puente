@@ -45,7 +45,7 @@ $(document).ready(function () {
 });
 
 
-// BORDER OASIS
+// BORDER OASIS cambio bordes
 // let tamanoScroll = [700,750, 800, 850, 900, 950, 1000, 1050, 1100, 1150, 1200, 1280];
 // let Redondeo = [50, 45, 40, 35, 30, 25, 20, 17, 13, 10, 5, 0];
 
@@ -59,12 +59,7 @@ $(document).ready(function () {
 //   }
 // }
 
-window.onscroll = function() {
-  var theta = document.documentElement.scrollTop / 20 % Math.PI;
-
-document.getElementById('js-logo').style.transform ='rotate(' + theta + 'rad)';
-}
-
+// BORDER OASIS
 $(window).scroll(function () {
   let scroll = $(window).scrollTop();
   let divWidth, marginLeft;
@@ -93,12 +88,13 @@ $(window).scroll(function () {
   } else {
 
   }
-  // if (scroll < 750) {
-  //   $('.titulo-oasi').css({
-  //     '-webkit-transform': 'rotate(360deg)',
-  //     'transition': '10s ease-in-out'
-  //   });
-  // }
+});
+
+// ROTAR CIRCULO OASIS
+
+$(window).scroll(function() {
+  var theta = $(document).scrollTop() / 20 % Math.PI;
+  $('#js-logo').css('transform', 'rotate(' + theta + 'rad)');
 });
 
 

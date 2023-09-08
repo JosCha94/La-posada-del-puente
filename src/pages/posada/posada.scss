@@ -32,10 +32,10 @@
 
     .section-2 {
         p {
-            @apply font-EBGaramond-Italic font-regular leading-20 pl-0;
+            @apply font-EBGaramond-Italic font-500 leading-20 pl-0;
 
             @screen md {
-                @apply font-regular leading-30 pl-230;
+                @apply font-500 leading-30 pl-230;
             }
         }
     }

@@ -1,6 +1,6 @@
 import $ from "jquery";
 import Splide from "@splidejs/splide"
-$('.btn-map').click( function() {
+$('.map').click( function() {
     $('.plano-full').css('display', 'block')
 })
 

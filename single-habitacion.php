@@ -73,9 +73,9 @@ get_header();
                         <div class="relative md:mb-150 mb-50">
                             <?php $imagen_plano = get_sub_field('imagen_plano'); ?>
                             <?php if ($imagen_plano) : ?>
-                                <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="w-full" />
+                                <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="w-full map map-pointer"/>
+
                             <?php endif; ?>
-                            <a href="#" onclick="return false" class="absolute rounded-50% border flex items-center justify-center btn-map border-coffee text-coffee md:w-60 w-40 md:h-60 h-40 md:bottom-40 bottom-20 md:right-40 right-20 z-950">+</a>
                         </div>
                         <div class="detalles-caracteristicas">
                             <h3 class="uppercase font-bold md:text-25 text-15 md:mb-20 mb-10">

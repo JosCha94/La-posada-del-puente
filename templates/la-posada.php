@@ -9,7 +9,7 @@ get_header();
         <?php if (have_rows('bienvenida')): ?>
             <?php while (have_rows('bienvenida')):
                 the_row(); ?>
-                <section class="w-full md:pt-500 pt-120 md:pb-350 pb-70 text-center sec-bienvenida md:px-0 px-50">
+                <section class="w-full md:pt-500 pt-120 md:pb-350 pb-70 text-center sec-bienvenida md:px-0 px-50 md:pb-220 pb-70">
                     <h1 class=" md:text-140 text-45 leading-45">
                         <?php the_sub_field('titulo'); ?>
                     </h1>
@@ -22,7 +22,7 @@ get_header();
                                 class="h-full w-full" />
                         <?php endif; ?>
                     </div>
-                    <div class="md:w-34% w-full md:pl-50 md:mt-0 mt-0 pl-45 md:pr-0 pr-80 md:text-50 text-25">
+                    <div class="md:w-50% w-full md:pl-50 md:mt-0 mt-0 pl-45 md:pr-0 pr-80 md:text-50 text-25">
                         <?php the_sub_field('texto_1'); ?>
                     </div>
                 </section>
