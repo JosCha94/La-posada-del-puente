@@ -1,28 +1,42 @@
 .contacto {
-
+  
   .div-form-reserva {
-
+    @apply  md:w-55% w-full;
     .wpcf7 form {
       .ipt-form {
-        
-        @apply md: mb-30 mb-0;
-        border-bottom: 1.5px solid #ffa187;
+        @apply mb-0 h-auto ;
+        border-bottom: 1.5px solid #ffb299;
+        @screen md {
+          @apply mb-20 h-55 mt-5;
+          border-bottom: 1.5px solid #ffb299;
+
+        }
 
         input {
-          @apply color-pink2 text-35 w-550;
-          background: transparent;
+          @apply w-full pt-0 pb-0 text-12 bg-white border-none text-pink2;
           outline: none;
-          border: none;
+            border: none;
+            border-top: 1.5px solid #ffb299;
           
-          @media (max-width:767px) {
-            @apply w-full pt-0 pb-0 text-12;
-            border-top: 1.5px solid #ffa187;
-
+          @screen md {
+            @apply color-pink2 text-35 w-400 pt-0 pb-0;
+            background: transparent;
+            outline: none;
+            border: none;
           }
         }
         
         p{
-          @apply text-12 md:text-35;
+          @apply text-12 md:text-35 overflow-hidden;
+        }
+
+        .wpcf7-not-valid-tip{
+          @apply md: text-8 text-helvetica block pt-0;
+          border-top: none;
+          @screen md {
+            @apply text-20;
+            border-top: none;
+          }
         }
         
 
@@ -41,10 +55,10 @@
           input[type="checkbox"] {
             @apply appearance-none h-10 w-10;
             border-radius: 50%;
-            border: 1px solid #ffa187;
+            border: 1px solid #ffb299;
 
             @screen md {
-              @apply h-30 w-30;
+              @apply h-20 w-20;
             }
           }
 
@@ -62,13 +76,16 @@
   
             }
           }
-
+          a:hover{
+            @apply text-coffee2 font-regular;
+          }
           
         }
+        
       }
 
       input[type="submit"] {
-        @apply btn-pink2 bg-transparent;
+        @apply btn-pink2 bg-transparent uppercase;
       }
 
       .wpcf7-response-output {

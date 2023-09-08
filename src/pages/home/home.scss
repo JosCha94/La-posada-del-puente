@@ -151,20 +151,6 @@
 
 // SLIDER AMBIENTES
 
-#splide-ambientes .splide__track .splide__list .is-visible.is-active .div-ambiente {
-    @apply mt-10;
-    transition: 2s;
-}
-
-#splide-ambientes .splide__track .splide__list .is-visible.is-next .div-ambiente {
-    @apply mt-80;
-    transition: 2s;
-}
-
-#splide-ambientes .splide__track .splide__list .is-visible .div-ambiente {
-    @apply mt-150;
-    transition: 2s;
-}
 
 
 //SLIDER AMBIENTES-IMPORTANTE PARA QUE SE MUESTRE
@@ -199,4 +185,9 @@
         }
     }
 }
+}
+
+//CALENDARIO
+.flatpickr-calendar.arrowTop:before, .flatpickr-calendar.arrowTop:after{
+    border:none;
 }
