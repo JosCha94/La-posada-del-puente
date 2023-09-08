@@ -110,7 +110,7 @@
 }
 
 .plano-full {
-    position: fixed;
+    // position: fixed;
     display: none;
     z-index: 990;
     top: 0;
@@ -158,3 +158,13 @@
 .map-pointer{
     cursor: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAAAtCAYAAAA6GuKaAAAD2UlEQVRYhd2ZeaiNaRzHP/dYLtlJlmxhupYwlEbW0DTZhUgia2GoIeEfylKElOWSTEOIa4vIJCn78gdlF64sYYbMjN3Y9Zy+j16v95zzvue87nn51ts995xn+ZznPMvv931yDkzvQQiqD+QBPwAVgFzgvZp9CfwFFAKn9X/a6jx/D8UzqN8a6AXUBkoBj4F/gSfAP8BboDRQHmgBdATGA/8JfpvKBlY60P2BvkA54CpQABwFnvuo2xBoD/wE9AbuAPOAu0EAgkCb0ZqtkVsHrAnSkVSoZ62m0m/AZuAYMM1vIzGf5WZqRE+YaeUDuAbQKkWZa8CvwHCth1MamFCgdwLdgW7AfD+NAm2ByT7LFmq6mYHYBQxNVSHZ9MgBDmu+tfEJYPVCizKI8oEjwG7tQMvTgT4EXADGBezc6kMadc5pkZ4EXgGrvQolgjbz92YGwJnob+0wZo7fAPa72/Ka05OAOsCwLABbma1wAPA7UM39oRvarOIJ2ouzraNanKtSQS8EFuvYjYJmaaT7JYLurlMuPyLAVjOAic43nNBjgD+ygpVc+xWjDLSlLHRzoCSwPoLQRtu1MOOy0OZbnM8eU0oVKNythwO6gdd+GCG91snc00KbeLiYjtAo66y25Dh0K8UJr74BaBMWx6HrKJuIugqVDcWhqwCPQgZ+CvwfcpsPbRBWXI8zV6tuV2kGaq02goa0bj137WqfoN/bYZcaAYMz7Ky2nhEZtnPLBf0OQceUTVsd1JOJOihTn5phO27FQ+mYsozKITdeRidsmCph24op6K4Qcgc5esJUXQsek3dRKeQOvoYaWdcqprSmLFAr4tAtNCvi0GY/fQb8nH2upGoKHMcRMB2X1xZVGTutIrDXCV2gfTWqU2SkjvE3OKCfahP36woVpczW2c6ZBjrTrQVAJ6BmxKCNj3gduGLfcEKbDHwHsDQ7bJ6qqzRrhvNDt4UwV3N7SHZZP2kDsMztX3vZYiOUep0BLhYt42daouTkC0vDyxa7JLN7r8LUbGgK0BUY5NV3IgNyC1BVJrpZnLeLENzcCIyWCemZSCSzevMVdJurhVHAvgAd59p8LqBWy5A3W9yDRFVT3QSsAMYCK4FFAfp/JJvWr5pocEy++mMyYD/QRnv07RvLyRzgo44x5Of4KFdahudG9fOLPfWSye/t1n2gh9KwCXKk/gS2JriKS3UL0EwXRCYIugf0UWrlS0HvETfpMfBdNDLmp7wsX+Kmh01sRrOeXKyW+ltRxvk01QukdG9sLXx9hbR5ysDRKL/T62KagiaLMcmziYfNqWt+pZTT4PsR8BFg9sBP2JUsTQAAAABJRU5ErkJggg=='), auto;
 }
+
+// .splide__arrow--prev {
+//     width: 40px;
+//     height: 40px;
+//     background-image: url('data:image/svg+xml,<svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path id="line_start_arrow_notch" d="M-1.15823e-07 -1.24391e-07L8 6L-1.1649e-06 12L2.49091 6.85714L3.09158 6L2.49091 5.14286L-1.15823e-07 -1.24391e-07Z" fill="%23262323"/></svg>') !important;;
+//     background-size: 100% 100%;
+//     border: none;
+//     cursor: pointer;
+//     background-color: transparent;
+// }

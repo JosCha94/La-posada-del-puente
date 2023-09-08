@@ -24,26 +24,38 @@ header a {
 
 .language__link:hover,
 .language__link:focus{
+  @apply font-EBGaramond-Italic text-22 text-pink2;
+}
+
+.language__link2:hover,
+.language__link2:focus{
   @apply font-EBGaramond-Italic text-22 text-white;
 }
 
-
-.btn-reserve{
-  @apply px-40 border 1px text-20 leading-20 py-13 border-1 text-pink2 border-pink2 rounded-full hover:text-white hover:bg-pink2 ;
+.language__link3:hover,
+.language__link3:focus{
+  @apply font-EBGaramond-Italic text-22 text-black;
 }
+
+
+
+
+// .btn-reserve{
+//   @apply px-40 border 1px text-20 leading-20 py-13 border-1 text-pink2 border-pink2 rounded-full hover:text-white hover:bg-pink2 ;
+// }
 
 // .btn-reserve1{
 //   @apply btn btn-small2 border border-pink2 text-pink2 hover:text-white hover:bg-pink2 font-normal;
 // }
 
-.btn-reserve2{
-  @apply border border-white text-white hover:text-pink2 hover:bg-white font-normal;
-}
+// .btn-reserve2{
+//   @apply border border-white text-white hover:text-pink2 hover:bg-white font-normal;
+// }
 
 
-.btn-reserve3{
-  @apply border border-black text-black hover:text-white hover:bg-black font-normal;
-}
+// .btn-reserve3{
+//   @apply border border-black text-black hover:text-white hover:bg-black font-normal;
+// }
 
 // .language_link.is-active{
 //   @apply font-EBGaramond-Italic text-22 mr-4;
@@ -61,9 +73,9 @@ header a {
 
 .current-menu-item a{
   @apply font-EBGaramond-Italic md:text-100 text-40;
-  &::after{
-    opacity: 1!important;
-  }
+  // &::after{
+  //   opacity: 1!important;
+  // }
 }
 
 // .header-menu-list-container a,
@@ -75,6 +87,7 @@ header a {
 #menu-menu-principal-1 .menu-item a:hover::after{
   opacity: 1;
 }
+
 
 .titu{
   @apply text-24;
