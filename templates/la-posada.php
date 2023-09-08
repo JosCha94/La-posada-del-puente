@@ -22,7 +22,7 @@ get_header();
                                 class="h-full w-full" />
                         <?php endif; ?>
                     </div>
-                    <div class="md:w-34% w-full md:pl-50 md:mt-0 mt-0 pl-45 md:pr-0 pr-80 md:text-50 text-25">
+                    <div class="md:w-50% w-full md:pl-50 md:mt-0 mt-0 pl-45 md:pr-0 pr-80 md:text-50 text-25">
                         <?php the_sub_field('texto_1'); ?>
                     </div>
                 </section>

@@ -88,6 +88,9 @@ header a {
   opacity: 1;
 }
 
+#menu-menu-principal-1 .menu-item a:focus{
+  @apply text-white font-EBGaramond-Italic;
+}
 
 .titu{
   @apply text-24;
