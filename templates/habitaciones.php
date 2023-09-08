@@ -15,15 +15,16 @@ get_header();
                 </h1>
                 <?php the_sub_field('texto'); ?>
             </section>
-            <?php $pru = '' ?>
+
             <section class="flex flex-col items-center">
                 <?php if (have_rows('habitaciones')) : ?>
                     <?php while (have_rows('habitaciones')) :
                         the_row(); ?>
                         <?php if (get_sub_field('tipo') == '1') : ?>
                             <div class="flex justify-between w-full items-baseline px-350 mb-62">
-                                <?php if($pru != '') : ?>
-                                <span class="md:text-50 text-22 font-EBGaramond-Italic">Bloque</span>
+
+                                <?php if (get_sub_field('titulo_bloque') != '') : ?>
+                                    <span class="md:text-50 text-22 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
                                 <?php endif; ?>
                                 <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-22"><?php the_sub_field('numero_habitacion'); ?></span>
                             </div>
@@ -55,8 +56,9 @@ get_header();
                             </div>
                         <?php elseif (get_sub_field('tipo') == '2') : ?>
                             <div class="flex justify-between w-full items-baseline px-350 mb-62">
-                                <?php if($pru != '') : ?>
-                                <span class="md:text-50 text-22 font-EBGaramond-Italic">Bloque</span>
+
+                                <?php if (get_sub_field('titulo_bloque') != '') : ?>
+                                    <span class="md:text-50 text-22 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
                                 <?php endif; ?>
                                 <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-22"><?php the_sub_field('numero_habitacion'); ?></span>
                             </div>
@@ -87,8 +89,9 @@ get_header();
                             </div>
                         <?php elseif (get_sub_field('tipo') == '3') : ?>
                             <div class="flex justify-between w-full items-baseline px-350 mb-62">
-                                <?php if($pru != '') : ?>
-                                <span class="md:text-50 text-22 font-EBGaramond-Italic">Bloque</span>
+
+                                <?php if (get_sub_field('titulo_bloque') != '') : ?>
+                                    <span class="md:text-50 text-22 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
                                 <?php endif; ?>
                                 <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-22"><?php the_sub_field('numero_habitacion'); ?></span>
                             </div>
@@ -118,8 +121,9 @@ get_header();
                             </div>
                         <?php elseif (get_sub_field('tipo') == '4') : ?>
                             <div class="flex justify-between w-full items-baseline px-350 mb-62">
-                                <?php if($pru != '') : ?>
-                                <span class="md:text-50 text-22 font-EBGaramond-Italic">Bloque</span>
+
+                                <?php if (get_sub_field('titulo_bloque') != '') : ?>
+                                    <span class="md:text-50 text-22 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
                                 <?php endif; ?>
                                 <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-22"><?php the_sub_field('numero_habitacion'); ?></span>
                             </div>
