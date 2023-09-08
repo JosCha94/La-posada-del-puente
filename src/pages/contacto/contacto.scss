@@ -77,10 +77,14 @@
             @apply appearance-none h-10 w-10;
             border-radius: 50%;
             border: 1px solid #ffb299;
+            cursor:pointer;
 
             @screen md {
               @apply h-20 w-20;
             }
+          }
+          input[type="checkbox"]:hover {
+              @apply bg-pink2;
           }
 
           input:checked {
