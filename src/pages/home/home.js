@@ -59,6 +59,11 @@ $(document).ready(function () {
 //   }
 // }
 
+window.onscroll = function() {
+  var theta = document.documentElement.scrollTop / 20 % Math.PI;
+
+document.getElementById('js-logo').style.transform ='rotate(' + theta + 'rad)';
+}
 
 $(window).scroll(function () {
   let scroll = $(window).scrollTop();
