@@ -49,7 +49,7 @@ get_header();
                                             <div class="md:text-22 text-8 md:mb-30 mb-0 md:leading-25 leading-10 md:pl-0 pl-20 d:pr-0 pr-20">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
-                                            <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-20 md:mt-0 mt-10"><?php the_sub_field('texto_boton'); ?></a>
+                                            <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-20 md:mt-0 mt-10 hover:text-white"><?php the_sub_field('texto_boton'); ?></a>
                                         </div>
                                     </div>
                                 </div>
@@ -73,7 +73,7 @@ get_header();
                                             <div class="md:text-22 text-8 md:mb-30 mb-10 md:leading-25 leading-10 md:pl-0 pl-10 md:pr-0 pr-10">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
-                                            <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-10"><?php the_sub_field('texto_boton'); ?></a>
+                                            <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-10 hover:text-white"><?php the_sub_field('texto_boton'); ?></a>
                                         </div>
                                     </div>
                                 </div>
@@ -114,7 +114,7 @@ get_header();
                                             <div class="md:text-22 text-8 md:mb-30 mb-10 md:leading-25 leading-10 md:pl-0 pl-10 md:pr-0 pr-10">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
-                                            <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-10"><?php the_sub_field('texto_boton'); ?></a>
+                                            <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-10 hover:text-white"><?php the_sub_field('texto_boton'); ?></a>
                                         </div>
                                     </div>
                                 </div>
@@ -137,7 +137,7 @@ get_header();
                                             <div class="md:text-22 text-8 md:mb-30 mb-10 md:leading-25 leading-10">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
-                                            <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-0"><?php the_sub_field('texto_boton'); ?></a>
+                                            <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-0 hover:text-white"><?php the_sub_field('texto_boton'); ?></a>
                                         </div>
                                     </div>
                                     <div class="bg-white md:w-345 md:h-66 w-86 h-16"></div>

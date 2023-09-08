@@ -24,7 +24,7 @@ get_header();
             <?php endwhile; ?>
         <?php endif; ?>
         <!-- ------------------ -->
-        <div class="md:w-600 w-300 absolute top-800 md:left-630 left-10">
+        <div class="md:w-600 w-300 absolute top-800 md:left-630 left-10 hidden">
             <?php
             $numeros = get_field('numeros_habitaciones', 22);
             if ($numeros) :
@@ -61,7 +61,7 @@ get_header();
                 <div class="boton-volver-contenedo absolute">
                     <a href="<?= home_url(); ?>/habitaciones/" class="flex text-coffee justify-center items-center">
                         <img src="<?= POSADA_URL_DIR ?>/public/image/habitacion/flecha.webp" alt="flecha" class="md:w-100 w-40">
-                        <p class="md:text-30 text-15 ml-5 uppercase">
+                        <p class="md:text-22 text-15 ml-5 uppercase hover:font-600 hover:text-coffee">
                             <?php the_sub_field('texto_boton_volver'); ?>
                         </p>
                     </a>
@@ -101,6 +101,7 @@ get_header();
     <?php endif; ?>
 
     <div class="plano-full absolute w-full flex items-start justify-start md:pl-300 pl-0 md:pt-60 pt-250">
+
         <?php if ($imagen_plano) : ?>
             <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="rounded-20 plano md:w-75% w-full" />
         <?php endif; ?>
@@ -108,6 +109,7 @@ get_header();
         <a href="#" onclick="return false">
             <img src="<?= POSADA_URL_DIR ?>/public/image/habitacion/ZOOM_CERRAR.webp" alt="Logo" class="w-88 btn-close-modal absolute md:top-150 top-600 md:left-1600 left-150">
         </a>
+
     </div>
     <section class="sec3-habi md:mx-30 md:mt-100 md:mb-50 mt-50 mx-0">
         <div id="slide-ambientes" class="splide">

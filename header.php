@@ -120,8 +120,22 @@ get_header();
             </div>
             <div class="cw-112 ch-100% text-<?= $color ?> flex text-center grid-items-center px-22 ocultar-mov">
               <p class="language">
-                <a href="#" class="language__link is-active text-<?= $color ?>">ES</a> /
-                <a href="#" class="language__link text-<?= $color ?>">EN</a>
+                <a href="#" class="
+                <?php if ($color == "black") : ?>
+                  language__link3
+              <?php elseif ($color == "white") : ?>
+                language__link2
+              <?php else : ?>
+                language__link
+              <?php endif; ?> is-active text-<?= $color ?>">ES</a> /
+                <a href="#" class="
+                <?php if ($color == "black") : ?>
+                  language__link3
+              <?php elseif ($color == "white") : ?>
+                language__link2
+              <?php else : ?>
+                language__link
+              <?php endif; ?> text-<?= $color ?>">EN</a>
               </p>
             </div>
             <div class="hamburger hamburger--spring opacity-100 [&.is-active_hamburger-inner:before]:bg-white">
@@ -194,18 +208,13 @@ get_header();
             </div>
             <div class="cw-112 ch-100% text-white flex text-center grid-items-center px-22  ocultar-mov">
               <p class="language">
-                <a href="#" class="language__link is-active text-white active">ES</a> /
-                <a href="#" class="language__link text-white">EN</a>
+                <a href="#" class="language__link2 is-active text-white active">ES</a> /
+                <a href="#" class="language__link2 text-white">EN</a>
               </p>
             </div>
             <div class="cw-112 ch-100% flex items-center justify-center">
               <a href="#" onclick="return false;" class="close-btn text-white">
                 <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-close.webp" alt="Logo" class="md:w-62 md:h-62 w-30 h-30">
-                <!-- <svg width="29" height="21" viewBox="0 0 29 21" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path class="top" d="M26.7588 8.75H2.25879C1.2923 8.75 0.508789 9.53351 0.508789 10.5C0.508789 11.4665 1.2923 12.25 2.25879 12.25H26.7588C27.7253 12.25 28.5088 11.4665 28.5088 10.5C28.5088 9.53351 27.7253 8.75 26.7588 8.75Z" fill="#FFFFFF"></path>
-                  <path class="middle" d="M2.25879 4.08301H26.7588C27.7253 4.08301 28.5088 3.2995 28.5088 2.33301C28.5088 1.36652 27.7253 0.583008 26.7588 0.583008H2.25879C1.2923 0.583008 0.508789 1.36652 0.508789 2.33301C0.508789 3.2995 1.2923 4.08301 2.25879 4.08301Z" fill="#FFFFFF"></path>
-                  <path class="bottom" d="M26.7588 16.916H2.25879C1.2923 16.916 0.508789 17.6995 0.508789 18.666C0.508789 19.6325 1.2923 20.416 2.25879 20.416H26.7588C27.7253 20.416 28.5088 19.6325 28.5088 18.666C28.5088 17.6995 27.7253 16.916 26.7588 16.916Z" fill="#FFFFFF"></path>
-                </svg> -->
               </a>
             </div>
           </div>

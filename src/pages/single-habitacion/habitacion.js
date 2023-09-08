@@ -2,6 +2,10 @@ import $ from "jquery";
 import Splide from "@splidejs/splide"
 $('.map').click( function() {
     $('.plano-full').css('display', 'block')
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth" // Esto hace que el desplazamiento sea suave
+  });
 })
 
 $('.btn-close-modal').click( function() {

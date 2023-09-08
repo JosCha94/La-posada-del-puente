@@ -135,13 +135,13 @@ get_header();
 				</div>
 				
 			</div>
-			<div class="slider-texto-inf container flex md:mt-0 mt-0 md:pt-80 pt-50 pb-150 md:flex-row flex-col items-center bg-coffee">
+			<div class="slider-texto-inf container flex md:mt-0 mt-0 md:pt-80 pt-50 pb-150 md:flex-row flex-col bg-coffee items-end">
 					<div class="md:w-60% w-80%">
 						<h2>
 							<?php the_sub_field('texto'); ?>
 						</h2>
 					</div>
-					<div class="flex justify-end md:items-end md:justify-end md:w-40% w-60% mt-30 justify-center">
+					<div class="flex justify-end md:items-end md:w-40% w-60% justify-end">
 						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 md:ml-120 h-40 mb-10"><?php the_sub_field('texto_boton'); ?></a>
 					</div>
 				</div>
