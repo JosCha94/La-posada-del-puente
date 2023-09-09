@@ -41,8 +41,8 @@ get_header();
                                 <div class="md:w-643 w-161 flex flex-col items-end md:ml-300 ml-75 md:pt-219 pt-55">
                                     <div class="bg-white md:w-182 w-45 md:h-66 h-16"></div>
                                     <div class="bg-white md:w-345 w-86 md:h-66 h-16"></div>
-                                    <div class="md:pl-63  bg-white flex justify-end items-center w-full md:h-493 h-150 md:pr-125 pr-0">
-                                        <div>
+                                    <div class="bg-white flex justify-end items-center w-full md:h-493 h-150 md:pr-35 pr-0">
+                                        <div class="md:w-360">
                                             <h2 class="text-coffee md:text-50 text-18 md:mb-10 mb-5 md:pl-0 pl-20">
                                                 <?php the_sub_field('titulo'); ?>
                                             </h2>
@@ -65,8 +65,8 @@ get_header();
                             <!-- cuadro blanco semicirculo arriba -->
                             <div class="flex md:mb-190 mb-50 relative">
                                 <div class="flex items-end">
-                                    <div class="bg-white flex justify-center items-center md:w-481 w-115 md:h-493 h-145 md:rounded-t-50% rounded-t-48%">
-                                        <div class="md:mt-0 mt-20">
+                                    <div class="bg-white flex justify-center items-center md:w-481 w-115 md:h-493 h-145 md:rounded-t-50% rounded-t-48% md:pl-45">
+                                        <div class="md:mt-0 mt-20 md:w-360">
                                             <h2 class="text-coffee md:text-50 text-18 mb-10 md:pl-0 pl-10 md:mb-0 mb-5">
                                                 <?php the_sub_field('titulo'); ?>
                                             </h2>
@@ -106,8 +106,8 @@ get_header();
                                     <?php the_sub_field('numero_habitacion'); ?>
                                 </div> -->
                                 <div class="flex items-top md:pr-112 pr-0">
-                                    <div class="bg-white flex justify-center items-center md:w-595 w-160 md:h-595 h-160 rounded-50%">
-                                        <div>
+                                    <div class="bg-white flex justify-center items-center md:w-595 w-160 md:h-595 h-160 rounded-50% md:pl-90">
+                                        <div class="md:w-360">
                                             <h2 class="text-coffee md:text-50 text-18 mb-10 md:pl-0 pl-10 md:mb-0 mb-5">
                                                 <?php the_sub_field('titulo'); ?>
                                             </h2>
@@ -130,7 +130,7 @@ get_header();
                             <div class="flex md:mb-190 mb-80 relative">
                                 <div class=" md:w-481 w-120 flex flex-col items-start md:pt-90 pt-29">
                                     <div class="md:pl-63 pl-15 bg-white flex justify-start items-center w-full md:h-493 h-150">
-                                        <div>
+                                        <div class="md:w-360">
                                             <h2 class="text-coffee md:text-50 text-18 md:mb-10 mb-5 md:pt-0 pt-10">
                                                 <?php the_sub_field('titulo'); ?>
                                             </h2>
