@@ -93,7 +93,7 @@ $(window).scroll(function () {
 // ROTAR CIRCULO OASIS
 
 $(window).scroll(function() {
-  var theta = $(document).scrollTop() / 20 % Math.PI;
+  var theta = $(document).scrollTop() / 44 % Math.PI;
   $('#js-logo').css('transform', 'rotate(' + theta + 'rad)');
 });
 

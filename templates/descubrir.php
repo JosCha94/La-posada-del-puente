@@ -59,6 +59,13 @@ get_header();
     <section class="container descubrir-sec md:mb-120 mb-50">
         <!-- GALERIA -->
         <?php if (have_rows('galeria')): ?>
+            <!-- <div id="id1" class="fixed top-500 left-500 text-black font-bold bg-pink2">
+                <div class="imgf0"></div>
+                <div class="imgf1"></div>
+                <div class="imgf2"></div>
+                <div class="imgf3"></div>
+                <div class="imgf4"></div>
+            </div> -->
             <?php while (have_rows('galeria')):
                 the_row(); ?>
                 <?php $galeria_images = get_sub_field('galeria'); ?>
@@ -70,9 +77,11 @@ get_header();
                         $indice = 1;
                         foreach ($galeria_images as $galeria_image): ?>
                             <a href="<?php echo esc_url($galeria_image['url']); ?>">
-                                <img src="<?php echo esc_url($galeria_image['sizes']['thumbnail']); ?>"
+                                <div 
                                     alt="<?php echo esc_attr($galeria_image['alt']); ?>"
-                                    class="imagen<?= $indice ?> w-<?= $w ?> h-500" />
+                                    class="imagenes-mostrar imagen<?= $indice ?> w-<?= $w ?> h-500" style="background: url('<?php echo esc_url($galeria_image['url']);  ?>'); background-repeat: no-repeat;
+  background-size: cover;" ></div>
+
                             </a>
                             <p>
                                 <?php echo esc_html($galeria_image['caption']); ?>
