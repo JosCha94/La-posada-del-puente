@@ -70,11 +70,15 @@ get_header();
                 <div class="flex md:flex-row flex-col md:mx-350 mx-0 md:pt-0 pt-70 md:px-0 px-40">
                     <div class="detalles-box md:w-50% w-full md:mr-50 mr-0 md:mb-0 mb-30">
                         <!-- imagen zoom -->
-                        <div class="relative md:mb-150 mb-50">
+                        <div class="relative md:mb-150 mb-50 h-400">
                             <?php $imagen_plano = get_sub_field('imagen_plano'); ?>
-                            <?php if ($imagen_plano) : ?>
-                                <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="w-full map map-pointer" />
-
+                            <?php $orientacion = get_sub_field('orientacion_imagen_plano'); ?>
+                            <?php if ($imagen_plano && $orientacion) : ?>
+                                <?php if ($orientacion == 'Horizontal') : ?>
+                                    <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="w-full map map-pointer" />
+                                <?php elseif ($orientacion == 'Vertical') : ?>
+                                    <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="h-full map map-pointer" />
+                                <?php endif; ?>
                             <?php endif; ?>
                         </div>
                         <div class="detalles-caracteristicas">
@@ -102,10 +106,13 @@ get_header();
 
     <div class="plano-full absolute w-full flex items-start justify-start md:pl-300 pl-0 md:pt-60 pt-250">
 
-        <?php if ($imagen_plano) : ?>
-            <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="rounded-20 plano md:w-75% w-full" />
+        <?php if ($imagen_plano && $orientacion) : ?>
+            <?php if ($orientacion == 'Horizontal') : ?>
+                <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="rounded-20 plano md:w-75% w-full" />
+            <?php elseif ($orientacion == 'Vertical') : ?>
+                <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="rounded-20 plano md:w-auto w-full vh-full ml-150 pb-100" />
+            <?php endif; ?>
         <?php endif; ?>
-
         <a href="#" onclick="return false">
             <img src="<?= POSADA_URL_DIR ?>/public/image/habitacion/ZOOM_CERRAR.webp" alt="Logo" class="w-88 btn-close-modal absolute md:top-150 top-600 md:left-1600 left-150">
         </a>
