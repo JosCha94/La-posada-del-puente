@@ -59,7 +59,7 @@ get_header();
     <section class="container descubrir-sec md:mb-120 mb-50">
         <!-- GALERIA -->
         <?php if (have_rows('galeria')): ?>
-            <!-- <div id="id1" class="fixed top-500 left-500 text-black font-bold bg-pink2">
+            <!-- <div id="id1" class="fixed md:top-500 top-200 md:left-500 left-50 text-black font-bold bg-pink2">
                 <div class="imgf0"></div>
                 <div class="imgf1"></div>
                 <div class="imgf2"></div>
@@ -108,6 +108,7 @@ get_header();
             <?php endwhile; ?>
         <?php endif; ?>
     </section>
+    
 
 
 </main>

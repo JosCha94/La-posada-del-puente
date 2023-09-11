@@ -33,7 +33,7 @@
 
         .imagen1,
         .imagen4 {
-            @apply w-80 h-160;
+            @apply w-80 h-160  min-w-80 max-w-160;
             transition: ease 2s;
 
             @screen md {
@@ -43,7 +43,7 @@
 
         .imagen2,
         .imagen3 {
-            @apply w-160 h-160;
+            @apply w-160 h-160 min-w-80 max-w-160;
             transition: ease 2s;
 
             @screen md {
