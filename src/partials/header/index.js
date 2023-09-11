@@ -13,7 +13,7 @@ $(function () {
 $(document).ready(function () {
   let lastScrollTop = 0;
   const header = $(".page-header");
-
+  let urlActual = window.location.href;
   $(window).scroll(function () {
     const currentScrollTop = $(this).scrollTop();
 
@@ -26,11 +26,17 @@ $(document).ready(function () {
         header.removeClass('bg-trans')
         $('header .div-head').removeClass('p-60')
         $('header .div-head').addClass('py-30')
+        if (urlActual.includes("/habitacion/h")) {
+          $('header .div-head').css('background','#000')
+        }
 
       }else {
         header.addClass('bg-trans')
         $('header .div-head').removeClass('p-30')
         $('header .div-head').addClass('p-60')
+        if (urlActual.includes("/habitacion/h")) {
+          $('header .div-head').css('background','transparent')
+        }
 
       }
 
