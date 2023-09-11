@@ -10,7 +10,7 @@ get_header();
         <?php while (have_rows('banner')):
             the_row(); ?>
             <section
-                class="bg-coffee w-full md:h-1000 h-250 flex justify-center relative overflow-hidden md:pt-100 pt-0 md:mb-150 mb-20">
+                class="bg-coffee w-full md:h-1000 h-250 flex justify-center relative overflow-hidden md:pt-200 pt-0 md:mb-150 mb-20">
 
                 <h2 class="absolute text-coffee md:text-150 text-30 md:pt-100 pt-120" id="circulo3">
                     <?php the_sub_field('titulo'); ?>

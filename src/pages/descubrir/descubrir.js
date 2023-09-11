@@ -14,7 +14,7 @@ $(document).ready(function () {
 
 // GALERIA IMGS
 $(window).scroll(function () {
-    let scroll2 = $(window).scrollTop();
+    let scroll2 = $(window).scrollTop()-$(window).width()+1200;
     console.log(scroll2);
     //$('.imgf0').html('<p>'+scroll2+'</p>');
     if (scroll2 >= 1800) {

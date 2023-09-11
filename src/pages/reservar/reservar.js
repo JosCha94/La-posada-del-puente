@@ -8,8 +8,10 @@ $(document).ready(function() {
 
 });
 
+
 let configDate = {
     locale: 'es',
+    minDate: "today"
 }
 
 flatpickr(".arrival-time", configDate);
