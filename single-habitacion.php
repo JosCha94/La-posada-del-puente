@@ -123,7 +123,7 @@ get_header();
                                 <?php foreach ($galeria_images as $galeria_image) : ?>
                                     <li class="splide__slide">
                                         <!-- <a href="<?php echo esc_url($galeria_image['url']); ?>"> -->
-                                        <img src="<?php echo esc_url($galeria_image['sizes']['thumbnail']); ?>" alt="<?php echo esc_attr($galeria_image['alt']); ?>" class="ambiente" />
+                                        <img src="<?php echo esc_url($galeria_image['url']); ?>" alt="<?php echo esc_attr($galeria_image['alt']); ?>" class="ambiente" />
                                         <!-- </a> -->
                                         <!-- <p><?php echo esc_html($galeria_image['caption']); ?></p> -->
                                     </li>
