@@ -22,7 +22,7 @@ $(document).ready(function () {
       height: "100vh",
       autoHeight: true,
       wheel: false,
-      gap: "3rem",
+      gap: "0",
       autoScroll: {
         speed: 1,
         pauseOnHover: false,
@@ -93,7 +93,7 @@ $(window).scroll(function () {
 // ROTAR CIRCULO OASIS
 
 $(window).scroll(function() {
-  var theta = $(document).scrollTop() / 46 % Math.PI;
+  var theta = $(document).scrollTop() / 41 % Math.PI;
   $('#js-logo').css('transform', 'rotate(' + theta + 'rad)');
 });
 

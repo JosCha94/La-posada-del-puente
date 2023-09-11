@@ -7,7 +7,7 @@ get_header();
 	<section id="splide-home" class="splide relative sec-banner-home text-pink2 ">
 		<div class="splide__track " style="z-index:-1; position:relative">
 			<ul class="splide__list">
-				<li class="splide__slide">
+				<li class="splide__slide md:mb-0" style="margin-bottom:0">
 					<div class="container">
 						<?php if (have_rows('banner')) : ?>
 							<?php while (have_rows('banner')) :
@@ -17,7 +17,7 @@ get_header();
 								$index = 0;
 								foreach ($imagenes as $img) : ?>
 									<?php if ($index == 0) : ?>
-										<div class="flex justify-start w-full h-auto md:pl-82 ">
+										<div class="flex justify-start w-full h-auto md:pl-82 md:mb-0 mb-100">
 											<img class="<?php
 														if ($img['tipo_imagen'] == 'Cuadrado') {
 															echo "md:w-425 md:h-425 w-150 h-150";
@@ -30,7 +30,7 @@ get_header();
 									" src="<?= $img['imagen']['url'] ?>" alt="<?= $img['imagen']['name'] ?>" />
 										</div>
 									<?php else : ?>
-										<div class="flex justify-end w-full h-auto md:pr-120">
+										<div class="flex justify-end w-full h-auto md:pr-120 md:mb-0 mb-100">
 											<img class="<?php
 														if ($img['tipo_imagen'] == 'Cuadrado') {
 															echo "md:w-425 md:h-425 w-150 h-150";
@@ -84,8 +84,8 @@ get_header();
 			<?php if (have_rows('oasis')) : ?>
 				<?php while (have_rows('oasis')) :
 					the_row(); ?>
-					<img id="js-logo" class="absolute md:top-200 top-30 md:w-1400 w-350 titulo-oasis" src="<?= POSADA_URL_DIR ?>/public/image/home/POSADA_TEXTOCIRCULAR.webp" alt="Oasis cercano y secreto">
-					<div class="flex flex-col grid-items-center md:pt-60 text-center w-auto h-auto rounded-50% md:mt-400 mt-460 relative">
+					<img id="js-logo" class="absolute md:top-200 top-30 md:w-1400 w-320 titulo-oasis" src="<?= POSADA_URL_DIR ?>/public/image/home/POSADA_TEXTOCIRCULAR.webp" alt="Oasis cercano y secreto">
+					<div class="flex flex-col grid-items-center md:pt-60 text-center w-auto h-auto rounded-50% md:mt-400 mt-440 relative">
 						<h3 class="mb-56 md:static absolute top--25"> <?php the_sub_field('titulo'); ?>
 						</h3>
 						<?php $imagen = get_sub_field('imagen'); ?>
@@ -120,7 +120,7 @@ get_header();
 										<img loading="lazy" src="<?php echo esc_url($imagen2['url']); ?>" alt=""
 											class="image-10 md:w-445 w-180 md:h-750 h-300 object-cover rounded-t-250" />
 										<div class="tricks-slider_flex absolute w-full h-full text-white flex items-center">
-											<p class="tricks-slider_text-2 md:text-80 text-20 mx-auto">
+											<p class="tricks-slider_text-2 md:text-80 text-35 mx-auto">
 												<?php the_sub_field('titulo'); ?>
 											</p>
 										</div>
@@ -135,14 +135,14 @@ get_header();
 				</div>
 				
 			</div>
-			<div class="slider-texto-inf container flex md:mt-0 mt-0 md:pt-80 pt-50 pb-150 md:flex-row flex-col bg-coffee items-end">
-					<div class="md:w-60% w-80%">
+			<div class="slider-texto-inf container flex md:mt-0 mt-0 md:pt-80 pt-50 md:pb-150 pb-50 md:flex-row flex-col bg-coffee md:items-end items-start sec-ambientes">
+					<div class="md:w-60% w-80% pl-0 pl-30">
 						<h2>
 							<?php the_sub_field('texto'); ?>
 						</h2>
 					</div>
-					<div class="flex justify-end md:items-end md:w-40% w-60% justify-end">
-						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 md:ml-120 h-40 mb-10"><?php the_sub_field('texto_boton'); ?></a>
+					<div class="flex justify-end md:items-end md:w-40% w-100% justify-center">
+						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 md:ml-120 h-auto mb-10 md:mt-0 mt-50"><?php the_sub_field('texto_boton'); ?></a>
 					</div>
 				</div>
 		<?php endwhile; ?>
