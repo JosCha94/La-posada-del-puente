@@ -74,7 +74,7 @@
           -moz-appearance: none;
 
           @screen md {
-            @apply text-21 text-center font-Helvetica uppercase pt-5 pb-0;
+            @apply text-20 text-center font-Helvetica uppercase pt-5 pb-0;
           }
 
           .-ms-expand {
@@ -86,7 +86,7 @@
           @apply text-18 font-Helvetica pl-5 pt-0;
 
           @screen md {
-            @apply text-20 font-Helvetica pl-0 pt-5;
+            @apply text-23 font-Helvetica pl-0 pt-5;
           }
 
           .arrowUp,
@@ -105,7 +105,7 @@
       background-repeat: no-repeat;
 
       @screen md {
-        @apply p-0 w-30 h-30;
+        @apply p-0 w-25 h-25;
       }
 
       svg {
@@ -120,7 +120,7 @@
       background-repeat: no-repeat;
 
       @screen md {
-        @apply p-0 w-30 h-30;
+        @apply p-0 w-25 h-25;
       }
 
       svg {
@@ -173,11 +173,14 @@
           @apply text-15 font-Helvetica leading-normal h-22 w-22 max-w-35 flex items-center pt-0 justify-center font-400 font-Helvetica;
 
           @screen md {
-            @apply text-22 font-Helvetica leading-normal h-30 w-35 max-w-35 flex items-center pt-2 justify-center font-light font-Helvetica;
+            @apply text-20 font-Helvetica leading-normal h-30 w-35 max-w-35 flex items-center pt-2 justify-center font-light font-Helvetica;
           }
 
           &.flatpickr-disabled {
             @apply text-gray;
+          }
+          &.flatpickr-disabled:hover {
+            @apply bg-coffee2 text-gray;
           }
 
           &.today {
