@@ -73,7 +73,7 @@ get_header();
                                     <div class="bg-white flex justify-center items-center md:w-481 w-115 md:h-493 h-145 md:rounded-t-50% rounded-t-48% md:pl-45 md:pr-45 pr-0">
                                         <div class="md:mt-0 mt-20 md:w-360 w-100">
                                             <!-- TITULO -->
-                                            <h2 class="text-coffee md:text-50 md:leading-50 text-18 leading-15 md:pl-0 pl-10 md:mb-30 mb-5">
+                                            <h2 class="text-coffee text-center md:text-50 md:leading-50 text-18 leading-15 md:pl-0 pl-10 md:mb-30 mb-5">
                                                 <?php the_sub_field('titulo'); ?>
                                             </h2>
                                             <div class="md:text-22 text-8 md:mb-30 mb-5 md:leading-25 leading-10 md:pl-0 pl-10 md:pr-0 pr-0">
