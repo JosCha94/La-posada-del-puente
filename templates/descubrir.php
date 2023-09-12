@@ -11,15 +11,16 @@ get_header();
             the_row(); ?>
             <section
                 class="bg-coffee w-full md:h-1000 h-250 flex justify-center relative overflow-hidden md:pt-200 pt-0 md:mb-150 mb-20">
-
-                <h2 class="absolute text-coffee md:text-150 text-30 md:pt-100 pt-120" id="circulo3">
-                    <?php the_sub_field('titulo'); ?>
-                </h2>
-
-                <div
-                    class="flex flex-col grid-items-center md:pt-107 pt-0 text-center md:w-900 w-160 md:h-900 h-160 rounded-50% md:mt-400 mt-180 relative bg-coffee borde-circular">
-
+                
+                <div class="flex flex-col grid-items-center md:pt-107 pt-0 text-center md:w-900 w-160 md:h-900 h-160 rounded-50% md:mt-400 mt-180 relative bg-coffee borde-circular">
+                
                 </div>
+                <?php $imagen = get_sub_field('imagen'); ?>
+                <?php if ($imagen): ?>
+                    <div class="banner-curcular-img absolute md:w-1300 w-250 md:top-400 top-135">
+                        <img src="<?php echo esc_url($imagen['url']); ?>" alt="">
+                    </div>
+                    <?php endif; ?>
             </section>
 
         <?php endwhile; ?>
@@ -55,6 +56,7 @@ get_header();
         <?php endif; ?>
 
     </section>
+
     <!-- GALERIA 1 -->
     <!-- <section class="container descubrir-sec md:mb-120 mb-50">
         
@@ -128,19 +130,19 @@ get_header();
                     <div class="grid-wrapper">
                         <div id="w-node-fe6f49c7-c9e9-763e-f140-4ee54c12533f-eb5a0aba" class="stacked-content large">
 
-                            <div class="gallery-wrapper md:gap-y-12 gap-y-5">
+                            <div class="gallery-wrapper md:gap-y-20 gap-y-5">
                                 <div class="large-growing-images md:h-500 h-160">
                                     <div class="growing-image small">
                                         <div class="growing-background" style="background-image: url('<?php echo $calculo1; ?>)'">
                                         </div>
                                     </div>
-                                    <div class="growing-image right md:ml-12 ml-5">
+                                    <div class="growing-image right md:ml-20 ml-5">
                                         <div class="growing-background" style="background-image: url('<?php echo $calculo2; ?>)'">
                                         </div>
                                     </div>
                                 </div>
                                 <div class="large-growing-images md:h-500 h-160">
-                                    <div class="growing-image left md:mr-12 mr-5">
+                                    <div class="growing-image left md:mr-20 mr-5">
                                         <div class="growing-background" style="background-image: url('<?php echo $calculo3; ?>)'">
                                         </div>
                                     </div>
