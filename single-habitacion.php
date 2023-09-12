@@ -12,8 +12,8 @@ get_header();
                 <?php if ($imagen_de_fondo) : ?>
                     <img class="h-full w-full" src="<?php echo esc_url($imagen_de_fondo['url']); ?>" alt="<?php echo esc_attr($imagen_de_fondo['alt']); ?>" />
                     <div class="titulo-banner-habitacion gap-30 flex items-center justify-center absolute md:top-400 top-200 md:left-310 left-30 md:pr-0 pr-30">
-                        <div class="md:w-88 w-45 md:h-88 h-45 rounded-50% bg-transparent flex items-center justify-center ">
-                            <?php the_sub_field('numero_habitacion'); ?>
+                    <div class="w-auto md:text-60 text-22 font-EBGaramond-Italic text-white flex items-center justify-center ">
+                            Bloque <?php the_sub_field('numero_habitacion'); ?>
                         </div>
                         <h1>
                             <?php the_sub_field('titulo'); ?>
