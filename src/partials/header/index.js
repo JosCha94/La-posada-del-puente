@@ -45,3 +45,5 @@ $(document).ready(function () {
     lastScrollTop = currentScrollTop;
   });
 });
+
+$('#menu-menu-principal-1 .menu-item-506 a').attr('onClick','return false')
