@@ -247,7 +247,7 @@ get_header();
             </div>
 
           </div>
-          <div class="w-20% flex justify-end items-start md:static absolute left-270 top-5">
+          <div class="w-20% flex justify-end items-start md:static absolute left-270 top-20">
             <div>
               <?php if (have_rows('redes')) : ?>
                 <?php while (have_rows('redes')) : the_row(); ?>
