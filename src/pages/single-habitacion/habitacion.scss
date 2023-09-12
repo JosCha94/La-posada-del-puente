@@ -10,15 +10,15 @@
             @apply text-140;
         }
 
-        div {
-            border: 1px solid #FFFFFF;
-            color: #FFFFFF;
-            @apply text-15;
+        // div {
+        //     border: 1px solid #FFFFFF;
+        //     color: #FFFFFF;
+        //     @apply text-15;
 
-            @screen md {
-                @apply text-30;
-            }
-        }
+        //     @screen md {
+        //         @apply text-30;
+        //     }
+        // }
 
         h1 {
             @apply text-center;
