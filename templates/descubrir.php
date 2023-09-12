@@ -55,17 +55,11 @@ get_header();
         <?php endif; ?>
 
     </section>
-
-    <section class="container descubrir-sec md:mb-120 mb-50">
-        <!-- GALERIA -->
+    <!-- GALERIA 1 -->
+    <!-- <section class="container descubrir-sec md:mb-120 mb-50">
+        
         <?php if (have_rows('galeria')): ?>
-            <!-- <div id="id1" class="fixed md:top-500 top-200 md:left-500 left-50 text-black font-bold bg-pink2">
-                <div class="imgf0"></div>
-                <div class="imgf1"></div>
-                <div class="imgf2"></div>
-                <div class="imgf3"></div>
-                <div class="imgf4"></div>
-            </div> -->
+        
             <?php while (have_rows('galeria')):
                 the_row(); ?>
                 <?php $galeria_images = get_sub_field('galeria'); ?>
@@ -77,10 +71,9 @@ get_header();
                         $indice = 1;
                         foreach ($galeria_images as $galeria_image): ?>
                             <a href="<?php echo esc_url($galeria_image['url']); ?>">
-                                <div 
-                                    alt="<?php echo esc_attr($galeria_image['alt']); ?>"
-                                    class="imagenes-mostrar imagen<?= $indice ?> w-<?= $w ?> h-500" style="background: url('<?php echo esc_url($galeria_image['url']);  ?>'); background-repeat: no-repeat;
-  background-size: cover;" ></div>
+                                <div alt="<?php echo esc_attr($galeria_image['alt']); ?>"
+                                    class="imagenes-mostrar imagen<?= $indice ?> w-<?= $w ?> h-500" style="background: url('<?php echo esc_url($galeria_image['url']); ?>'); background-repeat: no-repeat;
+  background-size: cover;"></div>
 
                             </a>
                             <p>
@@ -107,33 +100,72 @@ get_header();
 
             <?php endwhile; ?>
         <?php endif; ?>
+    </section> -->
+
+
+    <!-- BUEVA GALERIA -->
+    <section class="container descubrir-sec md:mb-120 mb-50">
+    <?php if (have_rows('galeria')): ?>
+        <?php while (have_rows('galeria')):
+            the_row(); ?>
+            <?php $galeria_images = get_sub_field('galeria'); ?>
+            <?php if ($galeria_images): ?>
+                <?php
+                $calculo1 = "";
+                $calculo2 = "";
+                $calculo3 = "";
+                $calculo4 = "";
+                $z = 1;
+
+                foreach ($galeria_images as $galeria_image): ?>
+
+                    <?php ${"calculo$z"} = $galeria_image['url'];
+                    $z++; ?>
+
+                <?php endforeach; ?>
+
+                <div class="section-about-heros md:mx-0 mx-30">
+                    <div class="grid-wrapper">
+                        <div id="w-node-fe6f49c7-c9e9-763e-f140-4ee54c12533f-eb5a0aba" class="stacked-content large">
+
+                            <div class="gallery-wrapper md:gap-y-12 gap-y-5">
+                                <div class="large-growing-images md:h-500 h-160">
+                                    <div class="growing-image small">
+                                        <div class="growing-background" style="background-image: url('<?php echo $calculo1; ?>)'">
+                                        </div>
+                                    </div>
+                                    <div class="growing-image right md:ml-12 ml-5">
+                                        <div class="growing-background" style="background-image: url('<?php echo $calculo2; ?>)'">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="large-growing-images md:h-500 h-160">
+                                    <div class="growing-image left md:mr-12 mr-5">
+                                        <div class="growing-background" style="background-image: url('<?php echo $calculo3; ?>)'">
+                                        </div>
+                                    </div>
+                                    <div class="growing-image small">
+                                        <div class="growing-background" style="background-image: url('<?php echo $calculo4; ?>)'">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            <?php endif; ?>
+            <div
+                    class="div5-descubrir md:text-30 md:leading-40 text-15 leading-15 md:mt-90 mt-0 md:mx-0 mx-30 md:pt-0 pt-20">
+                    <?php the_sub_field('texto'); ?>
+                </div>
+                <div class="div6-descubrir flex justify-end md:ml-0 ml-30 md:mr-0 mr-45 md:my-0 my-40">
+                    <h2 class="text-60 text-brown md:w-50% w-full">
+                        <?php the_sub_field('frase'); ?>
+                    </h2>
+                </div>
+        <?php endwhile; ?>
+    <?php endif; ?>
     </section>
-    <!-- PRUEBA -->
-    <div class="section-about-heros">
-    <div class="grid-wrapper">
-      <div id="w-node-fe6f49c7-c9e9-763e-f140-4ee54c12533f-eb5a0aba" class="stacked-content large">
-        
-        <div class="gallery-wrapper">
-          <div class="large-growing-images">
-            <div class="growing-image small">
-              <div class="growing-background "></div>
-            </div>
-            <div class="growing-image right">
-              <div class="growing-background "></div>
-            </div>
-          </div>
-          <div class="large-growing-images">
-            <div class="growing-image left">
-              <div class="growing-background "></div>
-            </div>
-            <div class="growing-image small">
-              <div class="growing-background "></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
 </main>
 
 <?php
