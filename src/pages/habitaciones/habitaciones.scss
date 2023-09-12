@@ -5,17 +5,20 @@
         @screen md {
             @apply text-140;
         }
+        p{
+            @apply text-center mx-auto md:text-140 md:leading-140 leading-40 text-40;
+        }
 
         em {
-            @apply font-EBGaramond-Italic text-40;
+            @apply font-EBGaramond-Italic text-40 ;
 
             @screen md {
-                @apply text-140;
+                @apply text-160;
             }
         }
     }
 
     p {
-        @apply text-center;
+        @apply text-center md:mx-370 mx-0 md:text-22 text-12;
     }
 }

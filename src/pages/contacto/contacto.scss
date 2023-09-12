@@ -158,18 +158,27 @@
   }
 }
 
-.wp-image-292 {
-  @apply mt-50;
+//estilos popup form contacto
+
+.wp-image-314 {
+  @apply mt-10 w-120 mb-20;
+  @screen md{
+    @apply mt-50 w-250;
+  }
 }
 
 .title-popup {
-  @apply pt-50 text-50 mx-50 font-Helvetica;
+  @apply text-25 leading-25;
 
-  @screen md {}
+  @screen md {
+    @apply pt-50 text-45 leading-50 mx-50 font-Helvetica;
+  }
 }
 
 .paragrah-popup {
-  @apply text-20 py-50 font-Helvetica;
+  @apply text-14 pt-20 pb-0 px-0;
 
-  @screen md {}
+  @screen md {
+    @apply text-20 py-50 font-Helvetica px-60;
+  }
 }
