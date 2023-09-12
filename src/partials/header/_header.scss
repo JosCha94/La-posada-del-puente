@@ -166,3 +166,10 @@ header a {
   padding-top:calc(100vw * (60 / var(--width-base)));
   padding-bottom:calc(100vw * (60 / var(--width-base)));
 }
+
+#menu-menu-principal-1 .menu-item-506{
+  @apply md:hidden block;
+  .sub-menu li{
+    @apply mb-15
+  }
+}
