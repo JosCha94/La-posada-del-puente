@@ -70,7 +70,7 @@ get_header();
                 <div class="flex md:flex-row flex-col md:mx-350 mx-0 md:pt-0 pt-70 md:px-0 px-40">
                     <div class="detalles-box md:w-50% w-full md:mr-50 mr-0 md:mb-0 mb-30">
                         <!-- imagen zoom -->
-                        <div class="relative md:mb-150 mb-50 h-400">
+                        <div class="relative md:mb-150 mb-50 md:h-400 h-auto">
                             <?php $imagen_plano = get_sub_field('imagen_plano'); ?>
                             <?php $orientacion = get_sub_field('orientacion_imagen_plano'); ?>
                             <?php if ($imagen_plano && $orientacion) : ?>
