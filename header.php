@@ -34,7 +34,7 @@ get_header();
 <body <?php body_class(); ?> <?php generate_do_microdata('body'); ?>>
 
   <header class="page-header bg-trans">
-    <div class="md:px-60 px-30 p-60 flex justify-between items-center  div-head">
+    <div class="md:px-60 px-30 md:py-60 py-30 flex justify-between items-center  div-head">
 
       <!-- <?php if ($logo) : ?>
         <a href="<?= esc_url(home_url('/')) ?>">
@@ -234,8 +234,8 @@ get_header();
     <div class="flex px-30 relative block md:hidden">
       <?php if (have_rows('footer', 'option')) : ?>
         <?php while (have_rows('footer', 'option')) : the_row(); ?>
-          <div class="w-80% md:static pt-25">
-            <div class="leading-30">
+          <div class="w-80% md:static pt-100">
+            <div class="leading-20">
               <?php if (have_rows('sitios')) : ?>
                 <?php while (have_rows('sitios')) : the_row(); ?>
                   <a href="<?php the_sub_field('link'); ?>" class="md:text-27 text-19 text-white2 font-EBGaramond-Italic"><?php the_sub_field('clase'); ?></a><br>
@@ -247,11 +247,11 @@ get_header();
             </div>
 
           </div>
-          <div class="w-20% flex justify-end items-start md:static absolute left-270 top--12">
+          <div class="w-20% flex justify-end items-start md:static absolute left-270 top-5">
             <div>
               <?php if (have_rows('redes')) : ?>
                 <?php while (have_rows('redes')) : the_row(); ?>
-                  <a href="<?php the_sub_field('link'); ?>" target="_blank" class="w-47 h-47 border border-white2 text-white2 rounded-50% text-28 flex items-center justify-center mb-16"><?php the_sub_field('icono'); ?></a>
+                  <a href="<?php the_sub_field('link'); ?>" target="_blank" class="w-40 h-40 border border-white2 text-white2 rounded-50% text-20 flex items-center justify-center mb-16"><?php the_sub_field('icono'); ?></a>
                 <?php endwhile; ?>
               <?php else : ?>
                 <?php // No rows found 

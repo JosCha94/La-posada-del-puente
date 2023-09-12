@@ -13,7 +13,7 @@
 
 .div-bienvenida {
     h2 p {
-        @apply md:text-43 leading-40 text-38;
+        @apply md:text-43 leading-40 text-38 md:w-700 w-350;
 
         em {
             @apply font-EBGaramond-Italic md:text-48 text-44;
@@ -25,7 +25,7 @@
     }
 
     p {
-        @apply md:text-22 text-14;
+        @apply md:text-25 md:leading-25 leading-14 text-14 md:w-700 w-290;
     }
 
     a {
@@ -85,7 +85,7 @@
     // }
 
     h3 p{
-        @apply md:text-50 text-22 md:leading-55 leading-35;
+        @apply md:text-50 text-22 md:leading-55 leading-20 md:w-350 w-150;
         em{
         @apply md:text-60 text-28 font-EBGaramond-Italic
     }
@@ -93,12 +93,13 @@
     }
      
     p {
-        @apply md:text-22 text-14 md:mt-0 mt-40;
+        @apply md:text-25 md:leading-25 leading-14 text-14 md:mt-0 mt-40 md:w-600 w-250;
     }
 
     a {
-        @apply md:mt-34 mt-44;
+        @apply md:mt-34 mt-30;
     }
+    
 }
 
 .sec-ambientes {
@@ -113,6 +114,10 @@
 
     h2 {
         @apply md:text-70 text-white md:leading-70 text-26;
+
+        p{
+            @apply md:leading-70 leading-26
+        }
 
         em {
             @apply font-EBGaramond-Italic md:text-80 text-30;
@@ -171,7 +176,7 @@
 }
 
 .tricks-slider{
-    outline: 5px solid white;
+    outline: none;
 }
 
 
