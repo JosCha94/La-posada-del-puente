@@ -39,7 +39,7 @@ get_header();
                     <?php endif; ?>
                 </div>
 
-                <div class="div2-descubrir md:mb-120 mb-40 md:ml-0 ml-30 md:mr-0 mr-45">
+                <div class="div2-descubrir md:mb-120 mb-40 md:ml-0 ml-30 md:mr-0 mr-45 md:w-55% w-full">
                     <h2 class="text-60 text-brown leading-60">
                         <?php the_sub_field('titulo'); ?>
                     </h2>
@@ -100,7 +100,7 @@ get_header();
                     <?php the_sub_field('texto'); ?>
                 </div>
                 <div class="div6-descubrir flex justify-end md:ml-0 ml-30 md:mr-0 mr-45 md:my-0 my-40">
-                    <h2 class="text-60 text-brown">
+                    <h2 class="text-60 text-brown md:w-50% w-full">
                         <?php the_sub_field('frase'); ?>
                     </h2>
                 </div>
@@ -108,9 +108,32 @@ get_header();
             <?php endwhile; ?>
         <?php endif; ?>
     </section>
-    
-
-
+    <!-- PRUEBA -->
+    <div class="section-about-heros">
+    <div class="grid-wrapper">
+      <div id="w-node-fe6f49c7-c9e9-763e-f140-4ee54c12533f-eb5a0aba" class="stacked-content large">
+        
+        <div class="gallery-wrapper">
+          <div class="large-growing-images">
+            <div class="growing-image small">
+              <div class="growing-background "></div>
+            </div>
+            <div class="growing-image right">
+              <div class="growing-background "></div>
+            </div>
+          </div>
+          <div class="large-growing-images">
+            <div class="growing-image left">
+              <div class="growing-background "></div>
+            </div>
+            <div class="growing-image small">
+              <div class="growing-background "></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </main>
 
 <?php
