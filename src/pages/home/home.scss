@@ -102,6 +102,22 @@
     
 }
 
+.texto-oculto-oasis{
+    h3{ 
+        
+        p{
+        @apply md:text-50 text-22 md:leading-55 leading-20 md:w-350 w-full;
+        em{
+        @apply md:text-60 text-28 font-EBGaramond-Italic
+        }
+
+        }
+    }
+    p{
+        @apply text-14 leading-14 text-center;
+    }
+}
+
 .sec-ambientes {
     .div-ambiente {
         background-size: cover !important;
@@ -168,6 +184,9 @@
         @apply w-full;
         height: calc(100vw*(900/var(--width-base))) !important;
     }
+}
+.tricks-slider_text-2{
+    text-shadow: 4px 6px 8px rgba(0,0,0,0.67);
 }
 
 

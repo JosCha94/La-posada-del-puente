@@ -40,7 +40,7 @@ get_header();
                     <?php endif; ?>
                 </div>
 
-                <div class="div2-descubrir md:mb-120 mb-40 md:ml-0 ml-30 md:mr-0 mr-45 md:w-55% w-full">
+                <div class="div2-descubrir md:mb-120 mb-40 md:ml-0 ml-30 md:mr-0 mr-45 md:w-60% w-full">
                     <h2 class="text-60 text-brown leading-60">
                         <?php the_sub_field('titulo'); ?>
                     </h2>
