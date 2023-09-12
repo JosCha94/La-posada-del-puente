@@ -33,7 +33,7 @@ $(document).ready(function () {
       }else {
         header.addClass('bg-trans')
         $('header .div-head').removeClass('p-30')
-        $('header .div-head').addClass('p-60')
+        $('header .div-head').addClass('md:p-60')
         if (urlActual.includes("/habitacion/h")) {
           $('header .div-head').css('background','transparent')
         }
