@@ -86,15 +86,8 @@
 // }
 
 .sec3-habi {
-
-
     img {
-        @apply h-500;
-
-        @screen md {
-
-            @apply h-850;
-        }
+        @apply w-full md:h-850 h-auto;
     }
 }
 
@@ -136,9 +129,7 @@
     }
 }
 
-.ambiente {
-    @apply w-full h-500
-}
+
 
 #slide-numeros .splide__arrow--prev{
     @apply left--10;
