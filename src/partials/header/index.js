@@ -18,9 +18,9 @@ $(document).ready(function () {
     const currentScrollTop = $(this).scrollTop();
 
     if (currentScrollTop > lastScrollTop) {
-      header.css("display", "none");
+      header.slideUp();
     } else {
-      header.css("display", "block");
+      header.slideDown();
       let scroll = $(window).scrollTop();
       if(scroll > 80){
         header.removeClass('bg-trans')
