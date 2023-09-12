@@ -70,7 +70,7 @@ get_header();
                 <div class="flex md:flex-row flex-col md:mx-350 mx-0 md:pt-0 pt-70 md:px-0 px-40">
                     <div class="detalles-box md:w-50% w-full md:mr-50 mr-0 md:mb-0 mb-30">
                         <!-- imagen zoom -->
-                        <div class="relative md:mb-150 mb-50 h-400">
+                        <div class="relative md:mb-150 mb-50 md:h-400 h-auto">
                             <?php $imagen_plano = get_sub_field('imagen_plano'); ?>
                             <?php $orientacion = get_sub_field('orientacion_imagen_plano'); ?>
                             <?php if ($imagen_plano && $orientacion) : ?>
@@ -104,13 +104,13 @@ get_header();
         <?php endwhile; ?>
     <?php endif; ?>
 
-    <div class="plano-full absolute w-full flex items-start justify-start md:pl-300 pl-0 md:pt-60 pt-250">
+    <div class="plano-full absolute w-full flex items-start justify-start md:pl-300 pl-0 pt-60 ">
 
         <?php if ($imagen_plano && $orientacion) : ?>
             <?php if ($orientacion == 'Horizontal') : ?>
                 <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="rounded-20 plano md:w-75% w-full" />
             <?php elseif ($orientacion == 'Vertical') : ?>
-                <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="rounded-20 plano md:w-auto w-full vh-full ml-150 pb-100" />
+                <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="rounded-20 plano md:w-auto w-75% p-vertical absolute md:top-0 md:left-650 left-50 top-50" />
             <?php endif; ?>
         <?php endif; ?>
         <a href="#" onclick="return false">

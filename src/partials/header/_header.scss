@@ -72,7 +72,7 @@ header a {
 }
 
 .current-menu-item a{
-  @apply font-EBGaramond-Italic md:text-100 text-40;
+  @apply font-EBGaramond-Italic md:text-110 text-40;
   // &::after{
   //   opacity: 1!important;
   // }
@@ -170,6 +170,12 @@ header a {
 #menu-menu-principal-1 .menu-item-506{
   @apply md:hidden block;
   .sub-menu li{
-    @apply mb-15
+    @apply mb-15 text-16;
+  }
+  .sub-menu li:focus{
+    @apply mb-15 text-16 font-EBGaramond-Italic;
+    font-size: calc(100vw * (16 / var(--width-base))) !important;
+    transition: 1s;
   }
 }
+
