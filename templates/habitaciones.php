@@ -49,7 +49,7 @@ get_header();
                                                 <?php the_sub_field('titulo'); ?>
                                             </h2>
                                             <!-- TEXTO -->
-                                            <div class="md:text-22 text-8 md:mb-30 mb-0 md:leading-25 leading-10">
+                                            <div class="md:text-22 text-8 md:mb-30 mb-0 md:leading-25 leading-10 md:pr-0 pr-10">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
                                             <!-- BOTON -->
