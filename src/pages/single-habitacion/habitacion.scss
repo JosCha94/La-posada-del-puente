@@ -186,3 +186,10 @@
 #slide-ambientes .splide__arrows .splide__arrow--next svg {
     display: none;
   }
+
+  .p-vertical{
+    height: auto;
+    @screen md {
+        height: 100vh;
+    }
+  }
