@@ -130,7 +130,7 @@ get_header();
                             <?php $galeria_images = get_sub_field('galeria'); ?>
                             <?php if ($galeria_images) : ?>
                                 <?php foreach ($galeria_images as $galeria_image) : ?>
-                                    <li class="splide__slide w-full md:h-850 h-auto">
+                                    <li class="splide__slide w-full md:h-850 h-auto" style="overflow:auto">
                                         <!-- <a href="<?php echo esc_url($galeria_image['url']); ?>"> -->
                                         <img src="<?php echo esc_url($galeria_image['url']); ?>" alt="<?php echo esc_attr($galeria_image['alt']); ?>" class="ambiente" />
                                         <!-- </a> -->
