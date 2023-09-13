@@ -26,17 +26,50 @@ $(document).ready(function () {
         header.removeClass('bg-trans')
         $('header .div-head').removeClass('p-60')
         $('header .div-head').addClass('p-30')
-        // if (urlActual.includes("/habitacion/h")) {
-        //   $('header .div-head').css('background','#000')
-        // }
-
+        if (scroll > 80 && urlActual.includes("/habitacion/h")) {
+          if($(window).width() > 768){
+          $('header .div-head .logo .blanco-d').css('display','none')
+          $('header .div-head .logo .rosa-d').css('display','block')
+          $('header .div-head .text-logo .blanco').css('display','none')
+          $('header .div-head .text-logo .rosa').css('display','block')
+          $('header .div-head .boton .blanco').css('display','none')
+          $('header .div-head .boton .rosa').css('display','block')
+          $('header .div-head .idioma .language a').removeClass('language__link2').addClass('language__link')
+          $('header .div-head .idioma .language a').css('color','#ffb299')
+          $('header .div-head .idioma .language').css('color','#ffb299')
+          $('header .div-head .hamburger .blanco').css('display','none')
+          $('header .div-head .hamburger .rosa').css('display','block')
+          }else{
+            $('header .div-head .logo .blanco-m').css('display','none')
+            $('header .div-head .logo .rosa-m').css('display','block')
+            $('header .div-head .hamburger .blanco').css('display','none')
+            $('header .div-head .hamburger .rosa').css('display','block')
+          }
+        }
       }else {
         header.addClass('bg-trans')
         $('header .div-head').removeClass('p-30')
         $('header .div-head').addClass('md:p-60')
-        // if (urlActual.includes("/habitacion/h")) {
-        //   $('header .div-head').css('background','transparent')
-        // }
+        if (urlActual.includes("/habitacion/h")) {
+          if($(window).width() > 768){
+          $('header .div-head .logo .blanco-d').css('display','block')
+          $('header .div-head .logo .rosa-d').css('display','none')
+          $('header .div-head .text-logo .blanco').css('display','block')
+          $('header .div-head .text-logo .rosa').css('display','none')
+          $('header .div-head .boton .blanco').css('display','block')
+          $('header .div-head .boton .rosa').css('display','none')
+          $('header .div-head .idioma .language a').removeClass('language__link').addClass('language__link2')
+          $('header .div-head .idioma .language a').css('color','#ffffff')
+          $('header .div-head .idioma .language').css('color','#ffffff')
+          $('header .div-head .hamburger .blanco').css('display','block')
+          $('header .div-head .hamburger .rosa').css('display','none')
+          }else{
+            $('header .div-head .logo .blanco-m').css('display','block')
+            $('header .div-head .logo .rosa-m').css('display','none')
+            $('header .div-head .hamburger .blanco').css('display','block')
+            $('header .div-head .hamburger .rosa').css('display','none')
+          }
+        }
 
       }
 
