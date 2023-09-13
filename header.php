@@ -119,7 +119,7 @@ get_header();
               ?>
             </div>
             <div class="cw-112 ch-100% text-<?= $color ?> flex text-center grid-items-center px-22 ocultar-mov idioma">
-              <p class="language">
+              <p class="language text-<?= $color ?>">
                 <a href="#" onclick="return false" class="
                 <?php if ($color == "black") : ?>
                   language__link3

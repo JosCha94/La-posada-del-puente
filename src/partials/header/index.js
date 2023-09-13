@@ -36,6 +36,7 @@ $(document).ready(function () {
           $('header .div-head .boton .rosa').css('display','block')
           $('header .div-head .idioma .language a').removeClass('language__link2').addClass('language__link')
           $('header .div-head .idioma .language a').css('color','#ffb299')
+          $('header .div-head .idioma .language').css('color','#ffb299')
           $('header .div-head .hamburger .blanco').css('display','none')
           $('header .div-head .hamburger .rosa').css('display','block')
           }else{
@@ -59,6 +60,7 @@ $(document).ready(function () {
           $('header .div-head .boton .rosa').css('display','none')
           $('header .div-head .idioma .language a').removeClass('language__link').addClass('language__link2')
           $('header .div-head .idioma .language a').css('color','#ffffff')
+          $('header .div-head .idioma .language').css('color','#ffffff')
           $('header .div-head .hamburger .blanco').css('display','block')
           $('header .div-head .hamburger .rosa').css('display','none')
           }else{
