@@ -19,10 +19,8 @@ get_header();
   $patron2 = "habitaciones/";
   $patron3 = "habitacion/";
   $color = '';
-  if (substr($ruta_actual, -strlen($patron)) === $patron || substr($ruta_actual, -strlen($patron2)) === $patron2) {
+  if (substr($ruta_actual, -strlen($patron)) === $patron || substr($ruta_actual, -strlen($patron2)) === $patron2 || strpos($ruta_actual, $patron3) !== false) {
     $color = "black";
-  } elseif (strpos($ruta_actual, $patron3) !== false) {
-    $color = "white";
   } else {
     $color = "pink2";
   }
@@ -87,20 +85,15 @@ get_header();
             <?php
             switch ($color) {
               case 'black':
-                // echo '<p class="titu text-black hidden md:block">';
                 echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_10.webp" alt="Logo" class="w-240 hidden md:block">';
                 break;
               case 'white':
-                // echo '<p class="titu text-white hidden md:block">';
                 echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_13.webp" alt="Logo" class="w-240 hidden md:block">';
                 break;
               default:
-                // echo '<p class="titu text-pink2 hidden md:block">';
                 echo '<img src="' . POSADA_URL_DIR . '/public/image/header/POSADA_LOGO_11.webp" alt="Logo" class="w-240 hidden md:block">';
             }
             ?>
-            <!-- <?php the_sub_field('titulo'); ?>
-            </p> -->
           </a>
           <div class="flex">
             <div class="cw-112 ch-100% flex text-center grid-items-center ocultar-mov">
@@ -121,7 +114,7 @@ get_header();
             </div>
             <div class="cw-112 ch-100% text-<?= $color ?> flex text-center grid-items-center px-22 ocultar-mov">
               <p class="language">
-                <a href="#" class="
+                <a href="#" onclick="return false" class="
                 <?php if ($color == "black") : ?>
                   language__link3
               <?php elseif ($color == "white") : ?>
@@ -129,7 +122,7 @@ get_header();
               <?php else : ?>
                 language__link
               <?php endif; ?> is-active text-<?= $color ?>">ES</a> /
-                <a href="#" class="
+                <a href="#" onclick="return false" class="
                 <?php if ($color == "black") : ?>
                   language__link3
               <?php elseif ($color == "white") : ?>
@@ -148,39 +141,12 @@ get_header();
               <?php else : ?>
                 <img src="<?= POSADA_URL_DIR ?>/public/image/header/icon-menu.webp" alt="Logo" class="md:w-62 md:h-62 w-30 h-30">
               <?php endif; ?>
-
-
-              <!-- <div class="hamburger-box">
-                <?php
-                // switch ($color) {
-                //   case 'black':
-                //     echo '<div class="hamburger-inner bg-black after:bg-black before:bg-black"></div>';
-
-                //     break;
-                //   case 'white':
-                //     echo '<div class="hamburger-inner bg-white after:bg-white before:bg-white"></div>';
-
-                //     break;
-                //   default:
-                //     echo '<div class="hamburger-inner bg-pink2 after:bg-pink2 before:bg-pink2"></div>';
-                // }
-                ?>
-              </div> -->
             </div>
           </div>
         <?php endwhile; ?>
       <?php endif; ?>
     </div>
   </header>
-
-  <?php
-  // wp_nav_menu(array(
-  //   'menu' => 'Principal',
-  //   'menu_class' => "flex flex-col gap-20 [&_li]:font-Luxura [&_li_a]:text-18 uppercase [&_.btn-primary]:mx-auto",
-  //   'container_class' => "mobile-menu -mt-100",
-  // ));
-  // 
-  ?>
   <div id="slidemenu" class="bg-pink2 w-100% h-100%">
     <div class="md:px-60 px-30 flex justify-between items-start md:mt-70 mt-30">
 
@@ -198,9 +164,6 @@ get_header();
           
           <a href="<?= home_url() ?>">
           <img src="<?= POSADA_URL_DIR ?>/public/image/header/POSADA_LOGO_13.webp" alt="Logo" class="w-240 hidden md:block ">
-            <!-- <p class="titu text-white hidden md:block ml-306">
-              <?php the_sub_field('titulo'); ?>
-            </p> -->
           </a>
 
           <div class="flex">
@@ -209,8 +172,8 @@ get_header();
             </div>
             <div class="cw-112 ch-100% text-white flex text-center grid-items-center px-22  ocultar-mov">
               <p class="language">
-                <a href="#" class="language__link2 is-active text-white active">ES</a> /
-                <a href="#" class="language__link2 text-white">EN</a>
+                <a href="#" onclick="return false" class="language__link2 is-active text-white active">ES</a> /
+                <a href="#" onclick="return false" class="language__link2 text-white">EN</a>
               </p>
             </div>
             <div class="cw-112 ch-100% flex items-center justify-center">
