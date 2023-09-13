@@ -22,6 +22,9 @@ get_header();
                         the_row(); ?>
                         <?php if (get_sub_field('tipo') == '1') : ?>
                             <!-- BLOQUE NUMERO -->
+                            <?php if (get_sub_field('titulo_bloque') == '' && get_sub_field('numero_habitacion') == '' )  : ?>
+
+                                <?php else: ?>
                             <div class="flex justify-between w-full items-baseline md:px-350 px-20 md:mb-62 mb-10">
 
                                 <?php if (get_sub_field('titulo_bloque') != '') : ?>
@@ -29,6 +32,7 @@ get_header();
                                 <?php endif; ?>
                                 <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-18 whitespace-nowrap"><?php the_sub_field('numero_habitacion'); ?></span>
                             </div>
+                            <?php endif ?>
                             <div class="flex md:mb-190 mb-50 relative md:w-auto w-full md:pl-0 pl-20">
                                 <div>
                                     <?php $imagen = get_sub_field('imagen'); ?>
