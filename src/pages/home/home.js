@@ -86,7 +86,28 @@ $(window).scroll(function () {
       'transition': '2s'
     });
   } else {
+    if (scroll < 1000) {
+      divWidth = '100%';
+      marginLeft = '0px';
+    } else if (scroll >= 1000 && scroll < 1100) {
+      divWidth = `calc(100vw * (700 / var(--width-base)))`;
+      marginLeft = `calc(100vw * (-163 / var(--width-base)))`;
+    } 
+    else if (scroll >= 1100 && scroll < 1280) {
+      divWidth = `calc(100vw * (1200 / var(--width-base)))`;
+      marginLeft = `calc(100vw * (-413 / var(--width-base)))`;
+    } else if (scroll >= 1280) {
+      divWidth = '100%';
+      marginLeft = '0px';
+    }
 
+    $('.div-oasis').css({
+      'width': divWidth,
+      'margin-left': marginLeft,
+      'border-top-left-radius': (scroll < 1280) ? '50%' : '0%',
+      'border-top-right-radius': (scroll < 1280) ? '50%' : '0%',
+      'transition': '2s'
+    });
   }
 });
 

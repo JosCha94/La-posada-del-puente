@@ -77,6 +77,27 @@ $(document).ready(function () {
 
     lastScrollTop = currentScrollTop;
   });
+
+  const rutaActual = window.location.href;
+  const patron = "in/";
+
+  if (rutaActual.endsWith(patron)) {
+
+  }else{
+    $('.ES').addClass('garamond')
+    $('#menu-menu-principal-1 .menu-item-506 .sub-menu li a:eq(1)').addClass('garamond')
+  }
+
+});
+
+$(document).ready(function() {
+
 });
 
 $('#menu-menu-principal-1 .menu-item-506 a').attr('onClick','return false')
+
+$('#menu-menu-principal-1 .menu-item-506 > a').click(function(event){
+  event.preventDefault();
+  $('.sub-menu').slideToggle();
+})
+
