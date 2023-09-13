@@ -48,7 +48,7 @@ get_header();
 
 
                 <div
-                    class="div3-descubrir md:text-30 md:leading-40 text-15 leading-15 flex justify-end md:ml-0 ml-30 md:mr-0 mr-45">
+                    class="div3-descubrir md:text-30 md:leading-40 text-15 leading-15 flex flex-col justify-end md:ml-0 ml-30 md:mr-0 mr-45 md:pl-810 pl-0">
                     <?php the_sub_field('texto'); ?>
                 </div>
 

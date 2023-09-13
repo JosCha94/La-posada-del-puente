@@ -35,13 +35,25 @@
             @apply font-EBGaramond-Italic font-500 leading-20 pl-0;
 
             @screen md {
-                @apply font-500 leading-30 pl-230;
+                @apply font-500 leading-30 pl-230 w-600;
             }
         }
     }
 
     .section-3 {
-        @apply font-EBGaramond-Italic;
+        @apply font-Helvetica;
+        p{
+            @apply w-full;
+        }
+    }
+    .texto-columnas {
+        
+        p{
+            @apply text-16 leading-16 w-full font-helvetica;
+        }
+        @screen md {
+            @apply text-26 leading-30;
+        }
     }
 
     .section-4 {
@@ -65,4 +77,5 @@
 
         }
     }
+    
 }

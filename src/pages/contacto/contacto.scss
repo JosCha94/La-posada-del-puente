@@ -204,6 +204,9 @@
           a:hover{
             @apply text-pink2 font-bold;
           }
+          a:focus, a:active{
+            @apply text-pink2;
+          }
           
         }
         

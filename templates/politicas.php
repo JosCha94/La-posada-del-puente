@@ -14,6 +14,7 @@ get_header();
     color: #ffa187;
     margin-top: 30px;
   }
+  
 
   .contain-politicas p {
     color: #ffa187;
