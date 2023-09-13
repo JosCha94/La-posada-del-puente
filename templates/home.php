@@ -54,12 +54,15 @@ get_header();
 				</li>
 			</ul>
 		</div>
+		<div class="contenedor-titulo-banner h-full w-full flex justify-center items-center absolute top-0 left-0">
 		<?php while (have_rows('banner')) :
 			the_row(); ?>
 			<h1>
 				<?php the_sub_field('titulo'); ?>
 			</h1>
 		<?php endwhile; ?>
+		</div>
+		
 	</section>
 	<section class="bg-pink2 overflow-hidden">
 		<!-- BIENVINIDA -->
