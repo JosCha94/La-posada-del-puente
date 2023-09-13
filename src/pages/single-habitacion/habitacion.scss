@@ -1,5 +1,5 @@
 .sec1-habi {
-    height: 100vh;
+    height: auto;
 
 
     .titulo-banner-habitacion {
@@ -87,7 +87,7 @@
 
 .sec3-habi {
     img {
-        @apply w-full md:h-850 h-auto;
+        @apply h-full w-auto;        
     }
 }
 
