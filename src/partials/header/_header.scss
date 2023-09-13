@@ -159,8 +159,12 @@ header a {
 
 
 .p-30{
-  padding-top:calc(100vw * (30 / var(--width-base)));
-  padding-bottom:calc(100vw * (30 / var(--width-base)));
+  padding-top:calc(100vw * (20 / var(--width-base)));
+  padding-bottom:calc(100vw * (20 / var(--width-base)));
+  @screen md{
+    padding-top:calc(100vw * (30 / var(--width-base)));
+    padding-bottom:calc(100vw * (30 / var(--width-base)));
+  }
 }
 .p-60{
   padding-top:calc(100vw * (60 / var(--width-base)));

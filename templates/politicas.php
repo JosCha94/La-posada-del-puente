@@ -21,8 +21,8 @@ get_header();
 </style>
 
 <main>
-  <section class="contain-politicas py-100 container ">
-    <h1 class="text-120 text-pink2">Politicas de Privacidad</h1>
+  <section class="contain-politicas md:pt-200 pt-100 pb-100 container ">
+    <h1 class="md:text-120 text-60 text-pink2">Politicas de Privacidad</h1>
     <?= $texto ?>
   </section>
 </main>
