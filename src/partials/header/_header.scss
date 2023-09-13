@@ -119,13 +119,13 @@ header a {
     }
 
     &::-webkit-scrollbar-thumb {
-      background-color: #9c9c9c;    /* color of the scroll thumb */
+      background-color: #ffb299;    /* color of the scroll thumb */
       border-radius: 20px;       /* roundness of the scroll thumb */
       border: 1px solid transparent;  /* creates padding around scroll thumb */
     }
 
     &::-webkit-scrollbar-track {
-      background: #fcfcfc;    
+      background: #ffb299;    
     }
   }
 }
@@ -178,4 +178,3 @@ header a {
     transition: 1s;
   }
 }
-

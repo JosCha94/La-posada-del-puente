@@ -12,8 +12,8 @@ get_header();
                 <?php if ($imagen_de_fondo) : ?>
                     <img class="h-full w-full" src="<?php echo esc_url($imagen_de_fondo['url']); ?>" alt="<?php echo esc_attr($imagen_de_fondo['alt']); ?>" />
                     <div class="titulo-banner-habitacion gap-30 flex items-center justify-center absolute md:top-400 top-200 md:left-310 left-30 md:pr-0 pr-30">
-                        <div class="md:w-88 w-45 md:h-88 h-45 rounded-50% bg-transparent flex items-center justify-center ">
-                            <?php the_sub_field('numero_habitacion'); ?>
+                    <div class="w-auto md:text-60 text-22 font-EBGaramond-Italic text-white flex items-center justify-center ">
+                            Bloque <?php the_sub_field('numero_habitacion'); ?>
                         </div>
                         <h1>
                             <?php the_sub_field('titulo'); ?>
@@ -95,7 +95,7 @@ get_header();
                         </div>
                         <?php $imagen_caracteristicas = get_sub_field('imagen_caracteristicas'); ?>
                         <?php if ($imagen_caracteristicas) : ?>
-                            <img src="<?php echo esc_url($imagen_caracteristicas['url']); ?>" alt="<?php echo esc_attr($imagen_caracteristicas['alt']); ?>" class="w-full md:h-716 h-360" />
+                            <img src="<?php echo esc_url($imagen_caracteristicas['url']); ?>" alt="<?php echo esc_attr($imagen_caracteristicas['alt']); ?>" class="w-full md:h-716 h-auto" />
                         <?php endif; ?>
                     </div>
                 </div>
@@ -104,11 +104,11 @@ get_header();
         <?php endwhile; ?>
     <?php endif; ?>
 
-    <div class="plano-full absolute w-full flex items-start justify-start md:pl-300 pl-0 pt-60 ">
+    <div class="plano-full absolute w-full flex items-start justify-start ">
 
         <?php if ($imagen_plano && $orientacion) : ?>
             <?php if ($orientacion == 'Horizontal') : ?>
-                <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="rounded-20 plano md:w-75% w-full" />
+                <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="rounded-20 plano md:w-1200 w-full h-auto absolute md:top-180 md:left-300 top-300" />
             <?php elseif ($orientacion == 'Vertical') : ?>
                 <img src="<?php echo esc_url($imagen_plano['url']); ?>" alt="<?php echo esc_attr($imagen_plano['alt']); ?>" class="rounded-20 plano md:w-auto w-75% p-vertical absolute md:top-0 md:left-650 left-50 top-50" />
             <?php endif; ?>

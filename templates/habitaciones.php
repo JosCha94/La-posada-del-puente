@@ -25,9 +25,9 @@ get_header();
                             <div class="flex justify-between w-full items-baseline md:px-350 px-20 md:mb-62 mb-10">
 
                                 <?php if (get_sub_field('titulo_bloque') != '') : ?>
-                                    <span class="md:text-50 text-15 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
+                                    <span class="md:text-50 text-22 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
                                 <?php endif; ?>
-                                <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-12 whitespace-nowrap"><?php the_sub_field('numero_habitacion'); ?></span>
+                                <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-18 whitespace-nowrap"><?php the_sub_field('numero_habitacion'); ?></span>
                             </div>
                             <div class="flex md:mb-190 mb-50 relative md:w-auto w-full md:pl-0 pl-20">
                                 <div>
@@ -63,9 +63,9 @@ get_header();
                             <div class="flex justify-between w-full items-baseline md:px-350 px-20 md:mb-62 mb-10">
 
                                 <?php if (get_sub_field('titulo_bloque') != '') : ?>
-                                    <span class="md:text-50 text-15 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
+                                    <span class="md:text-50 text-22 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
                                 <?php endif; ?>
-                                <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-12 whitespace-nowrap"><?php the_sub_field('numero_habitacion'); ?></span>
+                                <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-18 whitespace-nowrap"><?php the_sub_field('numero_habitacion'); ?></span>
                             </div>
                             <!-- cuadro blanco semicirculo arriba -->
                             <div class="flex md:mb-190 mb-50 relative">
@@ -98,9 +98,9 @@ get_header();
                             <div class="flex justify-between w-full items-baseline md:px-350 px-20 md:mb-62 mb-10">
 
                                 <?php if (get_sub_field('titulo_bloque') != '') : ?>
-                                    <span class="md:text-50 text-15 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
+                                    <span class="md:text-50 text-22 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
                                 <?php endif; ?>
-                                <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-12 whitespace-nowrap"><?php the_sub_field('numero_habitacion'); ?></span>
+                                <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-18 whitespace-nowrap"><?php the_sub_field('numero_habitacion'); ?></span>
                             </div>
                             <div class="flex md:mb-190 mb-50 relative">
                                 <div class="md:w-481 w-115 md:h-716 h-179">
@@ -131,9 +131,9 @@ get_header();
                             <div class="flex justify-between w-full items-baseline md:px-350 px-20 md:mb-62 mb-10">
 
                                 <?php if (get_sub_field('titulo_bloque') != '') : ?>
-                                    <span class="md:text-50 text-15 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
+                                    <span class="md:text-50 text-22 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
                                 <?php endif; ?>
-                                <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-12 whitespace-nowrap"><?php the_sub_field('numero_habitacion'); ?></span>
+                                <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-18 whitespace-nowrap"><?php the_sub_field('numero_habitacion'); ?></span>
                             </div>
                             <div class="flex md:mb-190 mb-80 relative">
                                 <div class=" md:w-481 w-120 flex flex-col items-start md:pt-90 pt-29">
