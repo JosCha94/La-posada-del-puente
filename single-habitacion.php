@@ -14,7 +14,7 @@ get_header();
                     <img class="h-full w-auto" src="<?php echo esc_url($imagen_de_fondo['url']); ?>" alt="<?php echo esc_attr($imagen_de_fondo['alt']); ?>" />
                     <div class="titulo-banner-habitacion gap-30 flex items-center justify-center absolute md:top-400 md:top-200 top-100 md:left-310 left-30 md:pr-0 pr-30">
                     <div class="w-auto md:text-60 text-22 font-EBGaramond-Italic text-white flex items-center justify-center ">
-                            Bloque <?php the_sub_field('numero_habitacion'); ?>
+                            <?php the_sub_field('numero_habitacion'); ?>
                         </div>
                         <h1>
                             <?php the_sub_field('titulo'); ?>
@@ -130,7 +130,7 @@ get_header();
                             <?php $galeria_images = get_sub_field('galeria'); ?>
                             <?php if ($galeria_images) : ?>
                                 <?php foreach ($galeria_images as $galeria_image) : ?>
-                                    <li class="splide__slide w-full md:h-850 h-auto" style="overflow:auto">
+                                    <li class="splide__slide w-full md:h-850 h-auto">
                                         <!-- <a href="<?php echo esc_url($galeria_image['url']); ?>"> -->
                                         <img src="<?php echo esc_url($galeria_image['url']); ?>" alt="<?php echo esc_attr($galeria_image['alt']); ?>" class="ambiente" />
                                         <!-- </a> -->
