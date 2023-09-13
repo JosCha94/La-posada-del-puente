@@ -127,7 +127,7 @@ get_header();
                 language__link2
               <?php else : ?>
                 language__link
-              <?php endif; ?> is-active text-<?= $color ?>">ES</a> /
+              <?php endif; ?> is-active text-<?= $color ?> ES">ES</a> /
                 <a href="#" onclick="return false" class="
                 <?php if ($color == "black") : ?>
                   language__link3
@@ -135,7 +135,7 @@ get_header();
                 language__link2
               <?php else : ?>
                 language__link
-              <?php endif; ?> text-<?= $color ?>">EN</a>
+              <?php endif; ?> text-<?= $color ?> EN">EN</a>
               </p>
             </div>
             <div class="hamburger hamburger--spring opacity-100 [&.is-active_hamburger-inner:before]:bg-white">
@@ -179,8 +179,8 @@ get_header();
             </div>
             <div class="cw-112 ch-100% text-white flex text-center grid-items-center px-22  ocultar-mov">
               <p class="language">
-                <a href="#" onclick="return false" class="language__link2 is-active text-white active">ES</a> /
-                <a href="#" onclick="return false" class="language__link2 text-white">EN</a>
+                <a href="#" onclick="return false" class="language__link2 is-active text-white ES">ES</a> /
+                <a href="#" onclick="return false" class="language__link2 text-white EN">EN</a>
               </p>
             </div>
             <div class="cw-112 ch-100% flex items-center justify-center">
