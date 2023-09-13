@@ -12,7 +12,6 @@ get_header();
             <div class="date-today flex justify-end md:mb-80 mb-30 md:mt-30 mt-0 md:text-35 text-14">
                 <?php
                 date_default_timezone_set('America/Mexico_City');
-
                 $fecha_actual = date("d / m / y ");
                 echo $fecha_actual;
                 ?>
