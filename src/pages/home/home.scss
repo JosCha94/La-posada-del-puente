@@ -1,15 +1,23 @@
 .sec-banner-home {
 
     // @apply md:hidden
-    h1 {
-        @apply md:text-142 text-center md:top-280 md:left-510 absolute text-40 top-300 left-65;
-
-        em {
-            @apply font-EBGaramond-Italic md:text-162 text-44;
-
-        }
+    .contenedor-titulo-banner{
+        h1 {
+            @apply md:text-142 text-center text-40;
+            em {
+                @apply font-EBGaramond-Italic md:text-162 text-44 text-center;
+            
+                }
     }
-}
+    // h1 {
+    //     @apply md:text-142 text-center md:top-280 md:left-510 absolute text-40 top-300 left-65;
+
+    //     em {
+    //         @apply font-EBGaramond-Italic md:text-162 text-44;
+
+    //     }
+    // }
+}}
 
 .div-bienvenida {
     h2 p {

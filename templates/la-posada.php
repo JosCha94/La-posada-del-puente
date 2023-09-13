@@ -43,7 +43,7 @@ get_header();
                     <div class="md:w-530 w-full flex-col md:row items-center justify-center md:text-26 md:leading-30 text-16 leading-16">
                         <?php the_sub_field('texto_3'); ?>
                     </div>
-                    <div class="md:w-580 w-full md:pl-50 px-0 md:pt-0 pt-35 md:text-26 md:leading-30 text-16 leading-16">
+                    <div class="md:w-580 w-full md:pl-50 px-0 md:pt-0 pt-0 md:text-26 md:leading-30 text-16 leading-16">
                         <?php the_sub_field('texto_4'); ?>
                     </div>
                 </section>

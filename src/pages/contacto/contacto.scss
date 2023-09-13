@@ -32,10 +32,10 @@
 
         //estilos para validaciones, texto rojo
         .wpcf7-not-valid-tip{
-          @apply text-8 text-helvetica  pt-0 text-right;
+          @apply text-8 text-helvetica  pt-0 text-right absolute right-0 top-0 z-50;
           border-top: none;
           @screen md {
-            @apply text-20;
+            @apply text-20 relative;
             border-top: none;
           }
         }
@@ -101,7 +101,7 @@
           }
         }
         .wpcf7-not-valid-tip{
-          @apply text-8 text-helvetica pt-0 text-right;
+          @apply text-8 text-helvetica pt-0 text-right absolute top-20 right-0;
           border-top: none;
           @screen md {
             @apply text-20 absolute top-50 right-0;
@@ -144,7 +144,7 @@
           }
         }
         .wpcf7-not-valid-tip{
-          @apply text-8 text-helvetica pt-0 text-right;
+          @apply text-8 text-helvetica pt-0 text-right absolute top-20 right-0;
           border-top: none;
           @screen md {
             @apply text-20 absolute top-125 right-0;
@@ -155,9 +155,17 @@
 
       .telefono-sobre{
         input{
-          @apply w-150 border-none;
+          @apply w-168 border-none;
           @screen md{
             @apply w-700 border-none;
+          }
+        }
+        .wpcf7-not-valid-tip{
+          @apply text-8 text-helvetica pt-0 text-right absolute top-18 right-0;
+          border-top: none;
+          @screen md {
+            @apply text-20 absolute top-125 right-0;
+            border-top: none;
           }
         }
       }
