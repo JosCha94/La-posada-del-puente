@@ -80,26 +80,41 @@ get_header();
 			<?php endwhile; ?>
 		<?php endif; ?>
 		<!-- OASIS -->
-		<div class="bg-coffee rounded-t-50% md:mt-100 w-full md:h-1920 flex justify-center mt-50 h-380 div-oasis relative">
-			<?php if (have_rows('oasis')) : ?>
+		<?php if (have_rows('oasis')) : ?>
 				<?php while (have_rows('oasis')) :
 					the_row(); ?>
+		<div class="bg-coffee rounded-t-50% md:mt-100 w-full md:h-1920 flex justify-center mt-50 h-380 div-oasis relative">
+			
 					<img id="js-logo" class="absolute md:top-200 top-30 md:w-1400 w-320 titulo-oasis" src="<?= POSADA_URL_DIR ?>/public/image/home/POSADA_TEXTOCIRCULAR.webp" alt="Oasis cercano y secreto">
-					<div class="flex flex-col grid-items-center md:pt-60 text-center w-auto h-auto rounded-50% md:mt-400 mt-440 relative">
+
+					<?php $imagen2 = get_sub_field('imagen'); ?>
+						<?php if ($imagen2) : ?>
+							<img src="<?php echo esc_url($imagen2['url']); ?>" alt="<?php echo esc_attr($imagen2['alt']); ?>" class="rounded-50% md:w-476 md:h-476 w-175 h-175 md:hidden block absolute top-100" />
+						<?php endif; ?>
+
+					<div class="flex flex-col grid-items-center md:pt-60 text-center w-auto h-auto rounded-50% md:mt-400 mt-300 relative">
+						<div class="md:block hidden">
 						<h3 class="mb-56 md:static absolute top--25"> <?php the_sub_field('titulo'); ?>
 						</h3>
+						</div>
 						<?php $imagen = get_sub_field('imagen'); ?>
 						<?php if ($imagen) : ?>
 							<img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="rounded-50% md:w-476 md:h-476 md:static mb-48 w-175 h-175 absolute md:top--80 top--95" />
 						<?php endif; ?>
+						<div class="md:block hidden">
 						<?php the_sub_field('texto'); ?>
 						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3"><?php the_sub_field('texto_boton'); ?></a>
+						</div>
 					</div>
-				<?php endwhile; ?>
+				
+		</div>
+		<div class="w-full bg-coffee md:hidden texto-oculto-oasis px-55 text-center pb-40">
+			<h3 class="mb-30 px-50"> <?php the_sub_field('titulo'); ?></h3>
+			<?php the_sub_field('texto'); ?>
+			<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 mt-30"><?php the_sub_field('texto_boton'); ?></a>
+		</div>
+		<?php endwhile; ?>
 			<?php endif; ?>
-		</div>
-		<div class="w-full h-300 bg-coffee md:hidden">
-		</div>
 	</section>
 	
 	<!-- SLIDER NUEVO AMBIENTES -->
@@ -120,7 +135,7 @@ get_header();
 										<img loading="lazy" src="<?php echo esc_url($imagen2['url']); ?>" alt=""
 											class="image-10 md:w-445 w-180 md:h-750 h-300 object-cover rounded-t-250" />
 										<div class="tricks-slider_flex absolute w-full h-full text-white flex items-center">
-											<p class="tricks-slider_text-2 md:text-80 text-35 mx-auto">
+											<p class="tricks-slider_text-2 md:text-70 text-25 mx-auto">
 												<?php the_sub_field('titulo'); ?>
 											</p>
 										</div>

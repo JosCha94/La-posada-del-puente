@@ -41,24 +41,123 @@
         }
         
       }
-      .informacion-sobre{
-        @apply h-auto w-full;
-        p{
-          input{
-            @apply pt-0;
-            @screen md {
-              @apply w-full pt-15;
-              border-top: 1px solid #ffb299;
+      //TEXT AREA
+      // .informacion-sobre{
+      //   @apply h-auto w-full;
+      //   p{
+      //     input{
+      //       @apply pt-0;
+      //       @screen md {
+      //         @apply w-full pt-15;
+      //         border-top: 1px solid #ffb299;
+      //       }
+      //     }
+      //   }
+      //   .wpcf7-form-control-wrap{
+      //     @apply relative;
+      //     .wpcf7-not-valid-tip{
+      //       @apply top-15 right-0;
+      //       @screen md {
+      //         @apply absolute top-45 right-0;
+      //       }
+      //     }
+      //   }
+      // }
+      .nombre-sobre{
+        @apply relative mb-20;
+        @screen md{
+          @apply relative mb-20;
+        }
+        .wpcf7-form-control-wrap{
+          @apply absolute top-0 left-0 w-full;
+          textarea{
+            @apply bg-transparent h-40 border-none leading-25 overflow-hidden;
+            text-indent: calc(100vw*(110/var(--width-base)));
+            border-bottom: 1px solid #ffb299;
+            resize: none;
+            @screen md{
+              @apply bg-transparent w-full h-60 border-none leading-90 overflow-hidden;
+              border-bottom: 0;
+              text-indent: calc(100vw*(320/var(--width-base)));
+              resize: none;
+            }
+            &:focus-visible{
+              @apply border-none outline-none text-pink2;
+              border-bottom: 0;
+              border-bottom: 1px solid #ffb299;
+              @screen md{
+                @apply border-none outline-none text-pink2;
+              }
+            }
+            &:focus{
+              @apply text-pink2;
+            }
+            &:first-line{
+              @apply leading-18;
+              @screen md{
+                @apply leading-55;
+              }
             }
           }
         }
+        .wpcf7-not-valid-tip{
+          @apply text-8 text-helvetica pt-0 text-right;
+          border-top: none;
+          @screen md {
+            @apply text-20 absolute top-50 right-0;
+            border-top: none;
+          }
+        }
+      }
+
+      .informacion-sobre{
+        @apply relative mb-20;
+        @screen md{
+          @apply relative mb-100;
+        }
         .wpcf7-form-control-wrap{
-          @apply relative;
-          .wpcf7-not-valid-tip{
-            @apply top-15 right-0;
-            @screen md {
-              @apply absolute top-45 right-0;
+          @apply absolute top-0 left-0 w-full;
+          textarea{
+            @apply bg-transparent h-40 border-none leading-25 overflow-hidden;
+            text-indent: calc(100vw*(150/var(--width-base)));
+            border-bottom: 1px solid #ffb299;
+            resize: none;
+            @screen md{
+              @apply bg-transparent w-full h-130 border-none leading-90 overflow-hidden;
+              border-bottom: 1px solid #ffb299;
+              text-indent: calc(100vw*(430/var(--width-base)));
+              resize: none;
             }
+            &:focus-visible{
+              @apply border-none outline-none text-pink2;
+              border-bottom: 1px solid #ffb299;
+            }
+            &:focus{
+              @apply text-pink2;
+            }
+            &:first-line{
+              @apply leading-18;
+              @screen md{
+                @apply leading-55;
+              }
+            }
+          }
+        }
+        .wpcf7-not-valid-tip{
+          @apply text-8 text-helvetica pt-0 text-right;
+          border-top: none;
+          @screen md {
+            @apply text-20 absolute top-125 right-0;
+            border-top: none;
+          }
+        }
+      }
+
+      .telefono-sobre{
+        input{
+          @apply w-165 border-none;
+          @screen md{
+            @apply w-700 border-none;
           }
         }
       }
