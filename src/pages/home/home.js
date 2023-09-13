@@ -92,11 +92,20 @@ $(window).scroll(function () {
 
 // ROTAR CIRCULO OASIS
 
-$(window).scroll(function() {
-  var theta = $(document).scrollTop() / -4 % Math.PI;
-  $('#js-logo').css('transform', 'rotate(' + theta + 'rad)');
-  $('#js-logo').css('transition', '2s');
-});
+// $(window).scroll(function() {
+//   var theta = $(document).scrollTop() / 40 % Math.PI;
+//   $('#js-logo').css('transform', 'rotate(' + theta + 'rad)');
+//   $('#js-logo').css('transition', '2s');
+// });
+
+window.onscroll = function () {
+  scrollRotate();
+};
+
+function scrollRotate() {
+  let image = document.getElementById("js-logo");
+  image.style.transform = "rotate(" + window.pageYOffset/50 + "deg)";
+}
 
 
 //SLIDER 2

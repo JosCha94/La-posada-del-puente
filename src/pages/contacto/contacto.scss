@@ -204,6 +204,9 @@
           a:hover{
             @apply text-pink2 font-bold;
           }
+          a:focus, a:active{
+            @apply text-pink2;
+          }
           
         }
         
@@ -271,7 +274,7 @@
   }
 }
 
-.wp-image-314 {
+.wp-image-292 {
   @apply mt-10 w-120 mb-20;
   @screen md{
     @apply mt-50 w-250;

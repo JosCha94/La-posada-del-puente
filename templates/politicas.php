@@ -10,19 +10,13 @@ get_header();
 ?>
 
 <style>
-  .contain-politicas h2 {
-    color: #ffa187;
-    margin-top: 30px;
-  }
-
-  .contain-politicas p {
-    color: #ffa187;
-  }
+  
+  /* LOS ESTILOS DE POLITICAS DE PRIVACIDAD SE PONDRA EN FOOTER.SCSS */
 </style>
 
 <main>
-  <section class="contain-politicas md:pt-200 pt-100 pb-100 container ">
-    <h1 class="md:text-120 text-60 text-pink2">Politicas de Privacidad</h1>
+  <section class="contain-politicas md:pt-250 pt-100 pb-100 container md:px-300 px-50">
+    <h1 class="md:text-120 text-40 md:pb-100 pb-40 text-pink2 text-center ">Politicas <em class="font-EBGaramond-Italic md:text-130 text-51">de Privacidad</em></h1>
     <?= $texto ?>
   </section>
 </main>
