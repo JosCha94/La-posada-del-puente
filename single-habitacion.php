@@ -5,13 +5,14 @@ get_header();
 ?>
 <main>
     <section class="w-100% relative sec1-habi md:mb-90 mb-40">
+        <div>
         <?php if (have_rows('banner')) : ?>
             <?php while (have_rows('banner')) :
                 the_row(); ?>
                 <?php $imagen_de_fondo = get_sub_field('imagen_de_fondo'); ?>
                 <?php if ($imagen_de_fondo) : ?>
-                    <img class="h-full w-full" src="<?php echo esc_url($imagen_de_fondo['url']); ?>" alt="<?php echo esc_attr($imagen_de_fondo['alt']); ?>" />
-                    <div class="titulo-banner-habitacion gap-30 flex items-center justify-center absolute md:top-400 top-200 md:left-310 left-30 md:pr-0 pr-30">
+                    <img class="h-full w-auto" src="<?php echo esc_url($imagen_de_fondo['url']); ?>" alt="<?php echo esc_attr($imagen_de_fondo['alt']); ?>" />
+                    <div class="titulo-banner-habitacion gap-30 flex items-center justify-center absolute md:top-400 md:top-200 top-100 md:left-310 left-30 md:pr-0 pr-30">
                     <div class="w-auto md:text-60 text-22 font-EBGaramond-Italic text-white flex items-center justify-center ">
                             Bloque <?php the_sub_field('numero_habitacion'); ?>
                         </div>
@@ -23,6 +24,7 @@ get_header();
                 <?php endif; ?>
             <?php endwhile; ?>
         <?php endif; ?>
+        </div>
         <!-- ------------------ -->
         <div class="md:w-600 w-300 absolute top-800 md:left-630 left-10 hidden">
             <?php
@@ -128,7 +130,7 @@ get_header();
                             <?php $galeria_images = get_sub_field('galeria'); ?>
                             <?php if ($galeria_images) : ?>
                                 <?php foreach ($galeria_images as $galeria_image) : ?>
-                                    <li class="splide__slide">
+                                    <li class="splide__slide w-full md:h-850 h-auto">
                                         <!-- <a href="<?php echo esc_url($galeria_image['url']); ?>"> -->
                                         <img src="<?php echo esc_url($galeria_image['url']); ?>" alt="<?php echo esc_attr($galeria_image['alt']); ?>" class="ambiente" />
                                         <!-- </a> -->
