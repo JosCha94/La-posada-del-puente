@@ -26,17 +26,17 @@ $(document).ready(function () {
         header.removeClass('bg-trans')
         $('header .div-head').removeClass('p-60')
         $('header .div-head').addClass('p-30')
-        if (urlActual.includes("/habitacion/h")) {
-          $('header .div-head').css('background','#000')
-        }
+        // if (urlActual.includes("/habitacion/h")) {
+        //   $('header .div-head').css('background','#000')
+        // }
 
       }else {
         header.addClass('bg-trans')
         $('header .div-head').removeClass('p-30')
         $('header .div-head').addClass('md:p-60')
-        if (urlActual.includes("/habitacion/h")) {
-          $('header .div-head').css('background','transparent')
-        }
+        // if (urlActual.includes("/habitacion/h")) {
+        //   $('header .div-head').css('background','transparent')
+        // }
 
       }
 
