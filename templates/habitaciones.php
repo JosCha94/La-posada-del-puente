@@ -9,7 +9,7 @@ get_header();
     <?php if (have_rows('nuestras_habitaciones')) : ?>
         <?php while (have_rows('nuestras_habitaciones')) :
             the_row(); ?>
-            <section class="sec-habitaciones-1 md:vh-full flex flex-col md:gap-125 gap-50 justify-center items-center md:mb-150 mb-80 md:pt-0 pt-130">
+            <section class="sec-habitaciones-1 md:vh-full flex flex-col md:gap-125 gap-50 justify-center items-center md:pb-150 pb-80 md:pt-300 pt-130">
                 <h1>
                     <?php the_sub_field('titulo'); ?>
                 </h1>
