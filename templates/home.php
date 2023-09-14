@@ -112,7 +112,7 @@ get_header();
 				
 		</div>
 		<div class="w-full bg-coffee md:hidden texto-oculto-oasis px-55 text-center pb-40">
-			<h3 class="mb-30 px-50"> <?php the_sub_field('titulo'); ?></h3>
+			<h3 class="mb-30 px-0"> <?php the_sub_field('titulo'); ?></h3>
 			<?php the_sub_field('texto'); ?>
 			<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 mt-30"><?php the_sub_field('texto_boton'); ?></a>
 		</div>
