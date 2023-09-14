@@ -60,13 +60,13 @@
 
     .div5-descubrir{
         p{
-                @apply md:w-50% w-full text-coffee2;
+                @apply md:w-50% w-full text-coffee2 md:text-25 text-18 md:leading-28 leading-18;
                 em{
-                    @apply font-EBGaramond-Italic;
-                    span{
-                        @apply font-EBGaramond-Italic;
-                    }
+                    @apply font-EBGaramond-Italic md:text-35 text-25 md:leading-28 leading-18  text-coffee_light;
                 }
+                span{
+                        @apply font-EBGaramond-Italic md:text-28 text-18 md:leading-28 leading-18 text-coffee2;
+                    }
         }
             
     }
