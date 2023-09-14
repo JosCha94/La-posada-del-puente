@@ -11,7 +11,8 @@ $(document).ready(function() {
 
 let configDate = {
     locale: 'es',
-    minDate: "today"
+    minDate: "today",
+    disableMobile: "true"
 }
 
 flatpickr(".arrival-time", configDate);

@@ -64,22 +64,38 @@
       //   }
       // }
       .nombre-sobre{
-        @apply relative mb-15;
+        @apply relative mb-17 z-100;
         @screen md{
-          @apply relative mb-20;
+          @apply relative mb-20 z-100;
+        }
+        .nombre-texto-form{
+          @apply w-108 bg-white relative z-500;
+          @screen md{
+            @apply w-320;
+          }
+          p{
+            @apply w-full;
+          }
         }
         .wpcf7-form-control-wrap{
           @apply absolute top-0 left-0 w-full;
+          
+          @screen md{
+            @apply absolute top-0 left-325 w-600;
+            
+          }
           textarea{
-            @apply bg-transparent h-35 border-none leading-20 overflow-hidden;
+            @apply bg-transparent h-35 border-none leading-19 overflow-hidden;
             text-indent: calc(100vw*(110/var(--width-base)));
             border-bottom: 1px solid #ffb299;
             resize: none;
+            white-space: normal;
             @screen md{
               @apply bg-transparent w-full h-60 border-none leading-54 overflow-hidden;
               border-bottom: 0;
-              text-indent: calc(100vw*(320/var(--width-base)));
+              text-indent: calc(100vw*(0/var(--width-base)));
               resize: none;
+              white-space: nowrap;
             }
             &:focus-visible{
               @apply border-none outline-none text-pink2;
@@ -115,10 +131,19 @@
         @screen md{
           @apply relative mb-100;
         }
+        .informacion-texto-form{
+          @apply w-150 bg-white relative z-500;
+          @screen md{
+            @apply w-430 bg-skyblue;
+          }
+          p{
+            @apply w-full;
+          }
+        }
         .wpcf7-form-control-wrap{
           @apply absolute top-0 left-0 w-full;
           textarea{
-            @apply bg-transparent h-35 border-none leading-20 overflow-hidden;
+            @apply bg-transparent h-35 border-none leading-19 overflow-hidden;
             text-indent: calc(100vw*(150/var(--width-base)));
             border-bottom: 1px solid #ffb299;
             resize: none;
@@ -139,6 +164,7 @@
               @apply leading-18;
               @screen md{
                 @apply leading-55;
+                white-space: normal;
               }
             }
           }
