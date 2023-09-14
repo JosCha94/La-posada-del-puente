@@ -137,7 +137,7 @@ get_header();
 									<?php if ($imagen2): ?>
 										<img loading="lazy" src="<?php echo esc_url($imagen2['url']); ?>" alt=""
 											class="image-10 md:w-445 w-180 md:h-750 h-300 object-cover rounded-t-250" />
-										<div class="layer-opaco absolute md:h-750 h-300 md:w-445 w-180 bg-black z-800 rounded-t-250 opacity-40%"></div>
+										<div class="layer-opaco absolute md:h-750 h-300 md:w-445 w-180 bg-black z-800 rounded-t-250 opacity-30%"></div>
 										<div class="tricks-slider_flex absolute w-full h-full text-white flex items-center z-900">
 											<p class="tricks-slider_text-2 md:text-70 text-25 mx-auto">
 												<?php the_sub_field('titulo'); ?>
