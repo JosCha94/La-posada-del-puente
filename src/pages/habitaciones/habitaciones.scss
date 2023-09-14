@@ -25,8 +25,8 @@
 }
 
 .borde-redondo {
-    border-top-left-radius: 80px;
-    border-top-right-radius: 80px;
+    border-top-left-radius: calc(100vw*(250/var(--width-base)));
+    border-top-right-radius: calc(100vw*(250/var(--width-base)));
 
     @screen md {
         @apply md:rounded-t-50%;
