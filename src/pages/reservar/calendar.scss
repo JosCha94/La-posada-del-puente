@@ -1,18 +1,18 @@
 //CALENDARIO
 .flatpickr-calendar {
-  
+
   .flatpickr-months {
 
-      .flatpickr-next-month svg,
-      .flatpickr-prev-month svg {
-          fill: #ffb299;
-      }
+    .flatpickr-next-month svg,
+    .flatpickr-prev-month svg {
+      fill: #ffb299;
+    }
 
-      ;
+    ;
 
-      .flatpickr-month {
-          color: #ffb299;
-      }
+    .flatpickr-month {
+      color: #ffb299;
+    }
   }
 }
 
@@ -28,9 +28,11 @@
   border-color: #ffb299;
 }
 
-.flatpickr-day.prevMonthDay, .flatpickr-day.nextMonthDay{
+.flatpickr-day.prevMonthDay,
+.flatpickr-day.nextMonthDay {
   @apply text-pink2;
 }
+
 .flatpickr-months .flatpickr-prev-month,
 .flatpickr-months .flatpickr-next-month {
   @apply p-14;
@@ -179,6 +181,7 @@
           &.flatpickr-disabled {
             @apply text-gray;
           }
+
           &.flatpickr-disabled:hover {
             @apply bg-coffee2 text-gray;
           }
@@ -189,11 +192,12 @@
 
           &.selected {
             @apply bg-pink2 text-coffee2 border-none;
-            
+
           }
 
         }
-        .flatpickr-day:hover{
+
+        .flatpickr-day:hover {
           @apply bg-pink2 text-coffee2 border-none;
         }
       }

@@ -1,12 +1,13 @@
-.sec-politicas{
-    h2{
+.sec-politicas {
+    h2 {
         @apply text-pink2 md:text-50 text-30 md:leading-28 leading-18 mt-30 mb-10;
-        em{
+
+        em {
             @apply font-EBGaramond-Italic text-60;
         }
     }
 
-    p{
+    p {
         @apply text-pink2 md:text-25 text-18 md:leading-28 leading-18;
     }
 }

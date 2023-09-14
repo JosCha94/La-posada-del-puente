@@ -10,7 +10,6 @@ get_header();
 ?>
 
 <style>
-  
   /* LOS ESTILOS DE POLITICAS DE PRIVACIDAD SE PONDRA EN FOOTER.SCSS */
 </style>
 

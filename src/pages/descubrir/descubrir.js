@@ -15,12 +15,12 @@ $(document).ready(function () {
 // GALERIA IMGS
 $(window).scroll(function () {
     let ancho_pantalla = $(window).width();
-    
-    
-    if (ancho_pantalla>=768) {
-        let scroll2 = $(window).scrollTop()-ancho_pantalla+1200;
+
+
+    if (ancho_pantalla >= 768) {
+        let scroll2 = $(window).scrollTop() - ancho_pantalla + 1200;
         console.log(scroll2);
-        $('.imgf0').html('<p>'+scroll2+'</p>');
+        $('.imgf0').html('<p>' + scroll2 + '</p>');
         if (scroll2 >= 1800) {
             let newWidth = 500 + (scroll2 - 2000); // Calcula el nuevo ancho
             let newWidth2 = 1100 - (scroll2 - 2000); // Calcula el nuevo ancho
@@ -28,10 +28,10 @@ $(window).scroll(function () {
                 $('.imagen1').css('width', 'calc(100vw * (' + newWidth + ' / var(--width-base)))');
                 $('.imagen2').css('width', 'calc(100vw * (' + newWidth2 + ' / var(--width-base)))');
             }
-            $('.imgf1').html('<p>'+newWidth+'</p>');
-            $('.imgf2').html('<p>'+newWidth2+'</p>');
+            $('.imgf1').html('<p>' + newWidth + '</p>');
+            $('.imgf2').html('<p>' + newWidth2 + '</p>');
         }
-    
+
         if (scroll2 >= 2300) {
             let newWidth = 500 + (scroll2 - 2300);
             let newWidth2 = 1100 - (scroll2 - 2300);
@@ -39,26 +39,26 @@ $(window).scroll(function () {
                 $('.imagen3').css('width', 'calc(100vw * (' + newWidth2 + ' / var(--width-base)))');
                 $('.imagen4').css('width', 'calc(100vw * (' + newWidth + ' / var(--width-base)))');
             }
-            $('.imgf3').html('<p>'+newWidth+'</p>');
-            $('.imgf4').html('<p>'+newWidth2+'</p>');
+            $('.imgf3').html('<p>' + newWidth + '</p>');
+            $('.imgf4').html('<p>' + newWidth2 + '</p>');
         }
-    }else{
+    } else {
         //RESPONSIVE
-        let scroll2 = $(window).scrollTop()-ancho_pantalla;
+        let scroll2 = $(window).scrollTop() - ancho_pantalla;
         console.log(scroll2);
-        $('.imgf0').html('<p>'+scroll2+'</p>');
+        $('.imgf0').html('<p>' + scroll2 + '</p>');
         if (scroll2 >= 200) {
-            
+
             let newWidth = 80 + (scroll2 - 500); // Calcula el nuevo ancho
             let newWidth2 = 160 - (scroll2 - 500); // Calcula el nuevo ancho
             if (newWidth < 250) {
                 $('.imagen1').css('width', 'calc(100vw * (' + newWidth + ' / var(--width-base)))');
                 $('.imagen2').css('width', 'calc(100vw * (' + newWidth2 + ' / var(--width-base)))');
             }
-            $('.imgf1').html('<p>'+newWidth+'</p>');
-            $('.imgf2').html('<p>'+newWidth2+'</p>');
+            $('.imgf1').html('<p>' + newWidth + '</p>');
+            $('.imgf2').html('<p>' + newWidth2 + '</p>');
         }
-    
+
         if (scroll2 >= 200) {
             let newWidth = 80 + (scroll2 - 500);
             let newWidth2 = 160 - (scroll2 - 500);
@@ -66,12 +66,12 @@ $(window).scroll(function () {
                 $('.imagen3').css('width', 'calc(100vw * (' + newWidth2 + ' / var(--width-base)))');
                 $('.imagen4').css('width', 'calc(100vw * (' + newWidth + ' / var(--width-base)))');
             }
-            $('.imgf3').html('<p>'+newWidth+'</p>');
-            $('.imgf4').html('<p>'+newWidth2+'</p>');
+            $('.imgf3').html('<p>' + newWidth + '</p>');
+            $('.imgf4').html('<p>' + newWidth2 + '</p>');
         }
     }
-    
-    
+
+
 });
 
 $(document).ready(function () {

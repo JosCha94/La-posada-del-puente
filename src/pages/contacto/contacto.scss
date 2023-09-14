@@ -1,11 +1,13 @@
 .contacto {
-  
+
   .div-form-reserva {
-    @apply  md:w-55% w-full;
+    @apply md:w-55% w-full;
+
     .wpcf7 form {
       .ipt-form {
-        @apply mb-0 h-auto ;
+        @apply mb-0 h-auto;
         border-bottom: 1.5px solid #ffb299;
+
         @screen md {
           @apply mb-20 h-55 mt-5;
           border-bottom: 1.5px solid #ffb299;
@@ -15,9 +17,9 @@
         input {
           @apply w-full pt-0 pb-0 text-12 bg-white border-none text-pink2;
           outline: none;
-            border: none;
-            border-top: 1.5px solid #ffb299;
-          
+          border: none;
+          border-top: 1.5px solid #ffb299;
+
           @screen md {
             @apply color-pink2 text-35 w-400 pt-0 pb-0;
             background: transparent;
@@ -25,22 +27,24 @@
             border: none;
           }
         }
-        
-        p{
+
+        p {
           @apply text-12 md:text-35;
         }
 
         //estilos para validaciones, texto rojo
-        .wpcf7-not-valid-tip{
-          @apply text-8 text-helvetica  pt-0 text-right absolute right-0 top-0 z-50;
+        .wpcf7-not-valid-tip {
+          @apply text-8 text-helvetica pt-0 text-right absolute right-0 top-0 z-50;
           border-top: none;
+
           @screen md {
             @apply text-20 relative;
             border-top: none;
           }
         }
-        
+
       }
+
       //TEXT AREA
       // .informacion-sobre{
       //   @apply h-auto w-full;
@@ -63,62 +67,76 @@
       //     }
       //   }
       // }
-      .nombre-sobre{
+      .nombre-sobre {
         @apply relative mb-17 z-100;
-        @screen md{
+
+        @screen md {
           @apply relative mb-20 z-100;
         }
-        .nombre-texto-form{
+
+        .nombre-texto-form {
           @apply w-108 bg-white relative z-500;
-          @screen md{
+
+          @screen md {
             @apply w-320;
           }
-          p{
+
+          p {
             @apply w-full;
           }
         }
-        .wpcf7-form-control-wrap{
+
+        .wpcf7-form-control-wrap {
           @apply absolute top-0 left-0 w-full;
-          
-          @screen md{
+
+          @screen md {
             @apply absolute top-0 left-325 w-600;
-            
+
           }
-          textarea{
+
+          textarea {
             @apply bg-transparent h-35 border-none leading-19 overflow-hidden;
             text-indent: calc(100vw*(110/var(--width-base)));
             border-bottom: 1px solid #ffb299;
             resize: none;
             white-space: normal;
-            @screen md{
+
+            @screen md {
               @apply bg-transparent w-full h-60 border-none leading-54 overflow-hidden;
               border-bottom: 0;
               text-indent: calc(100vw*(0/var(--width-base)));
               resize: none;
               white-space: nowrap;
             }
-            &:focus-visible{
+
+            &:focus-visible {
               @apply border-none outline-none text-pink2;
               border-bottom: 0;
               border-bottom: 1px solid #ffb299;
-              @screen md{
+
+              @screen md {
                 @apply border-none outline-none text-pink2;
               }
             }
-            &:focus{
+
+            &:focus {
               @apply text-pink2;
             }
-            &::first-line{
+
+            &::first-line {
               @apply leading-18;
-              @screen md{
+
+              @screen md {
                 @apply leading-55;
               }
             }
           }
         }
-        .wpcf7-not-valid-tip{
+
+        .wpcf7-not-valid-tip {
           @apply text-8 text-helvetica pt-0 text-right absolute top-20 right-0;
           border-top: none;
+
           @screen md {
             @apply text-20 absolute top-50 right-0;
             border-top: none;
@@ -126,52 +144,65 @@
         }
       }
 
-      .informacion-sobre{
+      .informacion-sobre {
         @apply relative mb-15;
-        @screen md{
+
+        @screen md {
           @apply relative mb-100;
         }
-        .informacion-texto-form{
+
+        .informacion-texto-form {
           @apply w-150 bg-white relative z-500;
-          @screen md{
+
+          @screen md {
             @apply w-430 bg-skyblue;
           }
-          p{
+
+          p {
             @apply w-full;
           }
         }
-        .wpcf7-form-control-wrap{
+
+        .wpcf7-form-control-wrap {
           @apply absolute top-0 left-0 w-full;
-          textarea{
+
+          textarea {
             @apply bg-transparent h-35 border-none leading-19 overflow-hidden;
             text-indent: calc(100vw*(150/var(--width-base)));
             border-bottom: 1px solid #ffb299;
             resize: none;
-            @screen md{
+
+            @screen md {
               @apply bg-transparent w-full h-130 border-none leading-90 overflow-hidden;
               border-bottom: 1px solid #ffb299;
               text-indent: calc(100vw*(430/var(--width-base)));
               resize: none;
             }
-            &:focus-visible{
+
+            &:focus-visible {
               @apply border-none outline-none text-pink2;
               border-bottom: 1px solid #ffb299;
             }
-            &:focus{
+
+            &:focus {
               @apply text-pink2;
             }
-            &::first-line{
+
+            &::first-line {
               @apply leading-18;
-              @screen md{
+
+              @screen md {
                 @apply leading-55;
                 white-space: normal;
               }
             }
           }
         }
-        .wpcf7-not-valid-tip{
+
+        .wpcf7-not-valid-tip {
           @apply text-8 text-helvetica pt-0 text-right absolute top-20 right-0;
           border-top: none;
+
           @screen md {
             @apply text-20 absolute top-125 right-0;
             border-top: none;
@@ -179,16 +210,19 @@
         }
       }
 
-      .telefono-sobre{
-        input{
+      .telefono-sobre {
+        input {
           @apply w-168 border-none;
-          @screen md{
+
+          @screen md {
             @apply w-700 border-none;
           }
         }
-        .wpcf7-not-valid-tip{
+
+        .wpcf7-not-valid-tip {
           @apply text-8 text-helvetica pt-0 text-right absolute top-18 right-0;
           border-top: none;
+
           @screen md {
             @apply text-20 absolute top-125 right-0;
             border-top: none;
@@ -202,7 +236,7 @@
         @screen md {
           @apply mt-100 text-30
         }
-        
+
         .wpcf7-list-item {
           @apply ml-0;
 
@@ -210,40 +244,46 @@
             @apply appearance-none h-10 w-10;
             border-radius: 50%;
             border: 1px solid #ffb299;
-            cursor:pointer;
+            cursor: pointer;
 
             @screen md {
               @apply h-20 w-20;
             }
           }
+
           input[type="checkbox"]:hover {
-              @apply bg-pink2;
+            @apply bg-pink2;
           }
 
           input:checked {
             @apply p-1 bg-pink2;
           }
-          label{
+
+          label {
             @apply flex justify-center items-center;
+
             .wpcf7-list-item-label {
               @apply text-10 lounding-400 mt-0 pl-5;
-  
+
               @screen md {
                 @apply text-20 mt-0 pl-10;
               }
-  
+
             }
           }
+
           //hover ley de proteccion de datos
-          a:hover{
+          a:hover {
             @apply text-pink2 font-bold;
           }
-          a:focus, a:active{
+
+          a:focus,
+          a:active {
             @apply text-pink2;
           }
-          
+
         }
-        
+
       }
 
       input[type="submit"] {
@@ -295,22 +335,27 @@
 }
 
 //estilos popup form contacto
-.pum-theme-304 .pum-container, .pum-theme-tema-por-defecto .pum-container{
+.pum-theme-304 .pum-container,
+.pum-theme-tema-por-defecto .pum-container {
   @apply p-15;
-  @screen md{
+
+  @screen md {
     @apply p-31;
   }
 }
-.pum-container.pum-responsive{
+
+.pum-container.pum-responsive {
   @apply w-250;
-  @screen md{
+
+  @screen md {
     @apply w-600;
   }
 }
 
 .wp-image-292 {
   @apply mt-10 w-120 mb-20;
-  @screen md{
+
+  @screen md {
     @apply mt-50 w-250;
   }
 }
@@ -331,10 +376,10 @@
   }
 }
 
-html.pum-open.pum-open-overlay.pum-open-scrollable body>:not([aria-modal=true]){
+html.pum-open.pum-open-overlay.pum-open-scrollable body>:not([aria-modal=true]) {
   @apply pr-0;
 }
 
 .pum-active {
   display: block !important;
-  }
+}

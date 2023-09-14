@@ -55,14 +55,14 @@ get_header();
 			</ul>
 		</div>
 		<div class="contenedor-titulo-banner h-full w-full flex justify-center items-center absolute top-0 left-0">
-		<?php while (have_rows('banner')) :
-			the_row(); ?>
-			<h1>
-				<?php the_sub_field('titulo'); ?>
-			</h1>
-		<?php endwhile; ?>
+			<?php while (have_rows('banner')) :
+				the_row(); ?>
+				<h1>
+					<?php the_sub_field('titulo'); ?>
+				</h1>
+			<?php endwhile; ?>
 		</div>
-		
+
 	</section>
 	<section class="bg-pink2 overflow-hidden">
 		<!-- BIENVINIDA -->
@@ -84,77 +84,76 @@ get_header();
 		<?php endif; ?>
 		<!-- OASIS -->
 		<?php if (have_rows('oasis')) : ?>
-				<?php while (have_rows('oasis')) :
-					the_row(); ?>
-		<div class="bg-coffee rounded-t-50% md:mt-100 w-full md:h-1920 flex justify-center mt-50 h-380 div-oasis relative">
-			
+			<?php while (have_rows('oasis')) :
+				the_row(); ?>
+				<div class="bg-coffee rounded-t-50% md:mt-100 w-full md:h-1920 flex justify-center mt-50 h-380 div-oasis relative">
+
 					<img id="js-logo" class="absolute md:top-200 top-30 md:w-1400 w-320 titulo-oasis" src="<?= POSADA_URL_DIR ?>/public/image/home/POSADA_TEXTOCIRCULAR.webp" alt="Oasis cercano y secreto">
 
 					<?php $imagen2 = get_sub_field('imagen'); ?>
-						<?php if ($imagen2) : ?>
-							<img src="<?php echo esc_url($imagen2['url']); ?>" alt="<?php echo esc_attr($imagen2['alt']); ?>" class="rounded-50% md:w-476 md:h-476 w-175 h-175 md:hidden block absolute top-100" />
-						<?php endif; ?>
+					<?php if ($imagen2) : ?>
+						<img src="<?php echo esc_url($imagen2['url']); ?>" alt="<?php echo esc_attr($imagen2['alt']); ?>" class="rounded-50% md:w-476 md:h-476 w-175 h-175 md:hidden block absolute top-100" />
+					<?php endif; ?>
 
 					<div class="flex flex-col grid-items-center md:pt-60 text-center w-auto h-auto rounded-50% md:mt-400 mt-300 relative">
 						<div class="md:block hidden">
-						<h3 class="mb-56 md:static absolute top--25 text-coffee2"> <?php the_sub_field('titulo'); ?>
-						</h3>
+							<h3 class="mb-56 md:static absolute top--25 text-coffee2"> <?php the_sub_field('titulo'); ?>
+							</h3>
 						</div>
 						<?php $imagen = get_sub_field('imagen'); ?>
 						<?php if ($imagen) : ?>
 							<img src="<?php echo esc_url($imagen['url']); ?>" alt="<?php echo esc_attr($imagen['alt']); ?>" class="rounded-50% md:w-476 md:h-476 md:static mb-48 w-175 h-175 absolute md:top--80 top--95" />
 						<?php endif; ?>
 						<div class="md:block hidden">
-						<?php the_sub_field('texto'); ?>
-						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3"><?php the_sub_field('texto_boton'); ?></a>
+							<?php the_sub_field('texto'); ?>
+							<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3"><?php the_sub_field('texto_boton'); ?></a>
 						</div>
 					</div>
-				
-		</div>
-		<div class="w-full bg-coffee md:hidden texto-oculto-oasis px-55 text-center pb-40">
-			<h3 class="mb-30 px-0"> <?php the_sub_field('titulo'); ?></h3>
-			<?php the_sub_field('texto'); ?>
-			<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 mt-30"><?php the_sub_field('texto_boton'); ?></a>
-		</div>
-		<?php endwhile; ?>
-			<?php endif; ?>
+
+				</div>
+				<div class="w-full bg-coffee md:hidden texto-oculto-oasis px-55 text-center pb-40">
+					<h3 class="mb-30 px-0"> <?php the_sub_field('titulo'); ?></h3>
+					<?php the_sub_field('texto'); ?>
+					<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 mt-30"><?php the_sub_field('texto_boton'); ?></a>
+				</div>
+			<?php endwhile; ?>
+		<?php endif; ?>
 	</section>
-	
+
 	<!-- SLIDER NUEVO AMBIENTES -->
 	<section class="slider-ambientes-nuevo">
-	<?php if (have_rows('ambientes')): ?>
-		<?php
-		while (have_rows('ambientes')):
-			the_row(); ?>
-			<div class="section-home-slider bg-coffee w-full md:h-900 h-auto overflow-hidden">
-				<div id="lightbox-carousel" class="tricks-slider relative">
-					<?php if (have_rows('ambiente')): ?>
-						<?php while (have_rows('ambiente')):
-							the_row(); ?>
-							<div class="tricks-slider_slide md:mx-20 mx-5 md:w-445 w-200 h-full absolute">
-								<div class="tricks-slider_wrap md:h-710 h-300 relative flex overflow-hidden w-full justify-center">
-									<?php $imagen2 = get_sub_field('imagen'); ?>
-									<?php if ($imagen2): ?>
-										<img loading="lazy" src="<?php echo esc_url($imagen2['url']); ?>" alt=""
-											class="image-10 md:w-445 w-180 md:h-750 h-300 object-cover rounded-t-250" />
-										<div class="layer-opaco absolute md:h-750 h-300 md:w-445 w-180 bg-black z-800 rounded-t-250 opacity-30%"></div>
-										<div class="tricks-slider_flex absolute w-full h-full text-white flex items-center z-900">
-											<p class="tricks-slider_text-2 md:text-70 text-25 mx-auto">
-												<?php the_sub_field('titulo'); ?>
-											</p>
-										</div>
-									<?php endif; ?>
+		<?php if (have_rows('ambientes')) : ?>
+			<?php
+			while (have_rows('ambientes')) :
+				the_row(); ?>
+				<div class="section-home-slider bg-coffee w-full md:h-900 h-auto overflow-hidden">
+					<div id="lightbox-carousel" class="tricks-slider relative">
+						<?php if (have_rows('ambiente')) : ?>
+							<?php while (have_rows('ambiente')) :
+								the_row(); ?>
+								<div class="tricks-slider_slide md:mx-20 mx-5 md:w-445 w-200 h-full absolute">
+									<div class="tricks-slider_wrap md:h-710 h-300 relative flex overflow-hidden w-full justify-center">
+										<?php $imagen2 = get_sub_field('imagen'); ?>
+										<?php if ($imagen2) : ?>
+											<img loading="lazy" src="<?php echo esc_url($imagen2['url']); ?>" alt="" class="image-10 md:w-445 w-180 md:h-750 h-300 object-cover rounded-t-250" />
+											<div class="layer-opaco absolute md:h-750 h-300 md:w-445 w-180 bg-black z-800 rounded-t-250 opacity-30%"></div>
+											<div class="tricks-slider_flex absolute w-full h-full text-white flex items-center z-900">
+												<p class="tricks-slider_text-2 md:text-70 text-25 mx-auto">
+													<?php the_sub_field('titulo'); ?>
+												</p>
+											</div>
+										<?php endif; ?>
+									</div>
 								</div>
-							</div>
-						<?php endwhile; ?>
-					<?php endif; ?>
+							<?php endwhile; ?>
+						<?php endif; ?>
+					</div>
+					<div class="progress">
+						<div class="progress_fill"></div>
+					</div>
+
 				</div>
-				<div class="progress">
-					<div class="progress_fill"></div>
-				</div>
-				
-			</div>
-			<div class="slider-texto-inf container flex md:mt-0 mt-0 md:pt-80 pt-50 md:pb-150 pb-50 md:flex-row flex-col bg-coffee md:items-end items-start sec-ambientes">
+				<div class="slider-texto-inf container flex md:mt-0 mt-0 md:pt-80 pt-50 md:pb-150 pb-50 md:flex-row flex-col bg-coffee md:items-end items-start sec-ambientes">
 					<div class="md:w-60% w-80% pl-0 pl-30">
 						<h2>
 							<?php the_sub_field('texto'); ?>
@@ -164,43 +163,35 @@ get_header();
 						<a href="<?= home_url(); ?>/descubrir/" class="btn-pink3 md:ml-120 h-auto mb-10 md:mt-0 mt-50"><?php the_sub_field('texto_boton'); ?></a>
 					</div>
 				</div>
-		<?php endwhile; ?>
-	<?php endif; ?>
+			<?php endwhile; ?>
+		<?php endif; ?>
 	</section>
 	<!-- DESCONEXION -->
-	
-	<section
-        class="reservaciones bg-coffee2 container md:pt-400 pt-130 md:pb-209 pb-90 md:px-180 px-50 text-center text-pink2 md:h-1200 h-auto sec-reserva ">
 
-        <?php if (have_rows('desconexion')): ?>
-            <?php while (have_rows('desconexion')):
-                the_row(); ?>
-                <h1 class="md:mb-80 mb-40 md:text-120 text-50 text-pink2">
-                    <?php the_sub_field('titulo'); ?>
-                </h1>
-                <?php the_sub_field('texto'); ?>
-            <?php endwhile; ?>
-            <div class="disponibilidad flex md:flex-row flex-col mt-49 gap-20 flex justify-center">
+	<section class="reservaciones bg-coffee2 container md:pt-400 pt-130 md:pb-209 pb-90 md:px-180 px-50 text-center text-pink2 md:h-1200 h-auto sec-reserva ">
 
-			<input type="datetime-local"
-                    class="arrival-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center"
-                    placeholder="Llegada" id="date-input">
-                <input type="datetime-local"
-                    class="go_out-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center"
-                    placeholder="Salida" id="date-input">
-                <input type="number" min="1"
-                    class="people bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center text-white"
-                    placeholder="Huéspedes">
+		<?php if (have_rows('desconexion')) : ?>
+			<?php while (have_rows('desconexion')) :
+				the_row(); ?>
+				<h1 class="md:mb-80 mb-40 md:text-120 text-50 text-pink2">
+					<?php the_sub_field('titulo'); ?>
+				</h1>
+				<?php the_sub_field('texto'); ?>
+			<?php endwhile; ?>
+			<div class="disponibilidad flex md:flex-row flex-col mt-49 gap-20 flex justify-center">
 
-                <a href="#"
-                    class="btn-pink3 md:w-fit w-80% md:mx-0 mx-auto text-center md:py-20 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 flex justify-center">Ver
-                    Disponibilidad</a>
-            </div>
-        <?php endif; ?>
+				<input type="datetime-local" class="arrival-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="Llegada" id="date-input">
+				<input type="datetime-local" class="go_out-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="Salida" id="date-input">
+				<input type="number" min="1" class="people bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center text-white" placeholder="Huéspedes">
+
+				<a href="#" class="btn-pink3 md:w-fit w-80% md:mx-0 mx-auto text-center md:py-20 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 flex justify-center">Ver
+					Disponibilidad</a>
+			</div>
+		<?php endif; ?>
 
 
-    </section>
-	
+	</section>
+
 </main>
 <?php
 get_footer();
