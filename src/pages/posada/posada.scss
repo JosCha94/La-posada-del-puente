@@ -17,14 +17,14 @@
             @apply leading-25;
 
             @screen md {
-                @apply text-55 leading-50;
+                @apply text-55 leading-55;
             }
 
             em {
                 @apply font-EBGaramond-Italic text-30 leading-25;
 
                 @screen md {
-                    @apply text-70 leading-60;
+                    @apply text-70 leading-55;
                 }
             }
         }

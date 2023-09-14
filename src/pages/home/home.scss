@@ -21,10 +21,10 @@
 
 .div-bienvenida {
     h2 p {
-        @apply md:text-43 leading-40 text-38 md:w-700 w-350 text-coffee2;
+        @apply md:text-50 leading-55 text-40 leading-45 md:w-700 w-350 text-coffee2;
 
         em {
-            @apply font-EBGaramond-Italic md:text-48 text-44 text-coffee2;
+            @apply font-EBGaramond-Italic md:text-60 text-45 text-coffee2;
         }
     }
 
@@ -93,10 +93,10 @@
     // }
 
     h3 p{
-        @apply md:text-50 text-22 md:leading-55 leading-20 md:w-350 w-150 text-coffee2;
+        @apply md:text-50 text-40 md:leading-55 leading-45 md:w-350 w-150 text-coffee2;
         em{
-        @apply md:text-60 text-28 font-EBGaramond-Italic text-coffee2;
-    }
+            @apply md:text-60 text-45 font-EBGaramond-Italic text-coffee2;
+        }
 
     }
      
@@ -114,15 +114,15 @@
     h3{ 
         
         p{
-        @apply md:text-50 text-22 md:leading-55 leading-20 md:w-350 w-full;
-        em{
-        @apply md:text-60 text-28 font-EBGaramond-Italic
-        }
-
+            @apply md:text-50 text-40 md:leading-55 leading-45 md:w-350 w-full text-coffee2;
+            em{
+                @apply md:text-60 text-45 font-EBGaramond-Italic text-coffee2;
+            }
+    
         }
     }
     p{
-        @apply text-14 leading-14 text-center;
+        @apply text-16 leading-18 text-center;
     }
 }
 
