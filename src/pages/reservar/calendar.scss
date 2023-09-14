@@ -1,6 +1,6 @@
 //CALENDARIO
 .flatpickr-calendar {
-
+  
   .flatpickr-months {
 
       .flatpickr-next-month svg,
@@ -48,7 +48,7 @@
   box-shadow: initial;
 
   @screen md {
-    @apply w-360 mt-20 px-50 py-30 rounded-50;
+    @apply w-350 mt-20 px-50 py-30 rounded-50;
   }
 
   .flatpickr-months {

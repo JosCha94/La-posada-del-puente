@@ -123,6 +123,9 @@ get_header();
     <section class="sec3-habi md:mx-30 md:mt-100 md:mb-50 mt-50 mx-0">
         <div id="slide-ambientes" class="splide">
             <div class="splide__track">
+                <div class="overlay-slider-hab absolute top-0 left-0 w-full h-full opacity-30% bg-black z-90">
+
+                </div>
                 <ul class="splide__list">
                     <?php if (have_rows('galeria')) : ?>
                         <?php while (have_rows('galeria')) :
