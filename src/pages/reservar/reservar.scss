@@ -29,13 +29,14 @@
 
         }
     }
+
     //hover boton ver disponibilidad
-    .btn-pink3:hover{
+    .btn-pink3:hover {
         @apply text-coffee2;
     }
 
     //quitar borde al escribri en input, ver huespedes
-    .people:focus-visible{
+    .people:focus-visible {
         @apply outline-none;
         border: 1px solid #ffb299;
     }
@@ -56,4 +57,3 @@
 .style-btn::placeholder {
     color: #ffb299 !important;
 }
-

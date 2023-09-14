@@ -22,52 +22,52 @@ $(document).ready(function () {
     } else {
       header.slideDown();
       let scroll = $(window).scrollTop();
-      if(scroll > 80){
+      if (scroll > 80) {
         header.removeClass('bg-trans')
         $('header .div-head').removeClass('p-60')
         $('header .div-head').addClass('p-30')
         if (scroll > 80 && urlActual.includes("/habitacion/h")) {
-          if($(window).width() > 768){
-          $('header .div-head .logo .blanco-d').css('display','none')
-          $('header .div-head .logo .rosa-d').css('display','block')
-          $('header .div-head .text-logo .blanco').css('display','none')
-          $('header .div-head .text-logo .rosa').css('display','block')
-          $('header .div-head .boton .blanco').css('display','none')
-          $('header .div-head .boton .rosa').css('display','block')
-          $('header .div-head .idioma .language a').removeClass('language__link2').addClass('language__link')
-          $('header .div-head .idioma .language a').css('color','#ffb299')
-          $('header .div-head .idioma .language').css('color','#ffb299')
-          $('header .div-head .hamburger .blanco').css('display','none')
-          $('header .div-head .hamburger .rosa').css('display','block')
-          }else{
-            $('header .div-head .logo .blanco-m').css('display','none')
-            $('header .div-head .logo .rosa-m').css('display','block')
-            $('header .div-head .hamburger .blanco').css('display','none')
-            $('header .div-head .hamburger .rosa').css('display','block')
+          if ($(window).width() > 768) {
+            $('header .div-head .logo .blanco-d').css('display', 'none')
+            $('header .div-head .logo .rosa-d').css('display', 'block')
+            $('header .div-head .text-logo .blanco').css('display', 'none')
+            $('header .div-head .text-logo .rosa').css('display', 'block')
+            $('header .div-head .boton .blanco').css('display', 'none')
+            $('header .div-head .boton .rosa').css('display', 'block')
+            $('header .div-head .idioma .language a').removeClass('language__link2').addClass('language__link')
+            $('header .div-head .idioma .language a').css('color', '#ffb299')
+            $('header .div-head .idioma .language').css('color', '#ffb299')
+            $('header .div-head .hamburger .blanco').css('display', 'none')
+            $('header .div-head .hamburger .rosa').css('display', 'block')
+          } else {
+            $('header .div-head .logo .blanco-m').css('display', 'none')
+            $('header .div-head .logo .rosa-m').css('display', 'block')
+            $('header .div-head .hamburger .blanco').css('display', 'none')
+            $('header .div-head .hamburger .rosa').css('display', 'block')
           }
         }
-      }else {
+      } else {
         header.addClass('bg-trans')
         $('header .div-head').removeClass('p-30')
         $('header .div-head').addClass('md:p-60')
         if (urlActual.includes("/habitacion/h")) {
-          if($(window).width() > 768){
-          $('header .div-head .logo .blanco-d').css('display','block')
-          $('header .div-head .logo .rosa-d').css('display','none')
-          $('header .div-head .text-logo .blanco').css('display','block')
-          $('header .div-head .text-logo .rosa').css('display','none')
-          $('header .div-head .boton .blanco').css('display','block')
-          $('header .div-head .boton .rosa').css('display','none')
-          $('header .div-head .idioma .language a').removeClass('language__link').addClass('language__link2')
-          $('header .div-head .idioma .language a').css('color','#ffffff')
-          $('header .div-head .idioma .language').css('color','#ffffff')
-          $('header .div-head .hamburger .blanco').css('display','block')
-          $('header .div-head .hamburger .rosa').css('display','none')
-          }else{
-            $('header .div-head .logo .blanco-m').css('display','block')
-            $('header .div-head .logo .rosa-m').css('display','none')
-            $('header .div-head .hamburger .blanco').css('display','block')
-            $('header .div-head .hamburger .rosa').css('display','none')
+          if ($(window).width() > 768) {
+            $('header .div-head .logo .blanco-d').css('display', 'block')
+            $('header .div-head .logo .rosa-d').css('display', 'none')
+            $('header .div-head .text-logo .blanco').css('display', 'block')
+            $('header .div-head .text-logo .rosa').css('display', 'none')
+            $('header .div-head .boton .blanco').css('display', 'block')
+            $('header .div-head .boton .rosa').css('display', 'none')
+            $('header .div-head .idioma .language a').removeClass('language__link').addClass('language__link2')
+            $('header .div-head .idioma .language a').css('color', '#ffffff')
+            $('header .div-head .idioma .language').css('color', '#ffffff')
+            $('header .div-head .hamburger .blanco').css('display', 'block')
+            $('header .div-head .hamburger .rosa').css('display', 'none')
+          } else {
+            $('header .div-head .logo .blanco-m').css('display', 'block')
+            $('header .div-head .logo .rosa-m').css('display', 'none')
+            $('header .div-head .hamburger .blanco').css('display', 'block')
+            $('header .div-head .hamburger .rosa').css('display', 'none')
           }
         }
 
@@ -83,20 +83,20 @@ $(document).ready(function () {
 
   if (rutaActual.endsWith(patron)) {
 
-  }else{
+  } else {
     $('.ES').addClass('garamond')
     $('#menu-menu-principal-1 .menu-item-506 .sub-menu li a:eq(1)').addClass('garamond')
   }
 
 });
 
-$(document).ready(function() {
+$(document).ready(function () {
 
 });
 
-$('#menu-menu-principal-1 .menu-item-506 a').attr('onClick','return false')
+$('#menu-menu-principal-1 .menu-item-506 a').attr('onClick', 'return false')
 
-$('#menu-menu-principal-1 .menu-item-506 > a').click(function(event){
+$('#menu-menu-principal-1 .menu-item-506 > a').click(function (event) {
   event.preventDefault();
   $('.sub-menu').slideToggle();
 })

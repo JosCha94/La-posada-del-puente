@@ -42,7 +42,8 @@
 
     .section-3 {
         @apply font-Helvetica;
-        p{
+
+        p {
             @apply w-full;
         }
     }
@@ -53,22 +54,23 @@
             @apply font-Helvetica font-thin text-25 text-coffee2;
 
             @screen md {
-                @apply text-80 ;
+                @apply text-80;
             }
+
             em {
-            @apply font-EBGaramond-Italic text-30 text-coffee2;
+                @apply font-EBGaramond-Italic text-30 text-coffee2;
 
-            @screen md {
-                @apply text-95;
+                @screen md {
+                    @apply text-95;
+                }
             }
         }
-        }
 
 
-        .btn-black:hover{
+        .btn-black:hover {
             @apply text-pink2;
 
         }
     }
-    
+
 }

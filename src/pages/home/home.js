@@ -35,13 +35,13 @@ $(document).ready(function () {
 
 
   // TEXTO CIRCULAR
-//   let circulo = $("#circulo");
-//   let carray = circulo.text().split('');
-//   circulo.empty();
+  //   let circulo = $("#circulo");
+  //   let carray = circulo.text().split('');
+  //   circulo.empty();
 
-//   for (let i = 0; i < carray.length; i++) {
-//     circulo.append('<span style="transform: rotate(' + ((i + 1) * 7) + 'deg)">' + carray[i] + '</span>');
-//   }
+  //   for (let i = 0; i < carray.length; i++) {
+  //     circulo.append('<span style="transform: rotate(' + ((i + 1) * 7) + 'deg)">' + carray[i] + '</span>');
+  //   }
 });
 
 
@@ -92,7 +92,7 @@ $(window).scroll(function () {
     } else if (scroll >= 1000 && scroll < 1100) {
       divWidth = `calc(100vw * (700 / var(--width-base)))`;
       marginLeft = `calc(100vw * (-163 / var(--width-base)))`;
-    } 
+    }
     else if (scroll >= 1100 && scroll < 1280) {
       divWidth = `calc(100vw * (1200 / var(--width-base)))`;
       marginLeft = `calc(100vw * (-413 / var(--width-base)))`;
@@ -125,73 +125,73 @@ window.onscroll = function () {
 
 function scrollRotate() {
   let image = document.getElementById("js-logo");
-  image.style.transform = "rotate(" + window.pageYOffset/50 + "deg)";
+  image.style.transform = "rotate(" + window.pageYOffset / 50 + "deg)";
 }
 
 
 //SLIDER 2
 let mainCarousel = ".tricks-slider";
-    let mainSlides = ".tricks-slider_slide";
-    let parallaxAmount = 49;
-    let verticalAmount = 60;
-    let rotationAmount = 10;
-    let flkty = new Flickity(mainCarousel, {
-      contain: true,
-      freeScroll: true,
-      percentPosition: true,
-      pageDots: false,
-      cellSelector: mainSlides,
-      cellAlign: "center",
-      wrapAround: true,
-      resize: true,
-      selectedAttraction: 0.01,
-      dragThreshold: 1,
-      freeScrollFriction: 0.05
-    });
-    setInterval(() => { swiper.resize() }, 1);
-    flkty.on("scroll", function (progress) {
-      setImagePositions();
-      $(".progress_fill").css("width", `${progress * 100}%`);
-    });
-    function setImagePositions() {
-      $(mainSlides).each(function (index) {
-        let targetElement = $(this);
-        // Progress Left
-        let elementOffsetLeft =
-          targetElement.offset().left +
-          targetElement.width() -
-          $(mainCarousel).offset().left;
-        let progressLeft =
-          elementOffsetLeft / ($(mainCarousel).width() + targetElement.width());
-        // Progress Center
-        let elementOffsetCenter =
-          targetElement.offset().left +
-          targetElement.width() / 3 -
-          $(mainCarousel).width() / 3;
-        let parentWidth = $(mainCarousel).width() + targetElement.width();
-        let progressCenter = elementOffsetCenter / parentWidth;
-        // Progress Center invert
-        let progressCenterInvert = progressCenter;
-        if (progressCenterInvert < 0) {
-          progressCenterInvert = progressCenterInvert * -1;
-        }
-        // Image Move Distance
-        let imageMoveDistance = parallaxAmount * progressLeft;
-        if (imageMoveDistance > parallaxAmount) {
-          imageMoveDistance = parallaxAmount;
-        } else if (imageMoveDistance < 0) {
-          imageMoveDistance = 0;
-        }
-        targetElement
-          .find(".image")
-          .css("transform", `translateX(-${imageMoveDistance}%)`);
-        targetElement
-          .find(".tricks-slider_wrap")
-          .css(
-            "transform",
-            `translateY(${verticalAmount * progressCenter}%) rotate(${rotationAmount * progressCenter
-            }deg)`
-          );
-      });
+let mainSlides = ".tricks-slider_slide";
+let parallaxAmount = 49;
+let verticalAmount = 60;
+let rotationAmount = 10;
+let flkty = new Flickity(mainCarousel, {
+  contain: true,
+  freeScroll: true,
+  percentPosition: true,
+  pageDots: false,
+  cellSelector: mainSlides,
+  cellAlign: "center",
+  wrapAround: true,
+  resize: true,
+  selectedAttraction: 0.01,
+  dragThreshold: 1,
+  freeScrollFriction: 0.05
+});
+setInterval(() => { swiper.resize() }, 1);
+flkty.on("scroll", function (progress) {
+  setImagePositions();
+  $(".progress_fill").css("width", `${progress * 100}%`);
+});
+function setImagePositions() {
+  $(mainSlides).each(function (index) {
+    let targetElement = $(this);
+    // Progress Left
+    let elementOffsetLeft =
+      targetElement.offset().left +
+      targetElement.width() -
+      $(mainCarousel).offset().left;
+    let progressLeft =
+      elementOffsetLeft / ($(mainCarousel).width() + targetElement.width());
+    // Progress Center
+    let elementOffsetCenter =
+      targetElement.offset().left +
+      targetElement.width() / 3 -
+      $(mainCarousel).width() / 3;
+    let parentWidth = $(mainCarousel).width() + targetElement.width();
+    let progressCenter = elementOffsetCenter / parentWidth;
+    // Progress Center invert
+    let progressCenterInvert = progressCenter;
+    if (progressCenterInvert < 0) {
+      progressCenterInvert = progressCenterInvert * -1;
     }
-    setImagePositions();
+    // Image Move Distance
+    let imageMoveDistance = parallaxAmount * progressLeft;
+    if (imageMoveDistance > parallaxAmount) {
+      imageMoveDistance = parallaxAmount;
+    } else if (imageMoveDistance < 0) {
+      imageMoveDistance = 0;
+    }
+    targetElement
+      .find(".image")
+      .css("transform", `translateX(-${imageMoveDistance}%)`);
+    targetElement
+      .find(".tricks-slider_wrap")
+      .css(
+        "transform",
+        `translateY(${verticalAmount * progressCenter}%) rotate(${rotationAmount * progressCenter
+        }deg)`
+      );
+  });
+}
+setImagePositions();

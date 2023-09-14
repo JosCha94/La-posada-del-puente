@@ -1,21 +1,23 @@
-.btn-foot-volver{
+.btn-foot-volver {
     @apply md:px-46 px-20;
 }
 
-.logo-footer{
+.logo-footer {
     @apply w-220;
 }
 
 //ESTILSO POLITICAS DE PRIVACIDAD
 
-.contain-politicas{
-    h2{
+.contain-politicas {
+    h2 {
         @apply mt-30 text-pink2 md:text-50 mb-10 text-30;
     }
-    p{
+
+    p {
         @apply text-pink2 md:text-25 text-18;
     }
-    em{
+
+    em {
         @apply font-EBGaramond-Italic;
     }
 }

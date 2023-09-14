@@ -2,38 +2,39 @@ header a {
   color: black;
 }
 
-.header-menu-list-container > ul > li > a{
+.header-menu-list-container>ul>li>a {
   @apply gap-50 flex items-center;
 }
 
-.hamburger{
+.hamburger {
   @apply cursor-pointer inline-flex items-center;
-  img{
+
+  img {
     @apply h-34 object-contain;
   }
 }
 
-.close-btn img{
+.close-btn img {
   @apply h-34 object-contain;
 }
 
-.language{
+.language {
   @apply text-20 gap-10;
 }
 
 
 .language__link:hover,
-.language__link:focus{
+.language__link:focus {
   @apply font-EBGaramond-Italic text-22 text-pink2;
 }
 
 .language__link2:hover,
-.language__link2:focus{
+.language__link2:focus {
   @apply font-EBGaramond-Italic text-22 text-white;
 }
 
 .language__link3:hover,
-.language__link3:focus{
+.language__link3:focus {
   @apply font-EBGaramond-Italic text-22 text-black;
 }
 
@@ -61,7 +62,7 @@ header a {
 //   @apply font-EBGaramond-Italic text-22 mr-4;
 // }
 
-.header-menu-list-container > ul > li > a::after{
+.header-menu-list-container>ul>li>a::after {
   content: "";
   opacity: 0;
   display: block;
@@ -71,7 +72,7 @@ header a {
   background-size: contain;
 }
 
-.current-menu-item a{
+.current-menu-item a {
   @apply font-EBGaramond-Italic md:text-110 text-40;
   // &::after{
   //   opacity: 1!important;
@@ -84,18 +85,19 @@ header a {
 //   color: white;
 // }
 
-#menu-menu-principal-1 .menu-item a:hover::after{
+#menu-menu-principal-1 .menu-item a:hover::after {
   opacity: 1;
 }
 
-#menu-menu-principal-1 .menu-item a:focus{
+#menu-menu-principal-1 .menu-item a:focus {
   @apply text-white font-EBGaramond-Italic;
   transition: 10s;
 }
 
-.titu{
+.titu {
   @apply text-24;
-  em{
+
+  em {
     font-weight: bold;
     font-style: normal;
   }
@@ -115,17 +117,20 @@ header a {
 
     /* Estilos de la barra de desplazamiento */
     &::-webkit-scrollbar {
-      width: 6px;               
+      width: 6px;
     }
 
     &::-webkit-scrollbar-thumb {
-      background-color: #ffb299;    /* color of the scroll thumb */
-      border-radius: 20px;       /* roundness of the scroll thumb */
-      border: 1px solid transparent;  /* creates padding around scroll thumb */
+      background-color: #ffb299;
+      /* color of the scroll thumb */
+      border-radius: 20px;
+      /* roundness of the scroll thumb */
+      border: 1px solid transparent;
+      /* creates padding around scroll thumb */
     }
 
     &::-webkit-scrollbar-track {
-      background: #ffb299;    
+      background: #ffb299;
     }
   }
 }
@@ -133,13 +138,14 @@ header a {
 .page-header {
   padding: 0px !important;
 }
-.bg-trans{
-    background-color: transparent !important;
+
+.bg-trans {
+  background-color: transparent !important;
 }
 
 #menu-menu-principal-1 .menu-item a:hover {
   @apply font-EBGaramond-Italic text-white md:text-110 text-40;
-  
+
 }
 
 .top {
@@ -158,35 +164,40 @@ header a {
 }
 
 
-.p-30{
-  padding-top:calc(100vw * (20 / var(--width-base)));
-  padding-bottom:calc(100vw * (20 / var(--width-base)));
-  @screen md{
-    padding-top:calc(100vw * (30 / var(--width-base)));
-    padding-bottom:calc(100vw * (30 / var(--width-base)));
+.p-30 {
+  padding-top: calc(100vw * (20 / var(--width-base)));
+  padding-bottom: calc(100vw * (20 / var(--width-base)));
+
+  @screen md {
+    padding-top: calc(100vw * (30 / var(--width-base)));
+    padding-bottom: calc(100vw * (30 / var(--width-base)));
   }
-}
-.p-60{
-  padding-top:calc(100vw * (60 / var(--width-base)));
-  padding-bottom:calc(100vw * (60 / var(--width-base)));
 }
 
-#menu-menu-principal-1 .menu-item-506{
+.p-60 {
+  padding-top: calc(100vw * (60 / var(--width-base)));
+  padding-bottom: calc(100vw * (60 / var(--width-base)));
+}
+
+#menu-menu-principal-1 .menu-item-506 {
   @apply md:hidden block;
-  .sub-menu{
+
+  .sub-menu {
     display: none;
     @apply mb-15;
-    li a{
-    @apply text-20 leading-8;
+
+    li a {
+      @apply text-20 leading-8;
+    }
   }
-  } 
-  .sub-menu li a:active{
+
+  .sub-menu li a:active {
     @apply font-EBGaramond-Italic;
     font-size: calc(100vw * (26 / var(--width-base))) !important;
     transition: 1s;
   }
 }
 
-.garamond{
+.garamond {
   @apply font-EBGaramond-Italic;
 }

@@ -12,7 +12,7 @@
                 @apply text-25 leading-25 pr-50;
 
                 @screen md {
-                    @apply text-60 leading-60 ;
+                    @apply text-60 leading-60;
                 }
 
                 em {
@@ -28,18 +28,18 @@
 
     }
 
-    .div3-descubrir{
-        p{
+    .div3-descubrir {
+        p {
             @apply w-full text-coffee2;
         }
     }
 
     .cont-galeria {
-        
+
 
         .imagen1,
         .imagen4 {
-            @apply w-80 h-160  min-w-80 max-w-160;
+            @apply w-80 h-160 min-w-80 max-w-160;
             transition: ease 2s;
 
             @screen md {
@@ -58,18 +58,20 @@
         }
     }
 
-    .div5-descubrir{
-        p{
-                @apply md:w-50% w-full text-coffee2 md:text-25 text-18 md:leading-28 leading-18;
-                em{
-                    @apply font-EBGaramond-Italic md:text-35 text-25 md:leading-28 leading-18  text-coffee_light;
-                    span{
-                        @apply font-EBGaramond-Italic md:text-28 text-18 md:leading-28 leading-18 text-coffee2;
-                    }
+    .div5-descubrir {
+        p {
+            @apply md:w-50% w-full text-coffee2 md:text-25 text-18 md:leading-28 leading-18;
+
+            em {
+                @apply font-EBGaramond-Italic md:text-35 text-25 md:leading-28 leading-18 text-coffee_light;
+
+                span {
+                    @apply font-EBGaramond-Italic md:text-28 text-18 md:leading-28 leading-18 text-coffee2;
                 }
-                
+            }
+
         }
-            
+
     }
 
     .div6-descubrir {
@@ -158,10 +160,9 @@
 
 
 
-.section-about-heros{
-    
-}
-.grid-wrapper{
+.section-about-heros {}
+
+.grid-wrapper {
     display: grid;
     width: 100%;
     grid-auto-columns: 1fr;
@@ -172,7 +173,8 @@
     -ms-grid-rows: auto;
     grid-template-rows: auto;
 }
-#w-node-fe6f49c7-c9e9-763e-f140-4ee54c12533f-eb5a0aba{
+
+#w-node-fe6f49c7-c9e9-763e-f140-4ee54c12533f-eb5a0aba {
     -ms-grid-column-span: 1;
     grid-column-end: 3;
     -ms-grid-column: 2;
@@ -182,10 +184,10 @@
     -ms-grid-row: 1;
     grid-row-start: 1;
 }
-.stacked-content.large{
-    
-}
-.stacked-content{
+
+.stacked-content.large {}
+
+.stacked-content {
     display: -ms-grid;
     display: grid;
     grid-auto-columns: 1fr;
@@ -196,22 +198,24 @@
     -ms-grid-rows: auto;
     grid-template-rows: auto;
 }
-.gallery-wrapper{
+
+.gallery-wrapper {
     display: -ms-grid;
     display: grid;
     grid-auto-columns: 1fr;
-    
+
     -ms-grid-columns: 1fr;
     grid-template-columns: 1fr;
     -ms-grid-rows: auto;
     grid-template-rows: auto;
 }
-.large-growing-images{
+
+.large-growing-images {
     display: -webkit-box;
     display: -webkit-flex;
     display: -ms-flexbox;
     display: flex;
-    
+
     -webkit-box-pack: justify;
     -webkit-justify-content: space-between;
     -ms-flex-pack: justify;
@@ -226,7 +230,7 @@
     grid-template-rows: auto auto;
 }
 
-.growing-image.small{
+.growing-image.small {
     overflow: visible;
     width: 35%;
     margin-right: 0px;
@@ -235,7 +239,8 @@
     -ms-flex: 0 auto;
     flex: 0 auto;
 }
-.growing-image{
+
+.growing-image {
     position: relative;
     width: 40%;
     -webkit-box-flex: 1;
@@ -243,10 +248,12 @@
     -ms-flex: 1;
     flex: 1;
 }
-.growing-background.three{
+
+.growing-background.three {
     background-image: url("https://apros-qa.net.pe/posadadelpuente/wp-content/uploads/2023/09/00-SPA-JACUZZI-01.png");
 }
-.growing-background{
+
+.growing-background {
     position: absolute;
     left: 0%;
     top: 0%;
