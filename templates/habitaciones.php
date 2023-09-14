@@ -78,7 +78,7 @@ get_header();
                             <!-- cuadro blanco semicirculo arriba -->
                             <div class="flex md:mb-190 mb-50 relative">
                                 <div class="flex items-end">
-                                    <div class="bg-white flex justify-center items-center md:w-481 w-115 md:h-493 h-145 md:rounded-t-50% rounded-t-47% md:pl-45 md:pr-45 pr-0">
+                                    <div class="bg-white flex justify-center items-center md:w-481 w-115 md:h-493 h-145 borde-redondo md:pl-45 md:pr-45 pr-0">
                                         <div class="md:mt-0 mt-20 md:w-360 w-100">
                                             <!-- TITULO -->
                                             <h2 class="text-coffee text-center md:text-50 md:leading-50 text-18 leading-15 md:mb-30 mb-5">

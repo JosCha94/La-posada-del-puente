@@ -22,3 +22,11 @@
         @apply text-center md:mx-370 mx-0 md:text-22 text-12;
     }
 }
+
+.borde-redondo{
+    border-top-left-radius: 80px;
+    border-top-right-radius: 80px;
+    @screen md{
+@apply md:rounded-t-50%;
+    }
+}
