@@ -5,12 +5,13 @@
         @screen md {
             @apply text-140;
         }
-        p{
+
+        p {
             @apply text-center mx-auto md:text-140 md:leading-140 leading-40 text-40;
         }
 
         em {
-            @apply font-EBGaramond-Italic text-40 ;
+            @apply font-EBGaramond-Italic text-40;
 
             @screen md {
                 @apply text-160;
@@ -23,10 +24,11 @@
     }
 }
 
-.borde-redondo{
+.borde-redondo {
     border-top-left-radius: 80px;
     border-top-right-radius: 80px;
-    @screen md{
-@apply md:rounded-t-50%;
+
+    @screen md {
+        @apply md:rounded-t-50%;
     }
 }
