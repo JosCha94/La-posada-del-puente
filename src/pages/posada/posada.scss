@@ -49,21 +49,22 @@
 
 
     .section-4 {
-        p {
-            @apply font-Helvetica font-thin text-25;
+        div h2 p {
+            @apply font-Helvetica font-thin text-25 text-coffee2;
 
             @screen md {
                 @apply text-80 ;
             }
-        }
-
-        em {
-            @apply font-EBGaramond-Italic text-30;
+            em {
+            @apply font-EBGaramond-Italic text-30 text-coffee2;
 
             @screen md {
                 @apply text-95;
             }
         }
+        }
+
+
         .btn-black:hover{
             @apply text-pink2;
 
