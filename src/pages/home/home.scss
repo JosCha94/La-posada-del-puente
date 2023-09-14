@@ -42,6 +42,25 @@
 
 }
 
+.div-oasis {
+    h3 p{
+        @apply md:text-50 text-40 md:leading-55 leading-45 md:w-350 w-150 text-coffee2;
+        em{
+            @apply md:text-60 text-45 font-EBGaramond-Italic text-coffee2;
+        }
+
+    }
+     
+    p {
+        @apply md:text-25 text-18 md:leading-28 leading-18  md:mt-0 mt-40 md:w-600 w-250 text-coffee2;
+    }
+
+    a {
+        @apply md:mt-34 mt-30;
+    }
+    
+}
+
 .texto-oculto-oasis{
     h3{ 
         
