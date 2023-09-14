@@ -45,7 +45,7 @@ get_header();
                 </div>
 
 
-                <div class="text-coffee2 div3-descubrir md:text-30 md:leading-40 text-15 leading-15 flex flex-col justify-end md:ml-0 ml-30 md:mr-0 mr-45 md:pl-810 pl-0">
+                <div class="text-coffee2 div3-descubrir md:text-25 md:leading-28 text-18 leading-18 flex flex-col justify-end md:ml-0 ml-30 md:mr-0 mr-45 md:pl-810 pl-0">
                     <?php the_sub_field('texto'); ?>
                 </div>
 
@@ -153,7 +153,7 @@ get_header();
                         </div>
                     </div>
                 <?php endif; ?>
-                <div class="text-coffee2 div5-descubrir md:text-30 md:leading-40 text-15 leading-15 md:mt-90 mt-0 md:mx-0 mx-30 md:pt-0 pt-20">
+                <div class="text-coffee2 div5-descubrir md:text-25 md:leading-28 text-18 leading-18 md:mt-90 mt-0 md:mx-0 mx-30 md:pt-0 pt-20">
                     <?php the_sub_field('texto'); ?>
                 </div>
                 <div class="div6-descubrir flex justify-end md:ml-0 ml-30 md:mr-0 mr-45 md:my-0 my-40">
