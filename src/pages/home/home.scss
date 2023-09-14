@@ -25,6 +25,9 @@
 .div-bienvenida {
     h2 p {
         @apply md:text-50 leading-55 text-40 leading-45 md:w-700 w-350 text-coffee2;
+        @screen md{
+          text-wrap: nowrap;  
+        }        
 
         em {
             @apply font-EBGaramond-Italic md:text-60 text-45 text-coffee2;
