@@ -17,7 +17,7 @@ get_header();
                 <?php $imagen = get_sub_field('imagen'); ?>
                 <?php if ($imagen) : ?>
                     <div class="banner-curcular-img absolute md:w-1300 w-250 md:top-400 top-135">
-                        <img src="<?php echo esc_url($imagen['url']); ?>" alt="">
+                        <img class="w-full" src="<?php echo esc_url($imagen['url']); ?>" alt="">
                     </div>
                 <?php endif; ?>
             </section>
