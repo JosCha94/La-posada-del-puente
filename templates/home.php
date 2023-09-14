@@ -70,7 +70,7 @@ get_header();
 			<?php while (have_rows('bienvenida')) :
 				the_row(); ?>
 				<div class="flex flex-col grid-items-center pt-107 text-center div-bienvenida">
-					<h2>
+					<h2 class="text-coffee2">
 						<?php the_sub_field('titulo'); ?>
 					</h2>
 					<?php $imagen = get_sub_field('imagen'); ?>
@@ -97,7 +97,7 @@ get_header();
 
 					<div class="flex flex-col grid-items-center md:pt-60 text-center w-auto h-auto rounded-50% md:mt-400 mt-300 relative">
 						<div class="md:block hidden">
-						<h3 class="mb-56 md:static absolute top--25"> <?php the_sub_field('titulo'); ?>
+						<h3 class="mb-56 md:static absolute top--25 text-coffee2"> <?php the_sub_field('titulo'); ?>
 						</h3>
 						</div>
 						<?php $imagen = get_sub_field('imagen'); ?>
@@ -137,7 +137,7 @@ get_header();
 									<?php if ($imagen2): ?>
 										<img loading="lazy" src="<?php echo esc_url($imagen2['url']); ?>" alt=""
 											class="image-10 md:w-445 w-180 md:h-750 h-300 object-cover rounded-t-250" />
-										<div class="layer-opaco absolute md:h-750 h-300 md:w-445 w-180 bg-black z-800 rounded-t-250 opacity-40%"></div>
+										<div class="layer-opaco absolute md:h-750 h-300 md:w-445 w-180 bg-black z-800 rounded-t-250 opacity-30%"></div>
 										<div class="tricks-slider_flex absolute w-full h-full text-white flex items-center z-900">
 											<p class="tricks-slider_text-2 md:text-70 text-25 mx-auto">
 												<?php the_sub_field('titulo'); ?>

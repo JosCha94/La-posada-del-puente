@@ -10,7 +10,7 @@ get_header();
             <?php while (have_rows('bienvenida')):
                 the_row(); ?>
                 <section class="w-full md:pt-500 pt-120 md:pb-350 pb-70 text-center sec-bienvenida md:px-0 px-50 md:pb-220 pb-70">
-                    <h1 class=" md:text-140 text-45 leading-45">
+                    <h1 class=" md:text-140 text-45 leading-45 text-coffee2">
                         <?php the_sub_field('titulo'); ?>
                     </h1>
                 </section>
@@ -40,17 +40,13 @@ get_header();
                     </div>
                 </section>
                 <section class="flex md:flex-row flex-col justify-center h-auto section-3 md:mb-80 mb-0 md:px-300 px-45 gap-x-60">
-                    <div class="md:w-530 w-full flex-col md:row items-center justify-center md:text-26 md:leading-30 text-16 leading-16">
+                    <div class="text-coffee2 md:w-530 w-full flex-col md:row items-center justify-center md:text-25 md:leading-28 text-18 leading-18">
                         <?php the_sub_field('texto_3'); ?>
                     </div>
-                    <div class="md:w-580 w-full md:pl-50 px-0 md:pt-0 pt-0 md:text-26 md:leading-30 text-16 leading-16">
+                    <div class="text-coffee2 md:w-580 w-full md:pl-50 px-0 md:pt-0 pt-0 md:text-25 md:leading-28 text-18 leading-18">
                         <?php the_sub_field('texto_4'); ?>
                     </div>
                 </section>
-
-                <!-- <section class="texto-columnas md:columns-2 columns-1 md:mb-80 mb-0 md:px-370 px-45 gap-100">
-                <?php the_sub_field('texto_3'); ?>
-                </section> -->
 
                 <section class=" flex items-center justify-center md:py-80 py-40 section-4">
                         <div class="grid justify-items-center text-center ">

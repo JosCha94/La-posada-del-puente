@@ -21,11 +21,11 @@
     }
 
     p {
-        @apply text-14 leading-16 px-20;
+        @apply text-18 leading-18 px-20;
 
 
         @screen md {
-            @apply text-25 leading-25 text-regular px-180;
+            @apply text-25 leading-28 text-regular px-180;
 
         }
     }

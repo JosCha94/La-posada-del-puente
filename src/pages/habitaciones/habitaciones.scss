@@ -1,16 +1,17 @@
 .sec-habitaciones-1 {
     h1 {
-        @apply text-40;
+        @apply text-40 ;
 
         @screen md {
-            @apply text-140;
+            @apply text-140 ;
         }
-        p{
+
+        p {
             @apply text-center mx-auto md:text-140 md:leading-140 leading-40 text-40;
         }
 
         em {
-            @apply font-EBGaramond-Italic text-40 ;
+            @apply font-EBGaramond-Italic text-40 text-coffee2;
 
             @screen md {
                 @apply text-160;
@@ -19,6 +20,15 @@
     }
 
     p {
-        @apply text-center md:mx-370 mx-0 md:text-22 text-12;
+        @apply text-center md:mx-370 mx-0 md:text-25 text-16 md:leading-28 leasing-16 text-coffee2;
+    }
+}
+
+.borde-redondo {
+    border-top-left-radius: 80px;
+    border-top-right-radius: 80px;
+
+    @screen md {
+        @apply md:rounded-t-50%;
     }
 }

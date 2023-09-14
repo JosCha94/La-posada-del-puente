@@ -3,9 +3,9 @@
     // @apply md:hidden
     .contenedor-titulo-banner{
         h1 {
-            @apply md:text-142 text-center text-40;
+            @apply md:text-142 text-center text-40 text-pink2;
             em {
-                @apply font-EBGaramond-Italic md:text-162 text-44 text-center;
+                @apply font-EBGaramond-Italic md:text-162 text-44 text-center text-pink2;
             
                 }
     }
@@ -21,10 +21,10 @@
 
 .div-bienvenida {
     h2 p {
-        @apply md:text-43 leading-40 text-38 md:w-700 w-350;
+        @apply md:text-43 leading-40 text-38 md:w-700 w-350 text-coffee2;
 
         em {
-            @apply font-EBGaramond-Italic md:text-48 text-44;
+            @apply font-EBGaramond-Italic md:text-48 text-44 text-coffee2;
         }
     }
 
@@ -33,7 +33,7 @@
     }
 
     p {
-        @apply md:text-25 md:leading-25 leading-14 text-14 md:w-700 w-290;
+        @apply md:text-25 md:leading-28 leading-18 text-18 md:w-700 w-290 text-coffee2;
     }
 
     a {
@@ -93,15 +93,15 @@
     // }
 
     h3 p{
-        @apply md:text-50 text-22 md:leading-55 leading-20 md:w-350 w-150;
+        @apply md:text-50 text-22 md:leading-55 leading-20 md:w-350 w-150 text-coffee2;
         em{
-        @apply md:text-60 text-28 font-EBGaramond-Italic
+        @apply md:text-60 text-28 font-EBGaramond-Italic text-coffee2;
     }
 
     }
      
     p {
-        @apply md:text-25 md:leading-25 leading-14 text-14 md:mt-0 mt-40 md:w-600 w-250;
+        @apply md:text-25 md:leading-28 leading-18 text-18 md:mt-0 mt-40 md:w-600 w-250 text-coffee2;
     }
 
     a {
@@ -159,7 +159,7 @@
     }
 
     p {
-        @apply md:text-22 text-16;
+        @apply md:text-25 md:leading-28 text-18 leading-18;
     }
 
 }
