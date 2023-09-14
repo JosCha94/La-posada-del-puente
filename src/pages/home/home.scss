@@ -42,74 +42,6 @@
 
 }
 
-// texto circular home
-// OASIS - 1
-// #circulo span:nth-child(1) {
-//     transform: rotate(4deg) !important;
-// }
-// #circulo span:nth-child(2) {
-//     transform: rotate(15deg) !important;
-// }
-// #circulo span:nth-child(3) {
-//     transform: rotate(23deg) !important;
-// }
-// #circulo span:nth-child(4) {
-//     transform: rotate(30deg) !important;
-// }
-// #circulo span:nth-child(5) {
-//     transform: rotate(33deg) !important;
-// }
-// // OASIS - 2
-// #circulo span:nth-child(27) {
-//     transform: rotate(186deg) !important;
-// }
-// #circulo span:nth-child(28) {
-//     transform: rotate(197deg) !important;
-// }
-// #circulo span:nth-child(29) {
-//     transform: rotate(205deg) !important;
-// }
-// #circulo span:nth-child(30) {
-//     transform: rotate(212deg) !important;
-// }
-// #circulo span:nth-child(31) {
-//     transform: rotate(215deg) !important;
-// }
-// // GUION
-// #circulo span:nth-child(51) {
-//     transform: rotate(354deg) !important;
-// }
-
-// #circulo span:nth-child(n+15):nth-child(-n+24) {
-//     @apply font-EBGaramond-Italic md:text-180 text-50;
-// }
-// #circulo span:nth-child(n+41):nth-child(-n+50) {
-//     @apply font-EBGaramond-Italic md:text-180 text-50;
-// }
-
-.div-oasis {
-    // h2 {
-    //     @apply md:text-170 md:ml-0 md:mt-0 text-40 ml--5 mt--5;
-    // }
-
-    h3 p{
-        @apply md:text-50 text-40 md:leading-55 leading-45 md:w-350 w-150 text-coffee2;
-        em{
-            @apply md:text-60 text-45 font-EBGaramond-Italic text-coffee2;
-        }
-
-    }
-     
-    p {
-        @apply md:text-25 md:leading-28 leading-18 text-16 md:mt-0 mt-40 md:w-600 w-250 text-coffee2;
-    }
-
-    a {
-        @apply md:mt-34 mt-30;
-    }
-    
-}
-
 .texto-oculto-oasis{
     h3{ 
         
@@ -122,7 +54,7 @@
         }
     }
     p{
-        @apply text-16 leading-18 text-center;
+        @apply md:text-25 text-18 md:leading-28 leading-18 text-center;
     }
 }
 
