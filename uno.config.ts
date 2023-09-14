@@ -165,7 +165,7 @@ export default defineConfig({
       pink2: '#ffb299',
       coffee: '#b75a41',
       coffee2: '#302621',
-      black: '#000000',
+      black: '#302621',
       white2: '#FFFFFF'
     },
     fontFamily: {

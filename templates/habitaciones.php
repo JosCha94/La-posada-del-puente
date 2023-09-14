@@ -10,7 +10,7 @@ get_header();
         <?php while (have_rows('nuestras_habitaciones')) :
             the_row(); ?>
             <section class="sec-habitaciones-1 md:vh-full flex flex-col md:gap-125 gap-50 justify-center items-center md:pb-150 pb-80 md:pt-300 pt-130">
-                <h1>
+                <h1 class="text-coffee2">
                     <?php the_sub_field('titulo'); ?>
                 </h1>
                 <?php the_sub_field('texto'); ?>
@@ -25,12 +25,12 @@ get_header();
                             <?php if (get_sub_field('titulo_bloque') == '' && get_sub_field('numero_habitacion') == '') : ?>
 
                             <?php else : ?>
-                                <div class="flex justify-between w-full items-baseline md:px-350 px-20 md:mb-62 mb-10">
+                                <div class="text-coffee2 flex justify-between w-full items-baseline md:px-350 px-20 md:mb-62 mb-10">
 
                                     <?php if (get_sub_field('titulo_bloque') != '') : ?>
-                                        <span class="md:text-50 text-22 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
+                                        <span class="text-coffee2 md:text-50 text-22 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
                                     <?php endif; ?>
-                                    <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-18 whitespace-nowrap"><?php the_sub_field('numero_habitacion'); ?></span>
+                                    <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="text-coffee2 md:text-30 text-18 whitespace-nowrap"><?php the_sub_field('numero_habitacion'); ?></span>
                                 </div>
                             <?php endif ?>
                             <div class="flex md:mb-190 mb-50 relative md:w-auto w-full md:pl-0 pl-20">
@@ -53,7 +53,7 @@ get_header();
                                                 <?php the_sub_field('titulo'); ?>
                                             </h2>
                                             <!-- TEXTO -->
-                                            <div class="md:text-22 text-8 md:mb-30 mb-0 md:leading-25 leading-10 md:pr-0 pr-10">
+                                            <div class="text-coffee2 md:text-25 text-8 md:leading-28 leading-10 md:mb-30 mb-0 md:pr-0 pr-10">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
                                             <!-- BOTON -->
@@ -67,10 +67,10 @@ get_header();
                             <?php if (get_sub_field('titulo_bloque') == '' && get_sub_field('numero_habitacion') == '') : ?>
 
                             <?php else : ?>
-                                <div class="flex justify-between w-full items-baseline md:px-350 px-20 md:mb-62 mb-10">
+                                <div class="text-coffee2 flex justify-between w-full items-baseline md:px-350 px-20 md:mb-62 mb-10">
 
                                     <?php if (get_sub_field('titulo_bloque') != '') : ?>
-                                        <span class="md:text-50 text-22 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
+                                        <span class="text-coffee2 md:text-50 text-22 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
                                     <?php endif; ?>
                                     <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-18 whitespace-nowrap"><?php the_sub_field('numero_habitacion'); ?></span>
                                 </div>
@@ -79,12 +79,12 @@ get_header();
                             <div class="flex md:mb-190 mb-50 relative">
                                 <div class="flex items-end">
                                     <div class="bg-white flex justify-center items-center md:w-481 w-115 md:h-493 h-145 borde-redondo md:pl-45 md:pr-45 pr-0">
-                                        <div class="md:mt-0 mt-20 md:w-360 w-100">
+                                        <div class="md:mt-80 mt-20 md:w-360 w-100">
                                             <!-- TITULO -->
-                                            <h2 class="text-coffee text-center md:text-50 md:leading-50 text-18 leading-15 md:mb-30 mb-5">
+                                            <h2 class="text-coffee md:text-50 md:leading-50 text-18 leading-15 md:mb-30 mb-5 md:ml-0 ml-10">
                                                 <?php the_sub_field('titulo'); ?>
                                             </h2>
-                                            <div class="md:text-22 text-8 md:mb-30 mb-5 md:leading-25 leading-10 md:pl-0 pl-10 md:pr-0 pr-0">
+                                            <div class="text-coffee2 md:text-25 text-8 md:leading-28 leading-10 md:mb-30 mb-5  md:pl-0 pl-10 md:pr-0 pr-0">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
                                             <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-10 hover:text-white"><?php the_sub_field('texto_boton'); ?></a>
@@ -106,12 +106,12 @@ get_header();
                             <?php if (get_sub_field('titulo_bloque') == '' && get_sub_field('numero_habitacion') == '') : ?>
 
                             <?php else : ?>
-                                <div class="flex justify-between w-full items-baseline md:px-350 px-20 md:mb-62 mb-10">
+                                <div class="text-coffee2 flex justify-between w-full items-baseline md:px-350 px-20 md:mb-62 mb-10">
 
                                     <?php if (get_sub_field('titulo_bloque') != '') : ?>
-                                        <span class="md:text-50 text-22 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
+                                        <span class="text-coffee2 md:text-50 text-22 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
                                     <?php endif; ?>
-                                    <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-18 whitespace-nowrap"><?php the_sub_field('numero_habitacion'); ?></span>
+                                    <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="text-coffee2 md:text-30 text-18 whitespace-nowrap"><?php the_sub_field('numero_habitacion'); ?></span>
                                 </div>
                             <?php endif; ?>
                             <div class="flex md:mb-190 mb-50 relative">
@@ -130,7 +130,7 @@ get_header();
                                             <h2 class="text-coffee md:text-50 md:leading-50 text-18 leading-15 mb-10 md:pl-0 pl-10 md:mb-30 mb-5">
                                                 <?php the_sub_field('titulo'); ?>
                                             </h2>
-                                            <div class="md:text-22 text-8 md:mb-30 mb-10 md:leading-25 leading-10 md:pl-0 pl-10 md:pr-0 pr-0">
+                                            <div class="text-coffee2 md:text-25 text-8 md:leading-28 leading-10 md:mb-30 mb-10 md:pl-0 pl-10 md:pr-0 pr-0">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
                                             <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-10 hover:text-white"><?php the_sub_field('texto_boton'); ?></a>
@@ -143,12 +143,12 @@ get_header();
                             <?php if (get_sub_field('titulo_bloque') == '' && get_sub_field('numero_habitacion') == '') : ?>
 
                             <?php else : ?>
-                                <div class="flex justify-between w-full items-baseline md:px-350 px-20 md:mb-62 mb-10">
+                                <div class="text-coffee2 flex justify-between w-full items-baseline md:px-350 px-20 md:mb-62 mb-10">
 
                                     <?php if (get_sub_field('titulo_bloque') != '') : ?>
-                                        <span class="md:text-50 text-22 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
+                                        <span class="text-coffee2 md:text-50 text-22 font-EBGaramond-Italic whitespace-nowrap"><?php the_sub_field('titulo_bloque') ?></span>
                                     <?php endif; ?>
-                                    <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="md:text-30 text-18 whitespace-nowrap"><?php the_sub_field('numero_habitacion'); ?></span>
+                                    <div style="border-bottom:1px solid #000;" class="w-full"></div><span class="text-coffee2 md:text-30 text-18 whitespace-nowrap"><?php the_sub_field('numero_habitacion'); ?></span>
                                 </div>
                             <?php endif; ?>
                             <div class="flex md:mb-190 mb-80 relative">
@@ -158,7 +158,7 @@ get_header();
                                             <h2 class="text-coffee md:text-50 text-18 md:mb-10 mb-5 md:pt-0 pt-10">
                                                 <?php the_sub_field('titulo'); ?>
                                             </h2>
-                                            <div class="md:text-22 text-8 md:mb-30 mb-10 md:leading-25 leading-10">
+                                            <div class="text-coffee2 md:text-25 text-8 md:leading-28 leading-10 md:mb-30 mb-10">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
                                             <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-0 hover:text-white"><?php the_sub_field('texto_boton'); ?></a>

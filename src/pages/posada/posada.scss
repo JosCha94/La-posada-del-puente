@@ -2,7 +2,7 @@
     .sec-bienvenida {
         h1 {
             em {
-                @apply font-EBGaramond-Italic text-45 leading-45;
+                @apply font-EBGaramond-Italic text-45 leading-45 text-coffee2;
 
                 @screen md {
                     @apply text-150;
@@ -17,14 +17,14 @@
             @apply leading-25;
 
             @screen md {
-                @apply text-55 leading-55;
+                @apply text-55 leading-50;
             }
 
             em {
                 @apply font-EBGaramond-Italic text-30 leading-25;
 
                 @screen md {
-                    @apply text-70 leading-55;
+                    @apply text-70 leading-60;
                 }
             }
         }
@@ -46,15 +46,7 @@
             @apply w-full;
         }
     }
-    .texto-columnas {
-        
-        p{
-            @apply text-16 leading-16 w-full font-helvetica;
-        }
-        @screen md {
-            @apply text-26 leading-30;
-        }
-    }
+
 
     .section-4 {
         p {

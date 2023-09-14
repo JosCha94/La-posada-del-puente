@@ -70,7 +70,7 @@ get_header();
 			<?php while (have_rows('bienvenida')) :
 				the_row(); ?>
 				<div class="flex flex-col grid-items-center pt-107 text-center div-bienvenida">
-					<h2>
+					<h2 class="text-coffee2">
 						<?php the_sub_field('titulo'); ?>
 					</h2>
 					<?php $imagen = get_sub_field('imagen'); ?>
@@ -97,7 +97,7 @@ get_header();
 
 					<div class="flex flex-col grid-items-center md:pt-60 text-center w-auto h-auto rounded-50% md:mt-400 mt-300 relative">
 						<div class="md:block hidden">
-						<h3 class="mb-56 md:static absolute top--25"> <?php the_sub_field('titulo'); ?>
+						<h3 class="mb-56 md:static absolute top--25 text-coffee2"> <?php the_sub_field('titulo'); ?>
 						</h3>
 						</div>
 						<?php $imagen = get_sub_field('imagen'); ?>

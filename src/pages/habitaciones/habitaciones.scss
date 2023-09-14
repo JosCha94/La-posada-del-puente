@@ -1,9 +1,9 @@
 .sec-habitaciones-1 {
     h1 {
-        @apply text-40;
+        @apply text-40 ;
 
         @screen md {
-            @apply text-140;
+            @apply text-140 ;
         }
 
         p {
@@ -11,7 +11,7 @@
         }
 
         em {
-            @apply font-EBGaramond-Italic text-40;
+            @apply font-EBGaramond-Italic text-40 text-coffee2;
 
             @screen md {
                 @apply text-160;
@@ -20,7 +20,7 @@
     }
 
     p {
-        @apply text-center md:mx-370 mx-0 md:text-22 text-12;
+        @apply text-center md:mx-370 mx-0 md:text-25 text-16 md:leading-28 leasing-16 text-coffee2;
     }
 }
 
