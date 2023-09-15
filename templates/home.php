@@ -87,9 +87,9 @@ get_header();
 			<?php while (have_rows('oasis')) :
 				the_row(); ?>
 				<div class="bg-coffee rounded-t-50% md:mt-100 w-full md:h-1920 flex justify-center mt-50 h-380 div-oasis relative">
-				<?php $texto_circular = get_sub_field('texto_circular'); ?>
+					<?php $texto_circular = get_sub_field('texto_circular'); ?>
 					<?php if ($texto_circular) : ?>
-					<img id="js-logo" class="absolute md:top-200 top-30 md:w-1400 w-320 titulo-oasis" src="<?= esc_url($texto_circular['url']); ?>" alt="<?= esc_attr($texto_circular['alt']); ?>">
+						<img id="js-logo" class="absolute md:top-200 top-30 md:w-1400 w-320 titulo-oasis" src="<?= esc_url($texto_circular['url']); ?>" alt="<?= esc_attr($texto_circular['alt']); ?>">
 					<?php endif; ?>
 					<?php $imagen2 = get_sub_field('imagen'); ?>
 					<?php if ($imagen2) : ?>
@@ -178,17 +178,17 @@ get_header();
 					<?php the_sub_field('titulo'); ?>
 				</h1>
 				<?php the_sub_field('texto'); ?>
-				
-			<div class="disponibilidad flex md:flex-row flex-col mt-49 gap-20 flex justify-center">
 
-			<input type="datetime-local" class="arrival-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="<?php the_sub_field('texto_llegada'); ?>" id="date-input">
-                <input type="datetime-local" class="go_out-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="<?php the_sub_field('texto_salida'); ?>" id="date-input">
-                <input type="number" min="1" class="people bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center text-white" placeholder="<?php the_sub_field('texto_huespedes'); ?>">
+				<div class="disponibilidad flex md:flex-row flex-col mt-49 gap-20 flex justify-center">
 
-                <a href="#" class="btn-pink3 md:w-fit w-80% md:mx-0 mx-auto text-center md:py-20 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 flex justify-center"><?php the_sub_field('texto_disponibilidad'); ?></a>
-			</div>
+					<input type="datetime-local" class="arrival-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="<?php the_sub_field('texto_llegada'); ?>" id="date-input">
+					<input type="datetime-local" class="go_out-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="<?php the_sub_field('texto_salida'); ?>" id="date-input">
+					<input type="number" min="1" class="people bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center text-white" placeholder="<?php the_sub_field('texto_huespedes'); ?>">
+
+					<a href="#" class="btn-pink3 md:w-fit w-80% md:mx-0 mx-auto text-center md:py-20 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 flex justify-center"><?php the_sub_field('texto_disponibilidad'); ?></a>
+				</div>
 			<?php endwhile; ?>
-        <?php endif; ?>
+		<?php endif; ?>
 
 
 	</section>
