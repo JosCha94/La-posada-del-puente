@@ -50,7 +50,7 @@ $(document).ready(function () {
         header.addClass('bg-trans')
         $('header .div-head').removeClass('p-30')
         $('header .div-head').addClass('p-60')
-        if (urlActual.includes("/habitacion/h")) {
+        if (urlActual.includes("/habitacion/")) {
           if ($(window).width() > 768) {
             $('header .div-head .logo .blanco-d').css('display', 'block')
             $('header .div-head .logo .rosa-d').css('display', 'none')
