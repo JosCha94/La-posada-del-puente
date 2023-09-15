@@ -30,6 +30,8 @@ get_header();
   ?>
   <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
 
+  
+
 </head>
 
 <body <?php body_class(); ?> <?php generate_do_microdata('body'); ?>>
@@ -128,6 +130,11 @@ get_header();
               $spanish = "Helvetica";
               $english = "EBGaramond Italic,sans-serif";
             }
+
+            //variables para el href
+            $url_principal = site_url();
+            $nombre_pagina_actual = basename($_SERVER['REQUEST_URI']);
+            
              ?>
             <div class="cw-112 ch-100% text-<?= $color ?> flex text-center grid-items-center px-22 ocultar-mov idioma">
               <p class="language <?php if ($color == "black") : ?>
@@ -197,7 +204,7 @@ get_header();
             <div class="cw-112 ch-100% text-white flex text-center grid-items-center px-22  ocultar-mov">
               <p class="language">
                 <a href="<?= site_url(); ?>/<?= basename($_SERVER['REQUEST_URI']);  ?>" onclick="" class="language__link2 is-active text-white ES" style="font-family:<?= $spanish ?>">ES</a> /
-                <a href="?= site_url(); ?>/en/<?= basename($_SERVER['REQUEST_URI']);  ?>" onclick="" class="language__link2 text-white EN" style="font-family:<?= $english ?>">EN</a>
+                <a href="<?= site_url(); ?>/en/<?= basename($_SERVER['REQUEST_URI']);  ?>" onclick="" class="language__link2 text-white EN" style="font-family:<?= $english ?>">EN</a>
               </p>
             </div>
             <div class="cw-112 ch-100% flex items-center justify-center">
@@ -251,3 +258,12 @@ get_header();
       <?php endif; ?>
     </div>
   </div>
+
+  <script type="text/javascript">
+    var url_posada_1 = "<?= site_url(); ?>/<?= basename($_SERVER['REQUEST_URI']);  ?>";
+    var url_posada_2 = "<?= site_url(); ?>/en/<?= basename($_SERVER['REQUEST_URI']);  ?>";
+
+    var spanish = "<?= $spanish ?>";
+    var english = "<?= $english ?>";
+    
+  </script>
