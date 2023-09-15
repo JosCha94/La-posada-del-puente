@@ -9,18 +9,30 @@ get_header();
             <?php if (have_rows('banner')) : ?>
                 <?php while (have_rows('banner')) :
                     the_row(); ?>
+                    <div class="w-full h-full absolute top-0 left-0 flex justify-center items-center z-20">
+                        <div class="text-center contenedor-textos-img3 md:text-60 text-22 text-white md:px-0 px-50">
+                            <?php the_sub_field('numero_habitacion'); ?>
+                            <h1>
+                                <?php the_sub_field('titulo'); ?>
+                            </h1>
+                        </div>
+                    </div>
                     <?php $imagen_de_fondo = get_sub_field('imagen_de_fondo'); ?>
                     <?php if ($imagen_de_fondo) : ?>
-                        <img class="h-auto w-full" src="<?php echo esc_url($imagen_de_fondo['url']); ?>" alt="<?php echo esc_attr($imagen_de_fondo['alt']); ?>" />
+                        <div class="w-full h-full absolute top-0 left-0" style="background: url('<?php echo esc_url($imagen_de_fondo['url']); ?>'); background-size: auto 100%;
+    background-position: center top;">
+
+                        </div>
+                        <!-- <img class="h-auto w-full" src="<?php echo esc_url($imagen_de_fondo['url']); ?>" alt="<?php echo esc_attr($imagen_de_fondo['alt']); ?>" /> -->
                         <div class="h-full w-full absolute bg-black top-0 opacity-30% z-10"></div>
-                        <div class="titulo-banner-habitacion gap-30 flex items-center justify-center absolute md:top-400 top-100 md:left-310 left-30 md:pr-0 pr-30 z-20 h-auto md:w-1350">
+                        <!-- <div class="titulo-banner-habitacion gap-30 flex items-center justify-center absolute md:top-400 top-100 md:left-310 left-30 md:pr-0 pr-30 z-20 h-auto md:w-1350">
                             <div class="w-auto md:text-60 text-22 font-EBGaramond-Italic text-white flex items-center justify-center ">
                                 <?php the_sub_field('numero_habitacion'); ?>
                             </div>
                             <h1>
                                 <?php the_sub_field('titulo'); ?>
                             </h1>
-                        </div>
+                        </div> -->
 
                     <?php endif; ?>
                 <?php endwhile; ?>
