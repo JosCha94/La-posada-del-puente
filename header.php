@@ -134,8 +134,18 @@ get_header();
             //variables para el href
             $url_principal = site_url();
             $nombre_pagina_actual = basename($_SERVER['REQUEST_URI']);
+            if ($nombre_pagina_actual == "posadadelpuente" || $nombre_pagina_actual == "en"){
+              $nombre_pagina_actual = "";
+            }
+            // if ($url_principal == "https://apros-qa.net.pe/posadadelpuente/en") {
+            //   $url_principal ="https://apros-qa.net.pe/posadadelpuente";
+            // }
+            // if ($url_principal == "http://laposada.local/en") {
+            //   $url_principal ="http://laposada.local";
+            // }
             
              ?>
+             <?= basename($_SERVER['REQUEST_URI']); ?>
             <div class="cw-112 ch-100% text-<?= $color ?> flex text-center grid-items-center px-22 ocultar-mov idioma">
               <p class="language <?php if ($color == "black") : ?>
                   text-black
@@ -144,7 +154,7 @@ get_header();
               <?php else : ?>
                 text-pink2
               <?php endif; ?>">
-                <a href="<?= site_url(); ?>/<?= basename($_SERVER['REQUEST_URI']);  ?>" onclick="" class="
+                <a href="<?= $url_principal; ?>/<?= $nombre_pagina_actual;  ?>" onclick="" class="
                 <?php if ($color == "black") : ?>
                   language__link3
               <?php elseif ($color == "white") : ?>
@@ -152,7 +162,7 @@ get_header();
               <?php else : ?>
                 language__link
               <?php endif; ?> is-active text-<?= $color ?> ES " style="font-family:<?= $spanish ?>">ES</a> /
-                <a href="<?= site_url(); ?>/en/<?= basename($_SERVER['REQUEST_URI']);  ?>" onclick="" class="
+                <a href="<?= $url_principal; ?>/en/<?= $nombre_pagina_actual;  ?>" onclick="" class="
                 <?php if ($color == "black") : ?>
                   language__link3
               <?php elseif ($color == "white") : ?>
@@ -203,8 +213,8 @@ get_header();
             </div>
             <div class="cw-112 ch-100% text-white flex text-center grid-items-center px-22  ocultar-mov">
               <p class="language">
-                <a href="<?= site_url(); ?>/<?= basename($_SERVER['REQUEST_URI']);  ?>" onclick="" class="language__link2 is-active text-white ES" style="font-family:<?= $spanish ?>">ES</a> /
-                <a href="<?= site_url(); ?>/en/<?= basename($_SERVER['REQUEST_URI']);  ?>" onclick="" class="language__link2 text-white EN" style="font-family:<?= $english ?>">EN</a>
+                <a href="<?= $url_principal; ?>/<?= $nombre_pagina_actual;  ?>" onclick="" class="language__link2 is-active text-white ES" style="font-family:<?= $spanish ?>">ES</a> /
+                <a href="<?= $url_principal; ?>/en/<?= $nombre_pagina_actual;  ?>" onclick="" class="language__link2 text-white EN" style="font-family:<?= $english ?>">EN</a>
               </p>
             </div>
             <div class="cw-112 ch-100% flex items-center justify-center">
@@ -260,8 +270,8 @@ get_header();
   </div>
 
   <script type="text/javascript">
-    var url_posada_1 = "<?= site_url(); ?>/<?= basename($_SERVER['REQUEST_URI']);  ?>";
-    var url_posada_2 = "<?= site_url(); ?>/en/<?= basename($_SERVER['REQUEST_URI']);  ?>";
+    var url_posada_1 = "<?= $url_principal; ?>/<?= $nombre_pagina_actual;  ?>";
+    var url_posada_2 = "<?= $url_principal; ?>/en/<?= $nombre_pagina_actual;  ?>";
 
     var spanish = "<?= $spanish ?>";
     var english = "<?= $english ?>";
