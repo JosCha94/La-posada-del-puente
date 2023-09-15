@@ -5,13 +5,13 @@ get_header();
 ?>
 <main>
     <section class="w-100% relative sec1-habi md:mb-90 mb-40">
-        <div>
+        <div class="h-auto w-auto">
             <?php if (have_rows('banner')) : ?>
                 <?php while (have_rows('banner')) :
                     the_row(); ?>
                     <?php $imagen_de_fondo = get_sub_field('imagen_de_fondo'); ?>
                     <?php if ($imagen_de_fondo) : ?>
-                        <img class="h-full w-auto" src="<?php echo esc_url($imagen_de_fondo['url']); ?>" alt="<?php echo esc_attr($imagen_de_fondo['alt']); ?>" />
+                        <img class="h-auto w-full" src="<?php echo esc_url($imagen_de_fondo['url']); ?>" alt="<?php echo esc_attr($imagen_de_fondo['alt']); ?>" />
                         <div class="h-full w-full absolute bg-black top-0 opacity-30% z-10"></div>
                         <div class="titulo-banner-habitacion gap-30 flex items-center justify-center absolute md:top-400 top-100 md:left-310 left-30 md:pr-0 pr-30 z-20 h-auto md:w-1350">
                             <div class="w-auto md:text-60 text-22 font-EBGaramond-Italic text-white flex items-center justify-center ">

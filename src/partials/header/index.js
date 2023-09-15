@@ -1,14 +1,4 @@
 import $ from "jquery";
-$(function () {
-  $(".hamburger").click(function () {
-    $("#slidemenu").toggleClass("active-menu");
-    $("body").toggleClass("overflow-hidden");
-  });
-  $(".close-btn").click(function () {
-    $("#slidemenu").toggleClass("active-menu");
-    $("body").toggleClass("overflow-hidden");
-  });
-});
 
 $(document).ready(function () {
   let lastScrollTop = 0;
@@ -79,11 +69,16 @@ $(document).ready(function () {
   });
 
   const rutaActual = window.location.href;
-  const patron = "in/";
+  const patron = "en/";
 
   if (rutaActual.endsWith(patron)) {
-
+    $('.ES').removeClass('garamond')
+    $('#menu-menu-principal-1 .menu-item-506 .sub-menu li a:eq(1)').removeClass('garamond')
+    $('.EN').addClass('garamond')
+    $('#menu-menu-principal-1 .menu-item-506 .sub-menu li a:eq(0)').addClass('garamond')
   } else {
+    $('.EN').removeClass('garamond')
+    $('#menu-menu-principal-1 .menu-item-506 .sub-menu li a:eq(0)').removeClass('garamond')
     $('.ES').addClass('garamond')
     $('#menu-menu-principal-1 .menu-item-506 .sub-menu li a:eq(1)').addClass('garamond')
   }
