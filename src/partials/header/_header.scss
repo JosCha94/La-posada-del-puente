@@ -25,17 +25,20 @@ header a {
 
 .language__link:hover,
 .language__link:focus {
-  @apply font-EBGaramond-Italic text-22 text-pink2;
+  @apply font-EBGaramond-Italic text-20 text-pink2;
+  font-family: EBGaramond Italic, sans-serif !important;
 }
 
 .language__link2:hover,
 .language__link2:focus {
-  @apply font-EBGaramond-Italic text-22 text-white;
+  @apply font-EBGaramond-Italic text-20 text-white;
+  font-family: EBGaramond Italic, sans-serif !important;
 }
 
 .language__link3:hover,
 .language__link3:focus {
-  @apply font-EBGaramond-Italic text-22 text-black;
+  @apply font-EBGaramond-Italic text-20 text-black;
+  font-family: EBGaramond Italic, sans-serif !important;
 }
 
 

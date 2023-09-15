@@ -145,7 +145,7 @@ get_header();
             // }
             
              ?>
-             <?= basename($_SERVER['REQUEST_URI']); ?>
+             
             <div class="cw-112 ch-100% text-<?= $color ?> flex text-center grid-items-center px-22 ocultar-mov idioma">
               <p class="language <?php if ($color == "black") : ?>
                   text-black
