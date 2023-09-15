@@ -88,11 +88,13 @@ header a {
 //   color: white;
 // }
 
-#menu-menu-principal-1 .menu-item a:hover::after, #menu-menu-principal-ingles-1 .menu-item a:hover::after {
+#menu-menu-principal-1 .menu-item a:hover::after,
+#menu-menu-principal-ingles-1 .menu-item a:hover::after {
   opacity: 1;
 }
 
-#menu-menu-principal-1 .menu-item a:focus, #menu-menu-principal-ingles-1 .menu-item a:focus {
+#menu-menu-principal-1 .menu-item a:focus,
+#menu-menu-principal-ingles-1 .menu-item a:focus {
   @apply text-white font-EBGaramond-Italic;
   transition: 10s;
 }
@@ -146,7 +148,8 @@ header a {
   background-color: transparent !important;
 }
 
-#menu-menu-principal-1 .menu-item a:hover, #menu-menu-principal-ingles-1 .menu-item a:hover {
+#menu-menu-principal-1 .menu-item a:hover,
+#menu-menu-principal-ingles-1 .menu-item a:hover {
   @apply font-EBGaramond-Italic text-white md:text-110 text-40;
 
 }
@@ -180,7 +183,8 @@ header a {
 .p-60 {
   padding-top: calc(100vw * (30 / var(--width-base)));
   padding-bottom: calc(100vw * (30 / var(--width-base)));
-  @screen md{
+
+  @screen md {
     padding-top: calc(100vw * (60 / var(--width-base)));
     padding-bottom: calc(100vw * (60 / var(--width-base)));
   }
