@@ -87,12 +87,13 @@ get_header();
 			<?php while (have_rows('oasis')) :
 				the_row(); ?>
 				<div class="bg-coffee rounded-t-50% md:mt-100 w-full md:h-1920 flex justify-center mt-50 h-380 div-oasis relative">
-
-					<img id="js-logo" class="absolute md:top-200 top-30 md:w-1400 w-320 titulo-oasis" src="<?= POSADA_URL_DIR ?>/public/image/home/POSADA_TEXTOCIRCULAR.webp" alt="Oasis cercano y secreto">
-
+				<?php $texto_circular = get_sub_field('texto_circular'); ?>
+					<?php if ($texto_circular) : ?>
+					<img id="js-logo" class="absolute md:top-200 top-30 md:w-1400 w-320 titulo-oasis" src="<?= esc_url($texto_circular['url']); ?>" alt="<?= esc_attr($texto_circular['alt']); ?>">
+					<?php endif; ?>
 					<?php $imagen2 = get_sub_field('imagen'); ?>
 					<?php if ($imagen2) : ?>
-						<img src="<?php echo esc_url($imagen2['url']); ?>" alt="<?php echo esc_attr($imagen2['alt']); ?>" class="rounded-50% md:w-476 md:h-476 w-175 h-175 md:hidden block absolute top-100" />
+						<img src="<?= esc_url($imagen2['url']); ?>" alt="<?= esc_attr($imagen2['alt']); ?>" class="rounded-50% md:w-476 md:h-476 w-175 h-175 md:hidden block absolute top-100" />
 					<?php endif; ?>
 
 					<div class="flex flex-col grid-items-center md:pt-60 text-center w-auto h-auto rounded-50% md:mt-400 mt-300 relative">
