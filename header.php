@@ -118,6 +118,17 @@ get_header();
               }
               ?>
             </div>
+            <?php
+            
+            $lang = apply_filters( 'wpml_current_language', NULL );
+            if ($lang == "es") {
+              $spanish = "EBGaramond Italic,sans-serif";
+              $english = "Helvetica";
+            }elseif ($lang == "en") {
+              $spanish = "Helvetica";
+              $english = "EBGaramond Italic,sans-serif";
+            }
+             ?>
             <div class="cw-112 ch-100% text-<?= $color ?> flex text-center grid-items-center px-22 ocultar-mov idioma">
               <p class="language <?php if ($color == "black") : ?>
                   text-black
@@ -126,22 +137,22 @@ get_header();
               <?php else : ?>
                 text-pink2
               <?php endif; ?>">
-                <a href="#" onclick="return false" class="
+                <a href="<?= site_url(); ?>/<?= basename($_SERVER['REQUEST_URI']);  ?>" onclick="" class="
                 <?php if ($color == "black") : ?>
                   language__link3
               <?php elseif ($color == "white") : ?>
                 language__link2
               <?php else : ?>
                 language__link
-              <?php endif; ?> is-active text-<?= $color ?> ES">ES</a> /
-                <a href="#" onclick="return false" class="
+              <?php endif; ?> is-active text-<?= $color ?> ES " style="font-family:<?= $spanish ?>">ES</a> /
+                <a href="<?= site_url(); ?>/en/<?= basename($_SERVER['REQUEST_URI']);  ?>" onclick="" class="
                 <?php if ($color == "black") : ?>
                   language__link3
               <?php elseif ($color == "white") : ?>
                 language__link2
               <?php else : ?>
                 language__link
-              <?php endif; ?> text-<?= $color ?> EN">EN</a>
+              <?php endif; ?> text-<?= $color ?> EN" style="font-family:<?= $english ?>">EN</a>
               </p>
             </div>
             <div class="hamburger hamburger--spring opacity-100 [&.is-active_hamburger-inner:before]:bg-white">
@@ -178,15 +189,15 @@ get_header();
           <a href="<?= home_url() ?>">
             <img src="<?= POSADA_URL_DIR ?>/public/image/header/POSADA_LOGO_13.webp" alt="Logo" class="w-240 hidden md:block ">
           </a>
-
+            <!-- TRADUCCION -->
           <div class="flex">
             <div class="cw-112 ch-100% text-white flex text-center grid-items-center hidden  ocultar-mov">
               <a href="<?= home_url() ?>/reservar/" class="btn-white2"><?php the_sub_field('texto_boton_reservar'); ?></a>
             </div>
             <div class="cw-112 ch-100% text-white flex text-center grid-items-center px-22  ocultar-mov">
               <p class="language">
-                <a href="#" onclick="return false" class="language__link2 is-active text-white ES">ES</a> /
-                <a href="#" onclick="return false" class="language__link2 text-white EN">EN</a>
+                <a href="<?= site_url(); ?>/<?= basename($_SERVER['REQUEST_URI']);  ?>" onclick="" class="language__link2 is-active text-white ES" style="font-family:<?= $spanish ?>">ES</a> /
+                <a href="?= site_url(); ?>/en/<?= basename($_SERVER['REQUEST_URI']);  ?>" onclick="" class="language__link2 text-white EN" style="font-family:<?= $english ?>">EN</a>
               </p>
             </div>
             <div class="cw-112 ch-100% flex items-center justify-center">
