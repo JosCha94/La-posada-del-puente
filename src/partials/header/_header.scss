@@ -175,8 +175,12 @@ header a {
 }
 
 .p-60 {
-  padding-top: calc(100vw * (60 / var(--width-base)));
-  padding-bottom: calc(100vw * (60 / var(--width-base)));
+  padding-top: calc(100vw * (30 / var(--width-base)));
+  padding-bottom: calc(100vw * (30 / var(--width-base)));
+  @screen md{
+    padding-top: calc(100vw * (60 / var(--width-base)));
+    padding-bottom: calc(100vw * (60 / var(--width-base)));
+  }
 }
 
 #menu-menu-principal-1 .menu-item-506 {
