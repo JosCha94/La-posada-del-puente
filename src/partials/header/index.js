@@ -1,4 +1,35 @@
 import $ from "jquery";
+
+// let ruta_nueva = "";
+// let ruta_actual = window.location.href;
+// // let patron = "https://apros-qa.net.pe/posadadelpuente/";
+// let patron = "http://posadadelpuente.local/";
+// // let patron2 = "https://apros-qa.net.pe/posadadelpuente/en/";
+// let patron2 = "http://posadadelpuente.local/en";
+
+// // cambiar ruta btn ingles
+// $('.ES').on('click', function () {
+//   if (ruta_actual.startsWith(patron2)) {
+//     // let nuevo_valor = "https://apros-qa.net.pe/posadadelpuente/"; 
+//     let nuevo_valor = "http://posadadelpuente.local"; 
+//     ruta_nueva = nuevo_valor + ruta_actual.substring(patron2.length);
+//   }
+//   window.location.href = ruta_nueva;
+// })
+
+// // cambiar ruta btn español
+// $('.EN').on('click', function () {
+//   if (ruta_actual.startsWith(patron2)) {
+//   } else
+//     if (ruta_actual.startsWith(patron)) {
+//     // let nuevo_valor = "https://apros-qa.net.pe/posadadelpuente/en/"; 
+//     let nuevo_valor = "http://posadadelpuente.local/en"; 
+//       ruta_nueva = nuevo_valor + ruta_actual.substring(patron.length);
+//     }
+//   window.location.href = ruta_nueva;
+// })
+
+
 $(function () {
   $(".hamburger").click(function () {
     $("#slidemenu").toggleClass("active-menu");
@@ -79,11 +110,16 @@ $(document).ready(function () {
   });
 
   const rutaActual = window.location.href;
-  const patron = "in/";
+  const patron = "en/";
 
   if (rutaActual.endsWith(patron)) {
-
+    $('.ES').removeClass('garamond')
+    $('#menu-menu-principal-1 .menu-item-506 .sub-menu li a:eq(1)').removeClass('garamond')
+    $('.EN').addClass('garamond')
+    $('#menu-menu-principal-1 .menu-item-506 .sub-menu li a:eq(0)').addClass('garamond')
   } else {
+    $('.EN').removeClass('garamond')
+    $('#menu-menu-principal-1 .menu-item-506 .sub-menu li a:eq(0)').removeClass('garamond')
     $('.ES').addClass('garamond')
     $('#menu-menu-principal-1 .menu-item-506 .sub-menu li a:eq(1)').addClass('garamond')
   }
