@@ -13,7 +13,7 @@ get_header();
                     <?php if ($imagen_de_fondo) : ?>
                         <img class="h-full w-auto" src="<?php echo esc_url($imagen_de_fondo['url']); ?>" alt="<?php echo esc_attr($imagen_de_fondo['alt']); ?>" />
                         <div class="h-full w-full absolute bg-black top-0 opacity-30% z-10"></div>
-                        <div class="titulo-banner-habitacion gap-30 flex items-center justify-center absolute md:top-400 md:top-200 top-100 md:left-310 left-30 md:pr-0 pr-30 z-20">
+                        <div class="titulo-banner-habitacion gap-30 flex items-center justify-center absolute md:top-400 top-100 md:left-310 left-30 md:pr-0 pr-30 z-20 h-auto md:w-1350">
                             <div class="w-auto md:text-60 text-22 font-EBGaramond-Italic text-white flex items-center justify-center ">
                                 <?php the_sub_field('numero_habitacion'); ?>
                             </div>
@@ -64,7 +64,7 @@ get_header();
                 <div class="boton-volver-contenedo absolute">
                     <a href="<?= home_url(); ?>/habitaciones/" class="flex text-coffee justify-center items-center">
                         <img src="<?= POSADA_URL_DIR ?>/public/image/habitacion/flecha.webp" alt="flecha" class="md:w-100 w-40">
-                        <p class="md:text-22 text-15 ml-5 uppercase hover:font-600 hover:text-coffee">
+                        <p class="md:text-22 text-15 ml-5 uppercase hover:font-600 hover:text-coffee ">
                             <?php the_sub_field('texto_boton_volver'); ?>
                         </p>
                     </a>
@@ -124,9 +124,6 @@ get_header();
     <section class="sec3-habi md:mx-30 md:mt-100 md:mb-50 mt-50 mx-0">
         <div id="slide-ambientes" class="splide">
             <div class="splide__track">
-                <div class="overlay-slider-hab absolute top-0 left-0 w-full h-full opacity-30% bg-black z-90">
-
-                </div>
                 <ul class="splide__list">
                     <?php if (have_rows('galeria')) : ?>
                         <?php while (have_rows('galeria')) :
@@ -134,9 +131,9 @@ get_header();
                             <?php $galeria_images = get_sub_field('galeria'); ?>
                             <?php if ($galeria_images) : ?>
                                 <?php foreach ($galeria_images as $galeria_image) : ?>
-                                    <li class="splide__slide w-full md:h-850 h-auto">
+                                    <li class="splide__slide h-auto w-auto">
                                         <!-- <a href="<?php echo esc_url($galeria_image['url']); ?>"> -->
-                                        <img src="<?php echo esc_url($galeria_image['url']); ?>" alt="<?php echo esc_attr($galeria_image['alt']); ?>" class="ambiente" />
+                                        <img src="<?php echo esc_url($galeria_image['url']); ?>" alt="<?php echo esc_attr($galeria_image['alt']); ?>" class="h-auto w-full" />
                                         <!-- </a> -->
                                         <!-- <p><?php echo esc_html($galeria_image['caption']); ?></p> -->
                                     </li>

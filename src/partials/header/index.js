@@ -26,8 +26,8 @@ $(document).ready(function () {
         header.removeClass('bg-trans')
         $('header .div-head').removeClass('p-60')
         $('header .div-head').addClass('p-30')
-        if (scroll > 80 && urlActual.includes("/habitacion/h")) {
-          if ($(window).width() > 768) {
+        if (urlActual.includes("/habitacion/h") && $(window).width() > 768) {
+          // if ($(window).width() > 768) {
             $('header .div-head .logo .blanco-d').css('display', 'none')
             $('header .div-head .logo .rosa-d').css('display', 'block')
             $('header .div-head .text-logo .blanco').css('display', 'none')
@@ -45,13 +45,13 @@ $(document).ready(function () {
             $('header .div-head .hamburger .blanco').css('display', 'none')
             $('header .div-head .hamburger .rosa').css('display', 'block')
           }
-        }
+        // }
       } else {
         header.addClass('bg-trans')
         $('header .div-head').removeClass('p-30')
-        $('header .div-head').addClass('md:p-60')
-        if (urlActual.includes("/habitacion/h")) {
-          if ($(window).width() > 768) {
+        $('header .div-head').addClass('p-60')
+        if (urlActual.includes("/habitacion/h") && $(window).width() > 768) {
+          // if ($(window).width() > 768) {
             $('header .div-head .logo .blanco-d').css('display', 'block')
             $('header .div-head .logo .rosa-d').css('display', 'none')
             $('header .div-head .text-logo .blanco').css('display', 'block')
@@ -71,7 +71,7 @@ $(document).ready(function () {
           }
         }
 
-      }
+      // }
 
     }
 

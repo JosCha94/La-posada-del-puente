@@ -10,15 +10,6 @@
             @apply text-140;
         }
 
-        // div {
-        //     border: 1px solid #FFFFFF;
-        //     color: #FFFFFF;
-        //     @apply text-15;
-
-        //     @screen md {
-        //         @apply text-30;
-        //     }
-        // }
 
         h1 {
             @apply text-center;
@@ -43,6 +34,11 @@
     }
 }
 
+.boton-volver-contenedo a p,
+.boton-volver-contenedo a p:active{
+    @apply text-coffee;
+}
+
 .detalles-caracteristicas {
     p {
         @apply text-15 leading-20;
@@ -63,14 +59,6 @@
 
             @apply text-40;
         }
-    }
-}
-
-
-.sec3-habi {
-    img {
-        @apply h-auto w-full;
-
     }
 }
 
