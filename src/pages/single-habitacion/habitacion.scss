@@ -67,12 +67,12 @@
 }
 
 
-.sec3-habi {
-    img {
-        @apply h-auto w-full;
+// .sec3-habi {
+//     img {
+//         @apply h-full w-auto;
 
-    }
-}
+//     }
+// }
 
 .flecha-return {
     top: calc(100vw*(-6/var(--width-base)));
