@@ -25,17 +25,20 @@ header a {
 
 .language__link:hover,
 .language__link:focus {
-  @apply font-EBGaramond-Italic text-22 text-pink2;
+  @apply font-EBGaramond-Italic text-20 text-pink2;
+  font-family: EBGaramond Italic, sans-serif !important;
 }
 
 .language__link2:hover,
 .language__link2:focus {
-  @apply font-EBGaramond-Italic text-22 text-white;
+  @apply font-EBGaramond-Italic text-20 text-white;
+  font-family: EBGaramond Italic, sans-serif !important;
 }
 
 .language__link3:hover,
 .language__link3:focus {
-  @apply font-EBGaramond-Italic text-22 text-black;
+  @apply font-EBGaramond-Italic text-20 text-black;
+  font-family: EBGaramond Italic, sans-serif !important;
 }
 
 
@@ -85,11 +88,11 @@ header a {
 //   color: white;
 // }
 
-#menu-menu-principal-1 .menu-item a:hover::after {
+#menu-menu-principal-1 .menu-item a:hover::after, #menu-menu-principal-ingles-1 .menu-item a:hover::after {
   opacity: 1;
 }
 
-#menu-menu-principal-1 .menu-item a:focus {
+#menu-menu-principal-1 .menu-item a:focus, #menu-menu-principal-ingles-1 .menu-item a:focus {
   @apply text-white font-EBGaramond-Italic;
   transition: 10s;
 }
@@ -143,7 +146,7 @@ header a {
   background-color: transparent !important;
 }
 
-#menu-menu-principal-1 .menu-item a:hover {
+#menu-menu-principal-1 .menu-item a:hover, #menu-menu-principal-ingles-1 .menu-item a:hover {
   @apply font-EBGaramond-Italic text-white md:text-110 text-40;
 
 }
@@ -183,7 +186,27 @@ header a {
   }
 }
 
-#menu-menu-principal-1 .menu-item-506 {
+//no olvidar cambiar el numero de item Produccion:506 y 834 Local: 429 y 455
+#menu-menu-principal-1 .menu-item-429 {
+  @apply md:hidden block;
+
+  .sub-menu {
+    display: none;
+    @apply mb-15;
+
+    li a {
+      @apply text-20 leading-8;
+    }
+  }
+
+  .sub-menu li a:active {
+    @apply font-EBGaramond-Italic;
+    font-size: calc(100vw * (26 / var(--width-base))) !important;
+    transition: 1s;
+  }
+}
+
+#menu-menu-principal-ingles-1 .menu-item-455 {
   @apply md:hidden block;
 
   .sub-menu {
