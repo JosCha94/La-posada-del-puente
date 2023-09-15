@@ -1,5 +1,5 @@
 .sec1-habi {
-    height: auto;
+    height: 100vh;
 
 
     .titulo-banner-habitacion {
@@ -28,6 +28,29 @@
                     @screen md {
                         @apply text-160 leading-160;
                     }
+                }
+            }
+        }
+    }
+}
+
+.contenedor-textos-img3{
+    h1 {
+        @apply text-center;
+
+        p {
+            color: #FFFFFF;
+            @apply text-40 leading-45;
+
+            @screen md {
+                @apply text-140 leading-140;
+            }
+
+            em {
+                @apply font-EBGaramond-Italic text-45;
+
+                @screen md {
+                    @apply text-160 leading-160;
                 }
             }
         }
