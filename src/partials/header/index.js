@@ -84,101 +84,50 @@ $(document).ready(function () {
 
   if (rutaActual.endsWith(patron)) {
     $('.ES').removeClass('garamond')
-    $('#menu-menu-principal-1 .menu-item-506 .sub-menu li a:eq(1)').removeClass('garamond')
+    $('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(1)').removeClass('garamond')
     $('.EN').addClass('garamond')
-    $('#menu-menu-principal-1 .menu-item-506 .sub-menu li a:eq(0)').addClass('garamond')
+    $('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(0)').addClass('garamond')
+    $('.ES').removeClass('garamond')
+    $('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(1)').removeClass('garamond')
+    $('.EN').addClass('garamond')
+    $('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(0)').addClass('garamond')
   } else {
     $('.EN').removeClass('garamond')
-    $('#menu-menu-principal-1 .menu-item-506 .sub-menu li a:eq(0)').removeClass('garamond')
+    $('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(0)').removeClass('garamond')
     $('.ES').addClass('garamond')
-    $('#menu-menu-principal-1 .menu-item-506 .sub-menu li a:eq(1)').addClass('garamond')
+    $('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(1)').addClass('garamond')
+    $('.EN').removeClass('garamond')
+    $('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(0)').removeClass('garamond')
+    $('.ES').addClass('garamond')
+    $('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(1)').addClass('garamond')
   }
 
+  $('#menu-menu-principal-1 li:nth-child(2) > a').click(function (event) {
+    event.preventDefault();
+    $('.sub-menu').slideToggle();
+  })
+
+  $('#menu-menu-principal-ingles-1 li:nth-child(2) > a').click(function (event) {
+    event.preventDefault();
+    $('.sub-menu').slideToggle();
+  })
 
 });
 
-$(document).ready(function () {
-
-});
-
-// produciion - boton idioma PROD:506 ----------------
-$('#menu-menu-principal-1 .menu-item-506 a').attr('onClick', 'return false')
-
-$('#menu-menu-principal-1 .menu-item-506 > a').click(function (event) {
-  event.preventDefault();
-  $('.sub-menu').slideToggle();
-})
 
 //EN-ES - produccion - SPANISH
 //- boton ESPAÑOL
-$('#menu-menu-principal-1 .menu-item-507 a').attr('onClick', 'return true')
-$('#menu-menu-principal-1 .menu-item-507 a').attr('href', url_posada_1);
-$('#menu-menu-principal-1 .menu-item-507 a').css('font-family', spanish);
+$('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(1)').attr('onClick', 'return true')
+$('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(1)').attr('href', url_posada_1);
+$('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(1)').css('font-family', spanish);
 
 //- boton INGLES
-$('#menu-menu-principal-1 .menu-item-508 a').attr('onClick', 'return true')
-$('#menu-menu-principal-1 .menu-item-508 a').attr('href', url_posada_2);
-$('#menu-menu-principal-1 .menu-item-508 a').css('font-family', english);
-
-// produciion - boton idioma
-$('#menu-menu-principal-1 .menu-item-834 a').attr('onClick', 'return false')
-
-$('#menu-menu-principal-1 .menu-item-834 > a').click(function (event) {
-  event.preventDefault();
-  $('.sub-menu').slideToggle();
-})
-
-//EN-ES - produccion - SPANISH
-//- boton ESPAÑOL
-$('#menu-menu-principal-1 .menu-item-836 a').attr('onClick', 'return true')
-$('#menu-menu-principal-1 .menu-item-836 a').attr('href', url_posada_1);
-$('#menu-menu-principal-1 .menu-item-836 a').css('font-family', spanish);
-
-//- boton INGLES
-$('#menu-menu-principal-1 .menu-item-835 a').attr('onClick', 'return true')
-$('#menu-menu-principal-1 .menu-item-835 a').attr('href', url_posada_2);
-$('#menu-menu-principal-1 .menu-item-835 a').css('font-family', english);
+$('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(0)').attr('onClick', 'return true')
+$('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(0)').attr('href', url_posada_2);
+$('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(0)').css('font-family', english);
 
 
 
 //--------------------------------------------
 
-
-// // devLuis numero item local español - boton IDIOMA
-// $('#menu-menu-principal-1 .menu-item-429 a').attr('onClick', 'return false')
-
-// $('#menu-menu-principal-1 .menu-item-429 > a').click(function (event) {
-//   event.preventDefault();
-//   $('.sub-menu').slideToggle();
-// })
-// //EN-ES - LOCAL - SPANISH
-// //- boton ESPAÑOL
-// $('#menu-menu-principal-1 .menu-item-430 a').attr('onClick', 'return true')
-// $('#menu-menu-principal-1 .menu-item-430 a').attr('href',url_posada_1);
-// $('#menu-menu-principal-1 .menu-item-430 a').css('font-family',spanish);
-
-// //- boton INGLES
-// $('#menu-menu-principal-1 .menu-item-431 a').attr('onClick', 'return true')
-// $('#menu-menu-principal-1 .menu-item-431 a').attr('href',url_posada_2);
-// $('#menu-menu-principal-1 .menu-item-431 a').css('font-family',english);
-
-// // devLuis numero item local ingles - boton IDIOMA
-// $('#menu-menu-principal-ingles-1 .menu-item-455 a').attr('href', 'return false')
-
-// $('#menu-menu-principal-ingles-1 .menu-item-455 > a').click(function (event) {
-//   event.preventDefault();
-//   $('.sub-menu').slideToggle();
-// })
-
-// //EN-ES - LOCAL - ENGLISH
-// //- boton ESPAÑOL
-// $('#menu-menu-principal-ingles-1 .menu-item-456 a').attr('onClick', 'return true')
-// $('#menu-menu-principal-ingles-1 .menu-item-456 a').attr('href',url_posada_1);
-// $('#menu-menu-principal-ingles-1 .menu-item-456 a').css('font-family',spanish);
-
-// //EN-ES - LOCAL - ENGLISH
-// //- boton INGLES
-// $('#menu-menu-principal-ingles-1 .menu-item-457 a').attr('onClick', 'return true')
-// $('#menu-menu-principal-ingles-1 .menu-item-457 a').attr('href',url_posada_2);
-// $('#menu-menu-principal-ingles-1 .menu-item-457 a').css('font-family',english);
 
