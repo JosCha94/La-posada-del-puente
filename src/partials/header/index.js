@@ -116,16 +116,28 @@ $(document).ready(function () {
 
 
 //EN-ES - produccion - SPANISH
-//- boton ESPAÑOL
-$('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(1)').attr('onClick', 'return true')
-$('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(1)').attr('href', url_posada_1);
-$('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(1)').css('font-family', spanish);
 
 //- boton INGLES
 $('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(0)').attr('onClick', 'return true')
 $('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(0)').attr('href', url_posada_2);
 $('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(0)').css('font-family', english);
 
+//- boton ESPAÑOL
+$('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(1)').attr('onClick', 'return true')
+$('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(1)').attr('href', url_posada_1);
+$('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(1)').css('font-family', spanish);
+
+//EN-ES - produccion - ENGLISH
+
+//- boton INGLES
+$('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(0)').attr('onClick', 'return true')
+$('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(0)').attr('href', url_posada_2);
+$('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(0)').css('font-family', english);
+
+//- boton ESPAÑOL
+$('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(1)').attr('onClick', 'return true')
+$('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(1)').attr('href', url_posada_1);
+$('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(1)').css('font-family', spanish);
 
 
 //--------------------------------------------
