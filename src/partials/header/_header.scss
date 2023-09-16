@@ -190,27 +190,8 @@ header a {
   }
 }
 
-//no olvidar cambiar el numero de item Produccion:506 y 834 Local: 429 y 455
-#menu-menu-principal-1 .menu-item-429 {
-  @apply md:hidden block;
-
-  .sub-menu {
-    display: none;
-    @apply mb-15;
-
-    li a {
-      @apply text-20 leading-8;
-    }
-  }
-
-  .sub-menu li a:active {
-    @apply font-EBGaramond-Italic;
-    font-size: calc(100vw * (26 / var(--width-base))) !important;
-    transition: 1s;
-  }
-}
-
-#menu-menu-principal-ingles-1 .menu-item-455 {
+#menu-menu-principal-ingles-1 li:nth-child(2),
+#menu-menu-principal-1 li:nth-child(2) {
   @apply md:hidden block;
 
   .sub-menu {
