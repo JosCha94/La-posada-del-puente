@@ -30,7 +30,7 @@ get_header();
   ?>
   <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
 
-  
+
 
 </head>
 
@@ -121,12 +121,12 @@ get_header();
               ?>
             </div>
             <?php
-            
-            $lang = apply_filters( 'wpml_current_language', NULL );
+
+            $lang = apply_filters('wpml_current_language', NULL);
             if ($lang == "es") {
               $spanish = "EBGaramond Italic,sans-serif";
               $english = "Helvetica";
-            }elseif ($lang == "en") {
+            } elseif ($lang == "en") {
               $spanish = "Helvetica";
               $english = "EBGaramond Italic,sans-serif";
             }
@@ -134,7 +134,7 @@ get_header();
             //variables para el href
             $url_principal = site_url();
             $nombre_pagina_actual = basename($_SERVER['REQUEST_URI']);
-            if ($nombre_pagina_actual == "posadadelpuente" || $nombre_pagina_actual == "en"){
+            if ($nombre_pagina_actual == "posadadelpuente" || $nombre_pagina_actual == "en") {
               $nombre_pagina_actual = "";
             }
             // if ($url_principal == "https://apros-qa.net.pe/posadadelpuente/en") {
@@ -143,9 +143,9 @@ get_header();
             // if ($url_principal == "http://laposada.local/en") {
             //   $url_principal ="http://laposada.local";
             // }
-            
-             ?>
-             
+
+            ?>
+
             <div class="cw-112 ch-100% text-<?= $color ?> flex text-center grid-items-center px-22 ocultar-mov idioma">
               <p class="language <?php if ($color == "black") : ?>
                   text-black
@@ -206,7 +206,7 @@ get_header();
           <a href="<?= home_url() ?>">
             <img src="<?= POSADA_URL_DIR ?>/public/image/header/POSADA_LOGO_13.webp" alt="Logo" class="w-240 hidden md:block ">
           </a>
-            <!-- TRADUCCION -->
+          <!-- TRADUCCION -->
           <div class="flex">
             <div class="cw-112 ch-100% text-white flex text-center grid-items-center hidden  ocultar-mov">
               <a href="<?= home_url() ?>/reservar/" class="btn-white2"><?php the_sub_field('texto_boton_reservar'); ?></a>
@@ -275,5 +275,4 @@ get_header();
 
     var spanish = "<?= $spanish ?>";
     var english = "<?= $english ?>";
-    
   </script>
