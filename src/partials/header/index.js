@@ -131,13 +131,19 @@ $('#menu-menu-principal-1 li:nth-child(2) .sub-menu li a:eq(1)').attr('href', ur
 //EN-ES - produccion - ENGLISH
 
 //- boton INGLES
-$('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(0)').attr('onClick', 'return true')
-$('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(0)').attr('href', url_posada_2);
+$('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(0)').attr('onClick', 'return false')
+$('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(0)').click(function(){
+  Window.location.href= url_posada_2;
+})
+// $('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(0)').attr('href', url_posada_2);
 // $('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(0)').css('font-family', english);
 
 //- boton ESPAÑOL
-$('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(1)').attr('onClick', 'return true')
-$('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(1)').attr('href', url_posada_1);
+$('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(1)').attr('onClick', 'return false')
+$('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(1)').click(function(){
+  window.location.href = url_posada_1;
+})
+// $('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(1)').attr('href', url_posada_1);
 // $('#menu-menu-principal-ingles-1 li:nth-child(2) .sub-menu li a:eq(1)').css('font-family', spanish);
 
 
