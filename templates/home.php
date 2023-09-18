@@ -1,5 +1,8 @@
 <?php
 //Template name: Home
+
+use ParagonIE\Sodium\Core\Curve25519\H;
+
 get_header();
 ?>
 <main>

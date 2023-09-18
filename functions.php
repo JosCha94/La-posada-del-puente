@@ -48,5 +48,12 @@ if (substr($ruta_actual, -strlen($patron)) === $patron) {
 	$ruta = $ruta_actual;
 }
 
+$patron = "en/";
+$longitud_patron = strlen($patron);
+$eng = 0;
+if (substr($ruta_actual, -$longitud_patron) === $patron){
+  $eng = 1;  
+}
+
 // <?= $GLOBALS['ruta'] ?>
 
