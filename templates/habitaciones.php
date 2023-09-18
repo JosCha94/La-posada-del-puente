@@ -4,15 +4,6 @@
 get_header();
 
 ?>
-<?php
-$ruta_actual = home_url();
-$patron = "en/";
-$longitud_patron = strlen($patron);
-$eng = 0;
-if (substr($ruta_actual, -$longitud_patron) === $patron){
-  $eng = 1;  
-} ?> 
-
 <main class="container md:px-138 px-50 bg-pink2">
     <?php if (have_rows('nuestras_habitaciones')) : ?>
         <?php while (have_rows('nuestras_habitaciones')) :
@@ -65,7 +56,7 @@ if (substr($ruta_actual, -$longitud_patron) === $patron){
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
                                             <!-- BOTON -->
-                                            <a href="<?php ($eng == 1)? the_sub_field('link_boton_2') : the_sub_field('link_boton') ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-0 md:mt-0 mt-10 hover:text-white "><?php the_sub_field('texto_boton'); ?></a>
+                                            <a href="<?php ($GLOBALS['eng'] == 1)? the_sub_field('link_boton_2') : the_sub_field('link_boton') ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-0 md:mt-0 mt-10 hover:text-white "><?php the_sub_field('texto_boton'); ?></a>
                                         </div>
                                     </div>
                                 </div>
@@ -95,7 +86,7 @@ if (substr($ruta_actual, -$longitud_patron) === $patron){
                                             <div class="text-coffee2 md:text-25 text-8 md:leading-28 leading-10 md:mb-30 mb-5  md:pl-0 pl-10 md:pr-0 pr-0">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
-                                            <a href="<?php ($eng == 1)? the_sub_field('link_boton_2') : the_sub_field('link_boton') ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-10 hover:text-white"><?php the_sub_field('texto_boton'); ?></a>
+                                            <a href="<?php ($GLOBALS['eng'] == 1)? the_sub_field('link_boton_2') : the_sub_field('link_boton') ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-10 hover:text-white"><?php the_sub_field('texto_boton'); ?></a>
                                         </div>
                                     </div>
                                 </div>
@@ -141,7 +132,7 @@ if (substr($ruta_actual, -$longitud_patron) === $patron){
                                             <div class="text-coffee2 md:text-25 text-8 md:leading-28 leading-10 md:mb-30 mb-10 md:pl-0 pl-10 md:pr-0 pr-0">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
-                                            <a href="<?php ($eng == 1)? the_sub_field('link_boton_2') : the_sub_field('link_boton') ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-10 hover:text-white"><?php the_sub_field('texto_boton'); ?></a>
+                                            <a href="<?php ($GLOBALS['eng'] == 1)? the_sub_field('link_boton_2') : the_sub_field('link_boton') ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-10 hover:text-white"><?php the_sub_field('texto_boton'); ?></a>
                                         </div>
                                     </div>
                                 </div>
@@ -169,7 +160,7 @@ if (substr($ruta_actual, -$longitud_patron) === $patron){
                                             <div class="text-coffee2 md:text-25 text-8 md:leading-28 leading-10 md:mb-30 mb-10">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
-                                            <a href="<?php ($eng == 1)? the_sub_field('link_boton_2') : the_sub_field('link_boton') ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-0 hover:text-white"><?php the_sub_field('texto_boton'); ?></a>
+                                            <a href="<?php ($GLOBALS['eng'] == 1)? the_sub_field('link_boton_2') : the_sub_field('link_boton') ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-0 hover:text-white"><?php the_sub_field('texto_boton'); ?></a>
                                         </div>
                                     </div>
                                     <div class="bg-white md:w-345 md:h-66 w-86 h-16"></div>
