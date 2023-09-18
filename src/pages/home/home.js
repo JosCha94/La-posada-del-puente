@@ -113,20 +113,16 @@ $(window).scroll(function () {
 
 // ROTAR CIRCULO OASIS
 
-// $(window).scroll(function() {
-//   var theta = $(document).scrollTop() / 40 % Math.PI;
-//   $('#js-logo').css('transform', 'rotate(' + theta + 'rad)');
-//   $('#js-logo').css('transition', '2s');
-// });
+function scrollRotate() {
+  let image = document.getElementById("js-logo");
+  image.style.transform = "rotate(" + window.pageYOffset / 50 + "deg)";
+}
 
 window.onscroll = function () {
   scrollRotate();
 };
 
-function scrollRotate() {
-  let image = document.getElementById("js-logo");
-  image.style.transform = "rotate(" + window.pageYOffset / 50 + "deg)";
-}
+
 
 
 //SLIDER 2
@@ -148,7 +144,7 @@ let flkty = new Flickity(mainCarousel, {
   dragThreshold: 1,
   freeScrollFriction: 0.05
 });
-setInterval(() => { swiper.resize() }, 1);
+
 flkty.on("scroll", function (progress) {
   setImagePositions();
   $(".progress_fill").css("width", `${progress * 100}%`);

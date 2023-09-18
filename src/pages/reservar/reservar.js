@@ -10,7 +10,7 @@ $(document).ready(function () {
 
 
 let configDate = {
-    locale: 'es',
+    locale: lang,
     minDate: "today",
     disableMobile: "true"
 }

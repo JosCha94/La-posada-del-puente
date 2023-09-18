@@ -86,14 +86,19 @@ get_header();
 		<?php if (have_rows('oasis')) : ?>
 			<?php while (have_rows('oasis')) :
 				the_row(); ?>
-				<div class="bg-coffee rounded-t-50% md:mt-100 w-full md:h-1920 flex justify-center mt-50 h-380 div-oasis relative">
+				<div class="bg-coffee rounded-t-50% md:mt-100 w-full md:h-1800 flex justify-center mt-50 h-380 div-oasis relative">
 					<?php $texto_circular = get_sub_field('texto_circular'); ?>
 					<?php if ($texto_circular) : ?>
-						<img id="js-logo" class="absolute md:top-200 top-30 md:w-1400 w-320 titulo-oasis" src="<?= esc_url($texto_circular['url']); ?>" alt="<?= esc_attr($texto_circular['alt']); ?>">
+						<div class="absolute top-0 left-0 flex justify-center items-center w-full h-full">
+						<img id="js-logo" class=" md:w-1400 w-320 titulo-oasis" src="<?= esc_url($texto_circular['url']); ?>" alt="<?= esc_attr($texto_circular['alt']); ?>">
+						</div>
 					<?php endif; ?>
 					<?php $imagen2 = get_sub_field('imagen'); ?>
 					<?php if ($imagen2) : ?>
-						<img src="<?= esc_url($imagen2['url']); ?>" alt="<?= esc_attr($imagen2['alt']); ?>" class="rounded-50% md:w-476 md:h-476 w-175 h-175 md:hidden block absolute top-100" />
+						<div class="absolute top-0 left-0 flex justify-center items-center w-full h-full">
+						<img src="<?= esc_url($imagen2['url']); ?>" alt="<?= esc_attr($imagen2['alt']); ?>" class="rounded-50% md:w-476 md:h-476 w-175 h-175 md:hidden block " />
+						</div>
+						
 					<?php endif; ?>
 
 					<div class="flex flex-col grid-items-center md:pt-60 text-center w-auto h-auto rounded-50% md:mt-400 mt-300 relative">
