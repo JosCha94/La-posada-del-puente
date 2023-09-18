@@ -275,4 +275,5 @@ get_header();
 
     var spanish = "<?= $spanish ?>";
     var english = "<?= $english ?>";
+    var lang = "<?= $lang ?>";
   </script>
