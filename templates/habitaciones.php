@@ -158,7 +158,7 @@ get_header();
                                             <h2 class="text-coffee md:text-49 text-18 md:mb-25 mb-5 md:pt-0 pt-10">
                                                 <?php the_sub_field('titulo'); ?>
                                             </h2>
-                                            <div class="text-coffee2 md:text-25 text-8 md:leading-28 leading-10 md:mb-30 mb-10">
+                                            <div class="text-coffee2 md:text-25 text-8 md:leading-28 leading-10 md:mb-30 mb-2">
                                                 <?php the_sub_field('texto'); ?>
                                             </div>
                                             <a href="<?php the_sub_field('link_boton'); ?>" class="btn-coffee md:py-4 py-2 md:px-25 px-15 md:text-20 text-10 md:ml-0 ml-0 hover:text-white"><?php the_sub_field('texto_boton'); ?></a>

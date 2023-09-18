@@ -10,7 +10,7 @@ get_header();
                 <?php while (have_rows('banner')) :
                     the_row(); ?>
                     <div class="w-full h-full absolute top-0 left-0 flex justify-center items-center z-20">
-                        <div class="text-center contenedor-textos-img3 md:text-60 text-22 text-white md:px-0 px-50">
+                        <div class="text-center contenedor-textos-img3 md:text-66 text-26 text-white md:px-0 px-50 font-EBGaramond-Italic">
                             <?php the_sub_field('numero_habitacion'); ?>
                             <h1>
                                 <?php the_sub_field('titulo'); ?>
