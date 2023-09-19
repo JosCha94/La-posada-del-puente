@@ -383,3 +383,11 @@ html.pum-open.pum-open-overlay.pum-open-scrollable body>:not([aria-modal=true]) 
 .pum-active {
   display: block !important;
 }
+
+.ipt-acpt{
+  flex-shrink:0 ;
+  @apply mb-16;
+  @screen md{
+    @apply mb-0;
+  }  
+}
