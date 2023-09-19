@@ -17,7 +17,7 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => ge
 					</a>
 				<?php endif; ?>
 			</div>
-			<div class="md:w-40% w-70% md:static absolute top-107">
+			<div class="md:w-40% w-70% md:static absolute top-107 flex flex-col justify-between">
 				<div class="md:mb-135 md:w-70% w-100% mb-27 md:leading-30 leading-18 md:text-24 text-16">
 					<?php the_sub_field('direccion'); ?>
 				</div>
