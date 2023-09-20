@@ -39,21 +39,21 @@ add_action('wp_enqueue_scripts', 'smartwp_remove_wp_block_library_css', 100);
 
 
 
-$ruta_actual = home_url();
-$patron = "es/";
-if (substr($ruta_actual, -strlen($patron)) === $patron) {
-	$nuevaRuta = substr($ruta_actual, 0, -strlen($patron));
-	$ruta = $nuevaRuta;
-} else {
-	$ruta = $ruta_actual;
-}
+// $ruta_actual = home_url();
+// $patron = "es/";
+// if (substr($ruta_actual, -strlen($patron)) === $patron) {
+// 	$nuevaRuta = substr($ruta_actual, 0, -strlen($patron));
+// 	$ruta = $nuevaRuta;
+// } else {
+// 	$ruta = $ruta_actual;
+// }
 
-$patron = "en/";
-$longitud_patron = strlen($patron);
-$eng = 0;
-if (substr($ruta_actual, -$longitud_patron) === $patron){
-  $eng = 1;  
-}
+// $patron = "en/";
+// $longitud_patron = strlen($patron);
+// $eng = 0;
+// if (substr($ruta_actual, -$longitud_patron) === $patron){
+//   $eng = 1;  
+// }
 
 // <?= $GLOBALS['ruta'] ?>
 
