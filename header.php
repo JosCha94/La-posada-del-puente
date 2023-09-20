@@ -88,7 +88,7 @@ get_header();
               </a>
             </div>
           <?php endif; ?>
-          <a class="text-logo" href="<?= POSADA_URL ?>">
+          <a class="text-logo" href="<?= home_url() ?>">
             <?php
             switch ($color) {
               case 'black':
@@ -108,15 +108,15 @@ get_header();
               <?php
               switch ($color) {
                 case 'black':
-                  echo '<a href="' . POSADA_URL . '/reservar/" class="btn-black">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="' . home_url() . '/reservar/" class="btn-black">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
 
                   break;
                 case 'white':
-                  echo '<a href="' . POSADA_URL . '/reservar/" class="btn-white2 blanco">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
-                  echo '<a href="' . POSADA_URL . '/reservar/" class=" btn-pink2 hidden rosa">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="' . home_url() . '/reservar/" class="btn-white2 blanco">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="' . home_url() . '/reservar/" class=" btn-pink2 hidden rosa">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
                   break;
                 default:
-                  echo '<a href="' . POSADA_URL . '/reservar/" class=" btn-pink2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
+                  echo '<a href="' . home_url() . '/reservar/" class=" btn-pink2">' . esc_html(get_sub_field('texto_boton_reservar')) . '</a>';
               }
               ?>
             </div>

@@ -12,7 +12,7 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => ge
 
 				<?php $imagen_logo = get_sub_field('imagen_logo'); ?>
 				<?php if ($imagen_logo) : ?>
-					<a href="<?= POSADA_URL ?>">
+					<a href="<?= home_url() ?>">
 						<img src="<?= POSADA_URL_DIR ?>/public/image/footer/POSADA_LOGO_5.webp" class="logo-footer" alt="Logo" />
 					</a>
 				<?php endif; ?>
