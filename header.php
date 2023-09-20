@@ -88,7 +88,7 @@ get_header();
               </a>
             </div>
           <?php endif; ?>
-          <a class="text-logo" href="<?= POSADA_URL ?>">
+          <a class="text-logo" href="<?= home_url() ?>">
             <?php
             switch ($color) {
               case 'black':
