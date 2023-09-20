@@ -25,7 +25,7 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => ge
 					<?php if (have_rows('sitios')) : ?>
 						<?php while (have_rows('sitios')) :
 							the_row(); ?>
-							<a href="<?php ($GLOBALS['eng'] == 1)? the_sub_field('link_ingles') : the_sub_field('link') ?>" class="md:text-29 text-20 text-pink2 font-EBGaramond-Italic hover:font-600 hover:text-pink2"><?php the_sub_field('clase'); ?></a><br>
+							<a href="<?php the_sub_field('link') ?>" class="md:text-29 text-20 text-pink2 font-EBGaramond-Italic hover:font-600 hover:text-pink2"><?php the_sub_field('clase'); ?></a><br>
 						<?php endwhile; ?>
 					<?php else : ?>
 						<?php // No rows found 
