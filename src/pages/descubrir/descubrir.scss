@@ -60,7 +60,7 @@
 
     .div5-descubrir {
         p {
-            @apply md:w-50% w-full text-coffee2 md:text-25 text-18 md:leading-28 leading-18;
+            @apply md:w-50% w-full text-coffee2 md:text-25 text-18 md:leading-28 leading-18 pr-8;
 
             em {
                 @apply font-EBGaramond-Italic md:text-35 text-25 md:leading-28 leading-18 text-coffee_light;
@@ -167,9 +167,9 @@
     width: 100%;
     grid-auto-columns: 1fr;
     grid-column-gap: 0px;
-    grid-row-gap: 16px;
-    -ms-grid-columns: minmax(0, 0) minmax(auto, 1920px) minmax(0, 0);
-    grid-template-columns: minmax(0, 0) minmax(auto, 1920px) minmax(0, 0);
+    grid-row-gap: calc(100vw*(16/var(--width-base)));;
+    -ms-grid-columns: minmax(0, 0) minmax(auto, calc(100vw*(1920/var(--width-base)))) minmax(0, 0);
+    grid-template-columns: minmax(0, 0) minmax(auto, calc(100vw*(1920/var(--width-base)))) minmax(0, 0);
     -ms-grid-rows: auto;
     grid-template-rows: auto;
 }
