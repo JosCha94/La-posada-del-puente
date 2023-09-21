@@ -39,7 +39,7 @@ $logo = get_site_logo(["class" => "site-logo w-full w-122 md:w-289", "alt" => ge
 					<?php if (have_rows('redes')) : ?>
 						<?php while (have_rows('redes')) :
 							the_row(); ?>
-							<a href="<?php the_sub_field('link'); ?>" target="_blank" class="md:w-52 w-40 md:h-52 h-40 border border-pink2 rounded-50% md:text-28 text-22 flex items-center justify-center mb-16 hover:border-pink2 hover:bg-pink2 hover:text-white2"><?php the_sub_field('icono'); ?></a>
+							<a href="<?php the_sub_field('link'); ?>" target="_blank" class="md:w-52 w-40 md:h-52 h-40 border border-pink2 rounded-50% md:text-28 text-22 flex items-center justify-center mb-16 hover:border-pink2 hover:bg-pink2 hover:text-white2 focus:text-pink2"><?php the_sub_field('icono'); ?></a>
 						<?php endwhile; ?>
 					<?php else : ?>
 						<?php // No rows found 

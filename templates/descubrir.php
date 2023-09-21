@@ -157,7 +157,7 @@ get_header();
                     <?php the_sub_field('texto'); ?>
                 </div>
                 <div class="div6-descubrir flex justify-end md:ml-0 ml-30 md:mr-0 mr-45 md:my-0 my-40">
-                    <h2 class="text-60 text-brown md:w-50% w-full">
+                    <h2 class="text-60 text-brown md:w-50% w-full pl-8">
                         <?php the_sub_field('frase'); ?>
                     </h2>
                 </div>
