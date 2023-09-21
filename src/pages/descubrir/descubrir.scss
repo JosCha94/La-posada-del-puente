@@ -167,7 +167,7 @@
     width: 100%;
     grid-auto-columns: 1fr;
     grid-column-gap: 0px;
-    grid-row-gap: calc(100vw*(16/var(--width-base)));;
+    grid-row-gap: calc(100vw*(16/var(--width-base)));
     -ms-grid-columns: minmax(0, 0) minmax(auto, calc(100vw*(1920/var(--width-base)))) minmax(0, 0);
     grid-template-columns: minmax(0, 0) minmax(auto, calc(100vw*(1920/var(--width-base)))) minmax(0, 0);
     -ms-grid-rows: auto;
@@ -191,8 +191,8 @@
     display: -ms-grid;
     display: grid;
     grid-auto-columns: 1fr;
-    grid-column-gap: 16px;
-    grid-row-gap: 20px;
+    grid-column-gap: calc(100vw*(16/var(--width-base)));
+    grid-row-gap: calc(100vw*(20/var(--width-base)));
     -ms-grid-columns: 1fr;
     grid-template-columns: 1fr;
     -ms-grid-rows: auto;
