@@ -52,7 +52,7 @@ body::-webkit-scrollbar-thumb {
 
 // PAGINA 404
 .pag-404{
-  @apply: py-300 h-auto;
+  @apply: md:py-300 py-150 h-auto;
   h1{
     @apply: text-150 font-EBGaramond-Italic font-700 color-pink2;
   }
