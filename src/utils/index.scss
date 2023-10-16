@@ -48,3 +48,19 @@ body::-webkit-scrollbar-thumb {
 .ocultar-mov {
   @apply hidden md:flex;
 }
+
+
+// PAGINA 404
+.pag-404{
+  @apply: py-300 h-auto;
+  h1{
+    @apply: text-150 font-EBGaramond-Italic font-700 color-pink2;
+  }
+  p{
+    @apply: text-30 font-EBGaramond color-pink2;
+  }
+  a{
+    @apply: mt-20 text-30 font-EBGaramond color-pink2 hover:underline;
+  }
+
+}
