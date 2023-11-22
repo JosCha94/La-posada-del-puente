@@ -2,7 +2,6 @@ import $, { speed } from "jquery";
 import Splide from "@splidejs/splide"
 import { AutoScroll } from "@splidejs/splide-extension-auto-scroll"
 import Flickity from "flickity";
-import flatpickr from "flatpickr";
 
 
 $(document).ready(function () {
