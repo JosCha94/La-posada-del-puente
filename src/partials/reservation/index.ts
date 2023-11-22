@@ -8,7 +8,7 @@ const getBookingURL = ({
   entry: string
   output: string
   people: string
-}) => `https://www.booking.com/searchresults.es.html?ss=Arequipa&ssne=Arequipa&ssne_untouched=Arequipa&highlighted_hotels=10849564&hp_sbox=1&label=Spanish_Peru_ES_PE_21461597905-Q83gMTqCSwiti2LoGvWN_wS640819081119%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atidsa-912298700281%3Alp9186215%3Ali%3Adec%3Adm%3Aag21461597905%3Acmp340116865&sid=bf29d3003ff6e8fd5e4fcf1afbde429e&aid=318615&lang=es&sb=1&src_elem=sb&src=hotel&dest_id=-337471&dest_type=city&checkin=${entry}&checkout=${output}&group_adults=${people}&no_rooms=1&`
+}) => `https://www.booking.com/searchresults.es.html?aid=318615&label=Spanish_Peru_ES_PE_21461597905-Q83gMTqCSwiti2LoGvWN_wS640819081119%3Apl%3Ata%3Ap1%3Ap2%3Aac%3Aap%3Aneg%3Afi%3Atidsa-912298700281%3Alp9186215%3Ali%3Adec%3Adm%3Aag21461597905%3Acmp340116865&no_rooms=1&srpvid=7cec8981ef7300c6&highlighted_hotels=10849564&checkin=${entry}&redirected=1&city=-337471&hlrd=with_av&group_adults=${people}&source=hotel&group_children=0&checkout=${output}&keep_landing=1&sid=bd6ae170374d29f2bb3413625dc166fa#hotelTmpl`
 
 const formatDateWith_ = (date: string, separator: string) => {
   const [day, month, year] = date.split(separator)
