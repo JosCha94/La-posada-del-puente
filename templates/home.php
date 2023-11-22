@@ -22,27 +22,27 @@ get_header();
 									<?php if ($index == 0) : ?>
 										<div class="flex justify-start w-full h-auto md:pl-82 md:mb-0 mb-100">
 											<img class="<?php
-														if ($img['tipo_imagen'] == 'Cuadrado') {
-															echo "md:w-425 md:h-425 w-150 h-150";
-														} elseif ($img['tipo_imagen'] == 'Ventana') {
-															echo "md:w-425 md:h-490 rounded-t-220 w-150 h-180";
-														} elseif ($img['tipo_imagen'] == 'Circulo') {
-															echo "md:w-425 md:h-425 md:rounded-t-220 w-165 h-165 rounded-50%";
-														}
-														?>
+																	if ($img['tipo_imagen'] == 'Cuadrado') {
+																		echo "md:w-425 md:h-425 w-150 h-150";
+																	} elseif ($img['tipo_imagen'] == 'Ventana') {
+																		echo "md:w-425 md:h-490 rounded-t-220 w-150 h-180";
+																	} elseif ($img['tipo_imagen'] == 'Circulo') {
+																		echo "md:w-425 md:h-425 md:rounded-t-220 w-165 h-165 rounded-50%";
+																	}
+																	?>
 									" src="<?= $img['imagen']['url'] ?>" alt="<?= $img['imagen']['name'] ?>" />
 										</div>
 									<?php else : ?>
 										<div class="flex justify-end w-full h-auto md:pr-120 md:mb-0 mb-100">
 											<img class="<?php
-														if ($img['tipo_imagen'] == 'Cuadrado') {
-															echo "md:w-425 md:h-425 w-150 h-150";
-														} elseif ($img['tipo_imagen'] == 'Ventana') {
-															echo "md:w-425 md:h-490 rounded-t-220 w-150 h-180";
-														} elseif ($img['tipo_imagen'] == 'Circulo') {
-															echo "md:w-425 md:h-425 md:rounded-t-220 w-165 h-165 rounded-50%";
-														}
-														?>
+																	if ($img['tipo_imagen'] == 'Cuadrado') {
+																		echo "md:w-425 md:h-425 w-150 h-150";
+																	} elseif ($img['tipo_imagen'] == 'Ventana') {
+																		echo "md:w-425 md:h-490 rounded-t-220 w-150 h-180";
+																	} elseif ($img['tipo_imagen'] == 'Circulo') {
+																		echo "md:w-425 md:h-425 md:rounded-t-220 w-165 h-165 rounded-50%";
+																	}
+																	?>
 									" src="<?= $img['imagen']['url'] ?>" alt="<?= $img['imagen']['name'] ?>" />
 										</div>
 									<?php endif ?>
@@ -93,15 +93,15 @@ get_header();
 					<?php $texto_circular = get_sub_field('texto_circular'); ?>
 					<?php if ($texto_circular) : ?>
 						<div class="absolute top-0 left-0 flex justify-center items-center w-full h-full">
-						<img id="js-logo" class=" md:w-1400 w-320 titulo-oasis" src="<?= esc_url($texto_circular['url']); ?>" alt="<?= esc_attr($texto_circular['alt']); ?>">
+							<img id="js-logo" class=" md:w-1400 w-320 titulo-oasis" src="<?= esc_url($texto_circular['url']); ?>" alt="<?= esc_attr($texto_circular['alt']); ?>">
 						</div>
 					<?php endif; ?>
 					<?php $imagen2 = get_sub_field('imagen'); ?>
 					<?php if ($imagen2) : ?>
 						<div class="absolute top-0 left-0 flex justify-center items-center w-full h-full">
-						<img src="<?= esc_url($imagen2['url']); ?>" alt="<?= esc_attr($imagen2['alt']); ?>" class="rounded-50% md:w-476 md:h-476 w-175 h-175 md:hidden block " />
+							<img src="<?= esc_url($imagen2['url']); ?>" alt="<?= esc_attr($imagen2['alt']); ?>" class="rounded-50% md:w-476 md:h-476 w-175 h-175 md:hidden block " />
 						</div>
-						
+
 					<?php endif; ?>
 
 					<div class="flex flex-col grid-items-center md:pt-60 text-center w-auto h-auto rounded-50% md:mt-400 mt-300 relative">
@@ -186,14 +186,18 @@ get_header();
 				</h1>
 				<?php the_sub_field('texto'); ?>
 
-				<div class="disponibilidad flex md:flex-row flex-col mt-49 gap-20 flex justify-center ocultar">
+				<form class="disponibilidad flex md:flex-row flex-col mt-49 gap-20 flex justify-center ocultar" id="reservation">
 
-					<input type="datetime-local" class="arrival-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="<?php the_sub_field('texto_llegada'); ?>" id="date-input">
-					<input type="datetime-local" class="go_out-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="<?php the_sub_field('texto_salida'); ?>" id="date-input">
-					<input type="number" min="1" class="people bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center text-white" placeholder="<?php the_sub_field('texto_huespedes'); ?>">
+					<input type="text" name="entry" class="arrival-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="LLEGADA">
+					<input type="text" name="output" class="go_out-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="SALIDA">
+					<input type="number" name="people" min="1" class="people bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center text-white" placeholder="HUéSPEDES">
 
-					<a href="#" class="btn-pink3 md:w-fit w-80% md:mx-0 mx-auto text-center md:py-20 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 flex justify-center"><?php the_sub_field('texto_disponibilidad'); ?></a>
-				</div>
+					<button type="submit" class="btn-pink3 md:w-fit w-80% md:mx-0 mx-auto text-center md:py-20 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 flex justify-center">
+						VER DISPONIBILIDAD
+						<span class="hover-back"></span>
+					</button>
+
+				</form>
 			<?php endwhile; ?>
 		<?php endif; ?>
 

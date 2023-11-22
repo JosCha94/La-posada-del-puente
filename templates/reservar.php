@@ -17,16 +17,21 @@ get_header();
                 </h1>
                 <?php the_sub_field('texto'); ?>
 
-                <div class="disponibilidad flex md:flex-row flex-col mt-49 gap-20 flex justify-center ocultar">
+                <form class="disponibilidad flex md:flex-row flex-col mt-49 gap-20 flex justify-center ocultar" id="reservation">
 
-                    <input type="datetime-local" class="arrival-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="<?php the_sub_field('texto_llegada'); ?>" id="date-input">
-                    <input type="datetime-local" class="go_out-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="<?php the_sub_field('texto_salida'); ?>" id="date-input">
-                    <input type="number" min="1" class="people bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center text-white" placeholder="<?php the_sub_field('texto_huespedes'); ?>">
+                    <input type="text" name="entry" class="arrival-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="LLEGADA">
+                    <input type="text" name="output" class="go_out-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="SALIDA">
+                    <input type="number" name="people" min="1" class="people bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center text-white" placeholder="HUéSPEDES">
 
-                    <a href="#" class="btn-pink3 md:w-fit w-80% md:mx-0 mx-auto text-center md:py-20 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 flex justify-center"><?php the_sub_field('texto_disponibilidad'); ?></a>
-                </div>
+                    <button type="submit" class="btn-pink3 md:w-fit w-80% md:mx-0 mx-auto text-center md:py-20 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 flex justify-center">
+                        VER DISPONIBILIDAD
+                        <span class="hover-back"></span>
+                    </button>
+
+                </form>
             <?php endwhile; ?>
         <?php endif; ?>
+
 
     </section>
 </main>
