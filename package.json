@@ -51,6 +51,7 @@
     "header.php",
     "page.php",
     "style.css",
-    "single-habitacion.php"
+    "single-habitacion.php",
+    "screenshot.png"
   ]
 }
