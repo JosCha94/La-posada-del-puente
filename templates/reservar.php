@@ -19,12 +19,12 @@ get_header();
 
                 <form class="disponibilidad flex md:flex-row flex-col mt-49 gap-20 flex justify-center ocultar" id="reservation">
 
-                    <input type="text" name="entry" class="arrival-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="LLEGADA">
-                    <input type="text" name="output" class="go_out-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="SALIDA">
-                    <input type="number" name="people" min="1" class="people bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center text-white" placeholder="HUéSPEDES">
+                    <input type="text" name="entry" class="arrival-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="<?php the_sub_field('texto_llegada'); ?>">
+                    <input type="text" name="output" class="go_out-time bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center" placeholder="<?php the_sub_field('texto_salida'); ?>">
+                    <input type="number" name="people" min="1" class="people bg-transparent style-btn md:w-350 w-80% md:mx-0 mx-auto md:py-18 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 text-center text-white" placeholder="<?php the_sub_field('texto_huespedes'); ?>">
 
                     <button type="submit" class="btn-pink3 md:w-fit w-80% md:mx-0 mx-auto text-center md:py-20 py-8 md:px-114 px-40 font-EBGaramond-Italic md:text-28 text-20 flex justify-center">
-                        VER DISPONIBILIDAD
+                        <?php the_sub_field('texto_disponibilidad'); ?>
                         <span class="hover-back"></span>
                     </button>
 
