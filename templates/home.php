@@ -177,7 +177,7 @@ get_header();
 	</section>
 	<!-- DESCONEXION -->
 
-	<section class="reservaciones bg-coffee2 container md:pt-400 pt-130 md:pb-400 pb-90 md:px-120 px-50 text-center text-pink2 h-auto sec-reserva ">
+	<section class="reservaciones bg-coffee2 container md:pt-200 pt-130 md:pb-400 pb-90 md:px-120 px-50 text-center text-pink2 h-auto sec-reserva ">
 		<?php if (have_rows('desconexion')) : ?>
 			<?php while (have_rows('desconexion')) :
 				the_row(); ?>
