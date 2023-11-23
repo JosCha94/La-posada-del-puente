@@ -10,7 +10,7 @@ import 'jquery/dist/jquery.min.js';
 import './components'
 
 //Partials
-import './partials/reservation'
+import './partials/'
 
 //pages
 import './pages'
